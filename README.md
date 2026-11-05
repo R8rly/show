@@ -15,7 +15,7 @@ For **authors** labelling their books, **readers** checking before they buy, and
 
 `SHOW S3·H4·O2·W5`
 
-[Specification](./SHOW-Standard-v2.1.md) · [Cheat sheet](./CHEATSHEET.md) · [show.json](./show.json) · [Rating schema](./show-rating.schema.json) · [AI rater skill](./skills/show-rate/SKILL.md) · [r8rly.org](https://r8rly.org)
+[Specification](./SHOW-Standard-v2.1.md) · [Cheat sheet](./CHEATSHEET.md) · [show.json](./show.json) · [Rating schema](./show-rating.schema.json) · [AI rater skill](./skills/show-rate/SKILL.md) · [SHOW for Platforms](./platforms/SHOW-for-Platforms.md) · [r8rly.org](https://r8rly.org)
 
 </div>
 
@@ -87,6 +87,19 @@ Full level tables, the calibration reference set (twelve titles from *The Notebo
 | ✍️ **Authors & publishers** | Rate your own work at publication using the level tables — the calibration set anchors every axis, so most authors land their scores in minutes. Show the inline string on your listings, back matter and author site. Apply for R8rly verification when you want the Compass mark. |
 | 📚 **Readers** | Look for `SHOW S3·H4·O2·W5` on listings and author sites. Ratings carrying the R8rly Compass mark are community-verified on [r8rly.com](https://r8rly.com), where no rating can be purchased, suppressed or altered by payment. |
 | 🧩 **Platforms & developers** | Implement SHOW under CC BY-SA 4.0 — attribution required, no fee, no permission needed. The axis framework and level vocabulary are the complete implementation surface. "R8rly Verified", the Compass mark and Tier A "Verified Explicit" certification remain platform-administered. |
+
+## SHOW for Platforms
+
+The **[SHOW v2.1 Platform Addendum](./platforms/SHOW-for-Platforms.md)** applies the SHOW Standard to social media, video-sharing and livestreaming platforms: every item carries a SHOW rating, parents set a ceiling for their own child, high-harm content is flagged automatically, and independent certification bodies check that platforms do what they claim.
+
+| Guide | For |
+| :-- | :-- |
+| [Parents](./platforms/explainers/parents.md) | Setting a ceiling for your child |
+| [Platform providers](./platforms/explainers/platform-providers.md) | Implementing SHOW and certification |
+| [Education departments](./platforms/explainers/education-departments.md) | The optional Learning Dividend |
+| [Government](./platforms/explainers/government.md) | A parent-led alternative to blanket age bans |
+
+Governance: [Separation Charter](./governance/separation-charter.md) · [Conflict of Interest Policy](./governance/conflict-of-interest-policy.md) · Also published at [r8rly.org/show-for-platforms](https://r8rly.org/show-for-platforms/)
 
 ## For AI tools and author toolchains
 
