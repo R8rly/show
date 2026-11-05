@@ -97,7 +97,7 @@ The **[SHOW v2.1 Platform Addendum](./platforms/SHOW-for-Platforms.md)** applies
 | [Parents](./platforms/explainers/parents.md) | Setting a ceiling for your child |
 | [Platform providers](./platforms/explainers/platform-providers.md) | Implementing SHOW and certification |
 | [Education departments](./platforms/explainers/education-departments.md) | The optional Learning Dividend |
-| [Government](./platforms/explainers/government.md) | A parent-led alternative to blanket age bans |
+| [Government](./platforms/explainers/government.md) | A certified alternative to blanket age bans |
 
 Governance: [Separation Charter](./governance/separation-charter.md) · [Conflict of Interest Policy](./governance/conflict-of-interest-policy.md) · Also published at [r8rly.org/show-for-platforms](https://r8rly.org/show-for-platforms/)
 
