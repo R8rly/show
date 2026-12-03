@@ -41,8 +41,8 @@ Nothing to build. The standard is free and open. Platforms pay certification bod
 
 r8rly.org will make a submission to eSafety first, then engage with the European Commission under the Digital Services Act, before any pilot begins.
 
-1. **Consider youth services certified against the SHOW audit criteria** as a proposed class of service for exemption under the Minister's legislative rules for the social media minimum age.
-2. **Reference SHOW for Platforms** in the development of industry codes on age-appropriate content.
+1. **Reference SHOW for Platforms** in the development of industry codes on age-appropriate content, and where the social media minimum age does not reach: 16–17-year-old accounts, logged-out viewing, and gaming, education and messaging services.
+2. **Consider SHOW labels as an input to classification tools**, with a published crosswalk to Australian classification categories — see our [classification alignment assessment](../../analysis/classification-alignment/README.md).
 3. **Support an Australian pilot** with one platform and one independent certification body, and measure the results.
 4. **Take part in the consultation** on the optional Learning Dividend.
 

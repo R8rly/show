@@ -1,9 +1,10 @@
 # SHOW for Platforms — SHOW v2.1 Platform Addendum
 
-**Published:** November 2026
+**Status:** Draft for consultation · first published November 2026
 **Extends:** SHOW Standard v2.1 (Spice · Heat · OMG · WTF)
 **Licence:** CC BY-SA 4.0 · held in trust by r8rly.org
 **Scope:** social media, video-sharing, livestreaming, messaging-with-feeds and any platform that serves user-generated content to minors
+**Open for comment:** the youth defaults, flags and classification crosswalks in this addendum are under review with regulators, classification bodies and platforms — see the [classification alignment assessment](../analysis/classification-alignment/README.md). SHOW v2.1 levels are unchanged.
 
 ---
 
@@ -126,14 +127,14 @@ The ceiling is set by the parent or guardian through the platform's family contr
 
 **Suggested starting ceilings** (defaults only — the parent decides). WTF is banded in SHOW v2.1, so WTF ceilings sit at the top of a band.
 
-| Age | Starting ceiling | Closest film classification (AU) |
+| Age | Starting ceiling | Compared with Australian classification |
 |---|---|---|
-| Under 10 | S0 · H1 · O1 · W2 | G |
-| 10–12 | S0 · H2 · O1 · W2 | PG |
-| 13–15 | S1 · H3 · O2 · W4 | M |
-| 16–17 | S1 · H4 · O2 · W4 | MA15+ |
+| Under 10 | S0 · H1 · O1 · W2 | In line with G |
+| 10–12 | S0 · H2 · O1 · W2 | Stricter than PG on violence |
+| 13–15 | S1 · H3 · O2 · W4 | Stricter than M (13–14); MA15+ is legally open to 15-year-olds |
+| 16–17 | S1 · H4 · O2 · W4 | About M — stricter than MA15+ |
 
-The classification column is a familiar reference point for parents, not an official equivalence.
+These defaults are deliberately cautious: at most ages they are stricter than the Australian classification shown, which is a familiar reference point for parents, not an official equivalence. Heat ceilings are r8rly.org policy; no classification system rates romance. The defaults do not yet cover coarse language, drug use or other elements classification also rates. All four rows are under review against real classification decisions — see the [classification alignment assessment](../analysis/classification-alignment/README.md).
 
 For 16–17, a parent may raise Spice to 2, OMG to 3 or WTF to 6. These start lower by default; on social platforms OMG 3 includes real-world violence rather than fiction.
 
@@ -264,11 +265,11 @@ The certification body delivers the full audit report to the platform and the re
 
 SHOW for Platforms is designed to help platforms meet duties they already have:
 
-- **Australia** — eSafety's Phase 2 industry codes on age-restricted material, and a basis for proposing youth services certified against the SHOW audit criteria as a class of service for exemption under the social media minimum age rules
+- **Australia** — eSafety's Phase 2 industry codes on age-restricted material; and graded protection where the social media minimum age does not reach (see below)
 - **European Union** — Digital Services Act duties on the protection of minors (including the Article 28(2) ban on profiling-based advertising where the platform is reasonably certain the user is a minor) and annual independent audits for very large platforms
 - **United Kingdom** — Online Safety Act children's safety duties
 
-**The Australian position.** Australia's social media minimum age law requires platforms to take reasonable steps to prevent under-16s holding accounts, regardless of parental consent, so SHOW certification does not override it. Exemptions under the Minister's legislative rules apply to classes of service; youth services certified against the SHOW audit criteria are put forward as a proposed class of service for exemption. In the EU, UK and other countries without a ban, SHOW for Platforms applies directly as a way to meet existing child-safety duties.
+**The Australian position.** Australia's social media minimum age law requires platforms to take reasonable steps to prevent under-16s holding accounts, regardless of parental consent. The law applies to accounts, not content, and SHOW certification does not override it. In Australia SHOW for Platforms applies now to 16–17-year-old accounts, to logged-out viewing, and to services outside the minimum age rule such as gaming, education and messaging services. The exemptions in the Minister's legislative rules are defined by a service's purpose; whether independent certification could ever define a class of service is a policy question r8rly.org raises for discussion, not a current ask. In the EU, UK and other countries without a ban, SHOW for Platforms applies directly as a way to meet existing child-safety duties.
 
 ---
 
@@ -312,7 +313,7 @@ SHOW for Platforms is designed to help platforms meet duties they already have:
 ## Part 7 — Rollout
 
 1. **Publish** this addendum on GitHub (R8rly/show) and r8rly.org, with plain-language explainers for parents, platform providers, education departments and government, and a one-page platform integration guide.
-2. **Submit to eSafety** showing SHOW for Platforms as a way to meet the Phase 2 codes, and proposing youth services certified against SHOW as a class of service for exemption.
+2. **Submit to eSafety** showing SHOW for Platforms as a way to meet the Phase 2 codes, and **brief the Classification Branch** on how SHOW labels could feed approved classification tools.
 3. **Engage with the European Commission** under the Digital Services Act.
 4. **Pilot in Australia** with one platform and one independent certification body.
 5. **Expand** to further certification bodies covering the EU and UK.

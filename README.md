@@ -99,6 +99,9 @@ The **[SHOW v2.1 Platform Addendum](./platforms/SHOW-for-Platforms.md)** applies
 | [Education departments](./platforms/explainers/education-departments.md) | The optional Learning Dividend |
 | [Government](./platforms/explainers/government.md) | A certified alternative to blanket age bans |
 | [SHOW Audit Criteria](./platforms/SHOW-Audit-Criteria.md) | How independent certification bodies audit platforms |
+| [Classification alignment assessment](./analysis/classification-alignment/README.md) | Assessors and regulators: our honest comparison with 49 rating systems, known gaps and planned work |
+
+SHOW for Platforms is a work in progress, open for comment. Its youth defaults, flags and classification crosswalks are under review; SHOW v2.1 levels are unchanged.
 
 Governance: [Separation Charter](./governance/separation-charter.md) · [Conflict of Interest Policy](./governance/conflict-of-interest-policy.md) · Also published at [r8rly.org/show-for-platforms](https://r8rly.org/show-for-platforms/)
 
