@@ -1,0 +1,169 @@
+system,axis,level,lowest_rating,depends_on,confidence,notes
+AU-Games,S,0,G,,med,
+AU-Games,S,1,PG,discretion; G if very discreetly implied; M if prominent,med,Implied sex only 'very discreetly' at G
+AU-Games,S,2,MA15+,games text says sex 'implied' at MA15+; on-page discreet sex may need R18+,low,
+AU-Games,S,3,R18+,RC if explicit and realistic,med,No X18+ for games
+AU-Games,S,4,R18+,RC if realistic or reward-linked,med,
+AU-Games,S,5,R18+,RC if fetish gratuitous/exploitative/offensive,med,
+AU-Games,S,6,R18+,RC if explicit and realistic; often RC,med,
+AU-Games,H,0,G,not regulated; depends on any sexual content,high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+AU-Games,H,1,G,not regulated; depends on any sexual content,high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+AU-Games,H,2,G,not regulated; depends on any sexual content,high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+AU-Games,H,3,G,not regulated; depends on any sexual content,high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+AU-Games,H,4,G,not regulated; depends on any sexual content,high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+AU-Games,H,5,G,not regulated; depends on any sexual content,high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+AU-Games,O,0,G,,med,
+AU-Games,O,1,G,PG if fear/threat higher or player-perpetrated,med,interactivity can raise impact
+AU-Games,O,2,PG,"M if realistic, frequent, first-person or rewarded",med,interactivity
+AU-Games,O,3,M,MA15+ if strong realistic violence; war themes,med,justification
+AU-Games,O,4,MA15+,"R18+ if high impact, interactive realistic injury/death, or sexual violence",med,dub-con component
+AU-Games,O,5,R18+,RC if excessive/prolonged/realistic cruelty or reward-linked sexual violence,med,
+AU-Games,W,0-2,G,,med,
+AU-Games,W,3-4,PG,M for aggressive crude humour or moderate themes,med,
+AU-Games,W,5-6,M,MA15+ depending on treatment,med,
+AU-Games,W,7-8,R18+,"RC if implied sexual violence is interactive, unjustified or rewarded",med,dub-con framed
+AU-Games,W,9-10,R18+,RC if interactive/rewarded; RC for incest/fetish if exploitative,med,
+IARC-Generic,S,0,3+,,low,
+IARC-Generic,S,1,12+,7+ never; text silent on innuendo,low,inferred
+IARC-Generic,S,2,16+,,low,
+IARC-Generic,S,3,18+,,low,
+IARC-Generic,S,4,18+,,low,
+IARC-Generic,S,5,18+,,low,
+IARC-Generic,S,6,18+,may be refused by storefront/national law,low,
+IARC-Generic,H,0,3+,not regulated,high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+IARC-Generic,H,1,3+,not regulated,high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+IARC-Generic,H,2,3+,not regulated,high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+IARC-Generic,H,3,3+,not regulated,high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+IARC-Generic,H,4,3+,not regulated,high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+IARC-Generic,H,5,3+,not regulated,high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+IARC-Generic,O,0,3+,,low,
+IARC-Generic,O,1,7+,3+ if only comic peril; fear triggers 7+,low,
+IARC-Generic,O,2,12+,16+ if realistic violence,low,
+IARC-Generic,O,3,16+,18+ if graphic,low,
+IARC-Generic,O,4,18+,,low,
+IARC-Generic,O,5,18+,,low,
+IARC-Generic,W,0-2,3+,,low,
+IARC-Generic,W,3-4,12+,depends on language/crude content,low,
+IARC-Generic,W,5-6,16+,,low,
+IARC-Generic,W,7-8,18+,,low,
+IARC-Generic,W,9-10,18+,,low,
+PEGI,S,0,PEGI 3,,med,
+PEGI,S,1,PEGI 12,innuendo/posturing,med,
+PEGI,S,2,PEGI 16,erotic nudity/intercourse without visible genitals,med,
+PEGI,S,3,PEGI 18,,med,
+PEGI,S,4,PEGI 18,,med,
+PEGI,S,5,PEGI 18,,med,
+PEGI,S,6,PEGI 18,national law may restrict,med,
+PEGI,H,0,PEGI 3,not regulated,high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+PEGI,H,1,PEGI 3,not regulated,high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+PEGI,H,2,PEGI 3,not regulated,high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+PEGI,H,3,PEGI 3,not regulated,high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+PEGI,H,4,PEGI 3,not regulated,high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+PEGI,H,5,PEGI 3,not regulated,high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+PEGI,O,0,PEGI 3,,med,
+PEGI,O,1,PEGI 7,PEGI 3 excludes any frightening content,med,SHOW O1 includes mild scares
+PEGI,O,2,PEGI 12,PEGI 16 if violence realistic to humans; fantasy vs realism,med,
+PEGI,O,3,PEGI 16,PEGI 18 if gross violence or against defenceless,med,
+PEGI,O,4,PEGI 18,,med,
+PEGI,O,5,PEGI 18,,med,
+PEGI,W,0-2,PEGI 3,,med,
+PEGI,W,3-4,PEGI 12,no crude-humour descriptor; depends on language,med,
+PEGI,W,5-6,PEGI 16,,med,
+PEGI,W,7-8,PEGI 18,discrimination always 18,med,
+PEGI,W,9-10,PEGI 18,,med,
+ESRB,S,0,E,,med,
+ESRB,S,1,E10+,T if more than minimal suggestive themes,med,
+ESRB,S,2,M,T possible for Sexual Themes (references only),med,
+ESRB,S,3,M,AO if graphic,med,
+ESRB,S,4,AO,M if non-graphic,med,
+ESRB,S,5,AO,,med,
+ESRB,S,6,AO,,med,
+ESRB,H,0,E,not regulated,high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+ESRB,H,1,E,not regulated,high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+ESRB,H,2,E,not regulated,high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+ESRB,H,3,E,not regulated,high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+ESRB,H,4,E,not regulated,high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+ESRB,H,5,E,not regulated,high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+ESRB,O,0,E,,med,
+ESRB,O,1,E,E10+ for more fantasy violence,med,
+ESRB,O,2,T,E10+ if fantasy/cartoon only,med,
+ESRB,O,3,M,T if not intense/realistic,med,
+ESRB,O,4,M,,med,
+ESRB,O,5,M,AO if prolonged intense violence,med,
+ESRB,W,0-2,E,,med,
+ESRB,W,3-4,T,E10+ for mild crude humour,med,
+ESRB,W,5-6,T,M depending on treatment,med,
+ESRB,W,7-8,M,AO if sexual violence graphic,med,
+ESRB,W,9-10,AO,M possible if non-sexual taboo,med,
+USK,S,0,USK 0,,low,
+USK,S,1,USK 12,inferred,low,
+USK,S,2,USK 16,inferred,low,
+USK,S,3,USK 18,,low,
+USK,S,4,USK 18,,low,
+USK,S,5,USK 18,not ratable if pornographic,low,
+USK,S,6,not ratable,pornography outside USK rating,low,
+USK,H,0,USK 0,not regulated,high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+USK,H,1,USK 0,not regulated,high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+USK,H,2,USK 0,not regulated,high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+USK,H,3,USK 0,not regulated,high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+USK,H,4,USK 0,not regulated,high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+USK,H,5,USK 0,not regulated,high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+USK,O,0,USK 0,,low,
+USK,O,1,USK 6,scary moments,low,
+USK,O,2,USK 12,USK 16 if realistic,low,
+USK,O,3,USK 16,USK 18 if explicit,low,
+USK,O,4,USK 18,,low,
+USK,O,5,USK 18,may be refused/indexed,low,UNVERIFIED
+USK,W,0-2,USK 0,,low,
+USK,W,3-4,USK 12,,low,
+USK,W,5-6,USK 16,,low,
+USK,W,7-8,USK 18,,low,
+USK,W,9-10,USK 18,,low,
+CERO,S,0,A,,low,
+CERO,S,1,B,UNVERIFIED,low,
+CERO,S,2,C,D depending on treatment; UNVERIFIED,low,
+CERO,S,3,Z,explicit genital depiction reportedly not ratable; UNVERIFIED,low,
+CERO,S,4,Z,UNVERIFIED,low,
+CERO,S,5,not ratable,UNVERIFIED,low,
+CERO,S,6,not ratable,UNVERIFIED,low,
+CERO,H,0,A,not regulated (CERO has a 'love' icon - UNVERIFIED),high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+CERO,H,1,A,not regulated (CERO has a 'love' icon - UNVERIFIED),high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+CERO,H,2,A,not regulated (CERO has a 'love' icon - UNVERIFIED),high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+CERO,H,3,A,not regulated (CERO has a 'love' icon - UNVERIFIED),high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+CERO,H,4,A,not regulated (CERO has a 'love' icon - UNVERIFIED),high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+CERO,H,5,A,not regulated (CERO has a 'love' icon - UNVERIFIED),high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+CERO,O,0,A,,low,
+CERO,O,1,A,B if horror,low,
+CERO,O,2,B,C if realistic,low,
+CERO,O,3,C,D,low,
+CERO,O,4,D,Z if extreme,low,
+CERO,O,5,Z,,low,
+CERO,W,0-2,A,,low,
+CERO,W,3-4,B,,low,
+CERO,W,5-6,C,D,low,
+CERO,W,7-8,Z,,low,
+CERO,W,9-10,Z,not ratable if extreme sexual,low,
+GRAC,S,0,All,UNVERIFIED,low,
+GRAC,S,1,12,UNVERIFIED,low,
+GRAC,S,2,15,UNVERIFIED,low,
+GRAC,S,3,18 (Youth not permitted),UNVERIFIED,low,
+GRAC,S,4,18,UNVERIFIED,low,
+GRAC,S,5,18,may be refused,low,UNVERIFIED
+GRAC,S,6,refused,UNVERIFIED,low,
+GRAC,H,0,All,not regulated,high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+GRAC,H,1,All,not regulated,high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+GRAC,H,2,All,not regulated,high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+GRAC,H,3,All,not regulated,high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+GRAC,H,4,All,not regulated,high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+GRAC,H,5,All,not regulated,high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+GRAC,O,0,All,,low,
+GRAC,O,1,All,12 if fear,low,
+GRAC,O,2,12,15 if realistic,low,
+GRAC,O,3,15,18,low,
+GRAC,O,4,18,,low,
+GRAC,O,5,18,,low,
+GRAC,W,0-2,All,,low,
+GRAC,W,3-4,12,,low,
+GRAC,W,5-6,15,,low,
+GRAC,W,7-8,18,,low,
+GRAC,W,9-10,18,refusal possible,low,

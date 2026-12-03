@@ -1,0 +1,1177 @@
+area,system,axis,level,lowest_rating,depends_on,confidence,notes
+au-film,AU National Classification Scheme (Films Guidelines 2012),S,0,G,kissing intensity (prolonged passionate kissing may be PG),high,"Untouched = kissing only; G sex = very mild, very discreetly implied."
+au-film,AU National Classification Scheme (Films Guidelines 2012),S,1,PG,discretion; very discreet implication can be G; sexual references in dialogue scored via consumer advice,med,"Fade-to-black/implied intimacy = PG ""mild and discreetly implied"". PG advice allows ""Mild sex scenes"", ""Mild sexualised imagery""."
+au-film,AU National Classification Scheme (Films Guidelines 2012),S,2,M,"treatment: brief and discreet = M; strong impact, nudity in sex scene, prolonged = MA15+",med,"M allows ""Sex scenes""; MA15+ allows ""Strong sex scenes"" but sex only implied. On-screen discretion keeps it below R18+."
+au-film,AU National Classification Scheme (Films Guidelines 2012),S,3,R 18+,realism: anatomical clarity requires realistic simulation (R18+); real sex = X18+; verbal-only (narration) may be lower,med,"MA15+ permits sexual activity only ""implied"", so anatomically clear depiction exceeds it."
+au-film,AU National Classification Scheme (Films Guidelines 2012),S,4,R 18+,"real vs simulated (real consensual = X18+, ACT/NT sale only)",high,Frequency raises impact but R18+ has no frequency cap on simulated sex.
+au-film,AU National Classification Scheme (Films Guidelines 2012),S,5,R 18+,"simulated vs real (real BDSM/fetish = RC because X18+ bars bondage, spanking, wax, etc.); gratuitous/exploitative offensive fetish = RC",med,Non-monotonic: S5 real is RC while S6 real vanilla is X18+.
+au-film,AU National Classification Scheme (Films Guidelines 2012),S,6,R 18+,"simulated vs real (real, no fetish/violence/coercion = X18+; with fetish = RC)",med,Saturation is not itself an AU criterion; impact and realism are.
+au-film,AU National Classification Scheme (Films Guidelines 2012),H,0,G,none,high,AU has no romance/emotional-intensity element.
+au-film,AU National Classification Scheme (Films Guidelines 2012),H,1,G,none,high,No classifiable element for affection or flirtation.
+au-film,AU National Classification Scheme (Films Guidelines 2012),H,2,G,none,high,First kisses are within G sex element (very mild).
+au-film,AU National Classification Scheme (Films Guidelines 2012),H,3,G,none,med,"Yearning without sex is unregulated; consumer advice ""sexual themes"" (M) applies only if sexual content present."
+au-film,AU National Classification Scheme (Films Guidelines 2012),H,4,G,none (unless accompanied by sexual themes/references),med,Vulnerable confessions are not an AU element.
+au-film,AU National Classification Scheme (Films Guidelines 2012),H,5,G,none,med,"A G-rated romance can be H5; Heat ceilings in SHOW for Platforms are r8rly policy, not regulatory equivalence."
+au-film,AU National Classification Scheme (Films Guidelines 2012),O,0,G,none,high,Light/cozy/comedy.
+au-film,AU National Classification Scheme (Films Guidelines 2012),O,1,G,treatment: very mild peril = G (may scare very young children); mild = PG,med,"SHOW ""mild"" vs AU ""very mild"" vocabulary differ by one step."
+au-film,AU National Classification Scheme (Films Guidelines 2012),O,2,PG,frequency and intensity: mild and infrequent violence = PG; moderate or frequent = M; any sexual-violence reference = M minimum,med,"""Dark themes with restraint"" can still include topics AU treats as M (suicide scenes, self-harm)."
+au-film,AU National Classification Scheme (Films Guidelines 2012),O,3,M,"treatment: topic (war, captivity, trauma) can be PG if mild, MA15+ if strong/realistic/detailed",med,SHOW O3 is defined by topic; AU by impact of treatment.
+au-film,AU National Classification Scheme (Films Guidelines 2012),O,4,MA 15+,impact: strong = MA15+; high = R18+; dub-con only implied at MA15+ and must be justified,med,"""Brutality"" in close-up, slow motion or realistic style raises impact (Guidelines ""Assessing impact"")."
+au-film,AU National Classification Scheme (Films Guidelines 2012),O,5,R 18+,gratuitous/exploitative/offensive very-high-impact or real violence/cruelty = RC; justified by context needed,med,"""Content-warning gated"" fits R18+ restricted category."
+au-film,AU National Classification Scheme (Films Guidelines 2012),W,0-2,G,none,high,Conventional content.
+au-film,AU National Classification Scheme (Films Guidelines 2012),W,3-4,PG,non-sexual age gap or very mild crude humour can be G; sexualised age gap with anyone appearing under 18 = RC,low,"AU has no transgression element; crude humour sits under themes (""Very mild crude humour"" at G, ""Mild"" at PG)."
+au-film,AU National Classification Scheme (Films Guidelines 2012),W,5-6,M,treatment of themes; step-relationship with sexual content follows S level; captivity follows O level,low,Antihero alone is unregulated (G possible).
+au-film,AU National Classification Scheme (Films Guidelines 2012),W,7-8,MA 15+,sexual violence must be implied and justified; romantic framing that condones sexual violence invokes Code cl.1(d) and may push to R18+ or RC,low,"Coercion is a defined term (""use of threat or power to force agreement to sexual activity"") and excludes X18+."
+au-film,AU National Classification Scheme (Films Guidelines 2012),W,9-10,R 18+,"implied and justified = R18+; gratuitous/exploitative/offensive depiction of sexual violence, incest fantasies, bestiality or anyone appearing under 18 = RC",low,W9-10 bundles R18+ and RC material; a taboo-type tag is needed to resolve.
+au-broadcast-online,"Free TV Commercial Television Industry Code of Practice (2015, as amended)",S,0,G,,high,Kissing only. Free TV zones: G/PG any time; M 7.30pm-6am (+12-3pm school days); MA15+ 8.30pm-5am.
+au-broadcast-online,"Free TV Commercial Television Industry Code of Practice (2015, as amended)",S,1,G,frequency/brevity of references,med,G if brief/infrequent; usually PG for suggestive dance/innuendo. Free TV zones: G/PG any time; M 7.30pm-6am (+12-3pm school days); MA15+ 8.30pm-5am.
+au-broadcast-online,"Free TV Commercial Television Industry Code of Practice (2015, as amended)",S,2,M,detail and frequency; MA15+ if implied activity contains detail,med,'Implied or simulated in a restrained way' = M. Free TV zones: G/PG any time; M 7.30pm-6am (+12-3pm school days); MA15+ 8.30pm-5am.
+au-broadcast-online,"Free TV Commercial Television Industry Code of Practice (2015, as amended)",S,3,not broadcastable (exceeds MA15+),simulated vs actual,med,'Anatomically clear' exceeds MA15+ 'implied ... may contain detail'. Free TV zones: G/PG any time; M 7.30pm-6am (+12-3pm school days); MA15+ 8.30pm-5am.
+au-broadcast-online,"Free TV Commercial Television Industry Code of Practice (2015, as amended)",S,4,not broadcastable (exceeds MA15+),simulated vs actual,med,High-frequency explicit. Free TV zones: G/PG any time; M 7.30pm-6am (+12-3pm school days); MA15+ 8.30pm-5am.
+au-broadcast-online,"Free TV Commercial Television Industry Code of Practice (2015, as amended)",S,5,not broadcastable (exceeds MA15+),simulated vs actual; fetish in real sex = RC,med,Free TV zones: G/PG any time; M 7.30pm-6am (+12-3pm school days); MA15+ 8.30pm-5am.
+au-broadcast-online,"Free TV Commercial Television Industry Code of Practice (2015, as amended)",S,6,not broadcastable (exceeds MA15+),simulated (R18+) vs actual (X18+),med,Free TV zones: G/PG any time; M 7.30pm-6am (+12-3pm school days); MA15+ 8.30pm-5am.
+au-broadcast-online,"Free TV Commercial Television Industry Code of Practice (2015, as amended)",H,0,G,not a classifiable element,high,Heat is not regulated; H level never raises a classification on its own (sexual content is captured via S). Free TV zones: G/PG any time; M 7.30pm-6am (+12-3pm school days); MA15+ 8.30pm-5am.
+au-broadcast-online,"Free TV Commercial Television Industry Code of Practice (2015, as amended)",H,1,G,not a classifiable element,high,Heat is not regulated; H level never raises a classification on its own (sexual content is captured via S). Free TV zones: G/PG any time; M 7.30pm-6am (+12-3pm school days); MA15+ 8.30pm-5am.
+au-broadcast-online,"Free TV Commercial Television Industry Code of Practice (2015, as amended)",H,2,G,not a classifiable element,high,Heat is not regulated; H level never raises a classification on its own (sexual content is captured via S). Free TV zones: G/PG any time; M 7.30pm-6am (+12-3pm school days); MA15+ 8.30pm-5am.
+au-broadcast-online,"Free TV Commercial Television Industry Code of Practice (2015, as amended)",H,3,G,not a classifiable element,high,Heat is not regulated; H level never raises a classification on its own (sexual content is captured via S). Free TV zones: G/PG any time; M 7.30pm-6am (+12-3pm school days); MA15+ 8.30pm-5am.
+au-broadcast-online,"Free TV Commercial Television Industry Code of Practice (2015, as amended)",H,4,G,not a classifiable element,high,Heat is not regulated; H level never raises a classification on its own (sexual content is captured via S). Free TV zones: G/PG any time; M 7.30pm-6am (+12-3pm school days); MA15+ 8.30pm-5am.
+au-broadcast-online,"Free TV Commercial Television Industry Code of Practice (2015, as amended)",H,5,G,not a classifiable element,high,Heat is not regulated; H level never raises a classification on its own (sexual content is captured via S). Free TV zones: G/PG any time; M 7.30pm-6am (+12-3pm school days); MA15+ 8.30pm-5am.
+au-broadcast-online,"Free TV Commercial Television Industry Code of Practice (2015, as amended)",O,0,G,,high,Free TV zones: G/PG any time; M 7.30pm-6am (+12-3pm school days); MA15+ 8.30pm-5am.
+au-broadcast-online,"Free TV Commercial Television Industry Code of Practice (2015, as amended)",O,1,G,threat to young children (G themes need 'very low sense of threat'),med,PG if peril is sustained/scary. Free TV zones: G/PG any time; M 7.30pm-6am (+12-3pm school days); MA15+ 8.30pm-5am.
+au-broadcast-online,"Free TV Commercial Television Industry Code of Practice (2015, as amended)",O,2,PG,explicitness; M if realistic violence,med,'Inexplicit and restrained' violence = PG. Free TV zones: G/PG any time; M 7.30pm-6am (+12-3pm school days); MA15+ 8.30pm-5am.
+au-broadcast-online,"Free TV Commercial Television Industry Code of Practice (2015, as amended)",O,3,M,detail/prolongation; real footage in news is unclassified,med,Grief-only O3 could be PG; war violence M or MA15+. Free TV zones: G/PG any time; M 7.30pm-6am (+12-3pm school days); MA15+ 8.30pm-5am.
+au-broadcast-online,"Free TV Commercial Television Industry Code of Practice (2015, as amended)",O,4,MA15+,"detail, prolongation, sexual-violence treatment; R18+ if detailed",med,Brutality/dub-con. Free TV zones: G/PG any time; M 7.30pm-6am (+12-3pm school days); MA15+ 8.30pm-5am.
+au-broadcast-online,"Free TV Commercial Television Industry Code of Practice (2015, as amended)",O,5,MA15+,whether darkness is psychological (MA15+ or lower) or high-impact violence (not broadcastable (exceeds MA15+)),low,O5 mixes grief and extreme violence; classification treats them very differently. Free TV zones: G/PG any time; M 7.30pm-6am (+12-3pm school days); MA15+ 8.30pm-5am.
+au-broadcast-online,"Free TV Commercial Television Industry Code of Practice (2015, as amended)",W,0-2,G,,high,Free TV zones: G/PG any time; M 7.30pm-6am (+12-3pm school days); MA15+ 8.30pm-5am.
+au-broadcast-online,"Free TV Commercial Television Industry Code of Practice (2015, as amended)",W,3-4,PG,crudeness; age-gap romance treatment,low,"Crude/shock humour may be PG or M by language tag, not W. Free TV zones: G/PG any time; M 7.30pm-6am (+12-3pm school days); MA15+ 8.30pm-5am."
+au-broadcast-online,"Free TV Commercial Television Industry Code of Practice (2015, as amended)",W,5-6,M,how adult themes are handled; MA15+ if intense,med,Step-relationships/captivity-coded/antihero = adult themes. Free TV zones: G/PG any time; M 7.30pm-6am (+12-3pm school days); MA15+ 8.30pm-5am.
+au-broadcast-online,"Free TV Commercial Television Industry Code of Practice (2015, as amended)",W,7-8,MA15+,non-consent must not be depicted as desirable; if framed romantically -> not broadcastable (exceeds MA15+),med,'Dub-con romantically framed' conflicts with MA15+ rule. Free TV zones: G/PG any time; M 7.30pm-6am (+12-3pm school days); MA15+ 8.30pm-5am.
+au-broadcast-online,"Free TV Commercial Television Industry Code of Practice (2015, as amended)",W,9-10,not broadcastable (exceeds MA15+),depiction vs reference; endorsement of sexual violence may be RC,med,Free TV zones: G/PG any time; M 7.30pm-6am (+12-3pm school days); MA15+ 8.30pm-5am.
+au-broadcast-online,ABC Code of Practice (Associated Standard: TV Program Classification) and SBS Codes of Practice,S,0,G,,high,Kissing only. ABC/SBS zone hours UNVERIFIED.
+au-broadcast-online,ABC Code of Practice (Associated Standard: TV Program Classification) and SBS Codes of Practice,S,1,G,frequency/brevity of references,med,G if brief/infrequent; usually PG for suggestive dance/innuendo. ABC/SBS zone hours UNVERIFIED.
+au-broadcast-online,ABC Code of Practice (Associated Standard: TV Program Classification) and SBS Codes of Practice,S,2,M,detail and frequency; MA15+ if implied activity contains detail,med,'Implied or simulated in a restrained way' = M. ABC/SBS zone hours UNVERIFIED.
+au-broadcast-online,ABC Code of Practice (Associated Standard: TV Program Classification) and SBS Codes of Practice,S,3,not broadcastable (exceeds MA15+),simulated vs actual,med,'Anatomically clear' exceeds MA15+ 'implied ... may contain detail'. ABC/SBS zone hours UNVERIFIED.
+au-broadcast-online,ABC Code of Practice (Associated Standard: TV Program Classification) and SBS Codes of Practice,S,4,not broadcastable (exceeds MA15+),simulated vs actual,med,High-frequency explicit. ABC/SBS zone hours UNVERIFIED.
+au-broadcast-online,ABC Code of Practice (Associated Standard: TV Program Classification) and SBS Codes of Practice,S,5,not broadcastable (exceeds MA15+),simulated vs actual; fetish in real sex = RC,med,ABC/SBS zone hours UNVERIFIED.
+au-broadcast-online,ABC Code of Practice (Associated Standard: TV Program Classification) and SBS Codes of Practice,S,6,not broadcastable (exceeds MA15+),simulated (R18+) vs actual (X18+),med,ABC/SBS zone hours UNVERIFIED.
+au-broadcast-online,ABC Code of Practice (Associated Standard: TV Program Classification) and SBS Codes of Practice,H,0,G,not a classifiable element,high,Heat is not regulated; H level never raises a classification on its own (sexual content is captured via S). ABC/SBS zone hours UNVERIFIED.
+au-broadcast-online,ABC Code of Practice (Associated Standard: TV Program Classification) and SBS Codes of Practice,H,1,G,not a classifiable element,high,Heat is not regulated; H level never raises a classification on its own (sexual content is captured via S). ABC/SBS zone hours UNVERIFIED.
+au-broadcast-online,ABC Code of Practice (Associated Standard: TV Program Classification) and SBS Codes of Practice,H,2,G,not a classifiable element,high,Heat is not regulated; H level never raises a classification on its own (sexual content is captured via S). ABC/SBS zone hours UNVERIFIED.
+au-broadcast-online,ABC Code of Practice (Associated Standard: TV Program Classification) and SBS Codes of Practice,H,3,G,not a classifiable element,high,Heat is not regulated; H level never raises a classification on its own (sexual content is captured via S). ABC/SBS zone hours UNVERIFIED.
+au-broadcast-online,ABC Code of Practice (Associated Standard: TV Program Classification) and SBS Codes of Practice,H,4,G,not a classifiable element,high,Heat is not regulated; H level never raises a classification on its own (sexual content is captured via S). ABC/SBS zone hours UNVERIFIED.
+au-broadcast-online,ABC Code of Practice (Associated Standard: TV Program Classification) and SBS Codes of Practice,H,5,G,not a classifiable element,high,Heat is not regulated; H level never raises a classification on its own (sexual content is captured via S). ABC/SBS zone hours UNVERIFIED.
+au-broadcast-online,ABC Code of Practice (Associated Standard: TV Program Classification) and SBS Codes of Practice,O,0,G,,high,ABC/SBS zone hours UNVERIFIED.
+au-broadcast-online,ABC Code of Practice (Associated Standard: TV Program Classification) and SBS Codes of Practice,O,1,G,threat to young children (G themes need 'very low sense of threat'),med,PG if peril is sustained/scary. ABC/SBS zone hours UNVERIFIED.
+au-broadcast-online,ABC Code of Practice (Associated Standard: TV Program Classification) and SBS Codes of Practice,O,2,PG,explicitness; M if realistic violence,med,'Inexplicit and restrained' violence = PG. ABC/SBS zone hours UNVERIFIED.
+au-broadcast-online,ABC Code of Practice (Associated Standard: TV Program Classification) and SBS Codes of Practice,O,3,M,detail/prolongation; real footage in news is unclassified,med,Grief-only O3 could be PG; war violence M or MA15+. ABC/SBS zone hours UNVERIFIED.
+au-broadcast-online,ABC Code of Practice (Associated Standard: TV Program Classification) and SBS Codes of Practice,O,4,MA15+,"detail, prolongation, sexual-violence treatment; R18+ if detailed",med,Brutality/dub-con. ABC/SBS zone hours UNVERIFIED.
+au-broadcast-online,ABC Code of Practice (Associated Standard: TV Program Classification) and SBS Codes of Practice,O,5,MA15+,whether darkness is psychological (MA15+ or lower) or high-impact violence (not broadcastable (exceeds MA15+)),low,O5 mixes grief and extreme violence; classification treats them very differently. ABC/SBS zone hours UNVERIFIED.
+au-broadcast-online,ABC Code of Practice (Associated Standard: TV Program Classification) and SBS Codes of Practice,W,0-2,G,,high,ABC/SBS zone hours UNVERIFIED.
+au-broadcast-online,ABC Code of Practice (Associated Standard: TV Program Classification) and SBS Codes of Practice,W,3-4,PG,crudeness; age-gap romance treatment,low,"Crude/shock humour may be PG or M by language tag, not W. ABC/SBS zone hours UNVERIFIED."
+au-broadcast-online,ABC Code of Practice (Associated Standard: TV Program Classification) and SBS Codes of Practice,W,5-6,M,how adult themes are handled; MA15+ if intense,med,Step-relationships/captivity-coded/antihero = adult themes. ABC/SBS zone hours UNVERIFIED.
+au-broadcast-online,ABC Code of Practice (Associated Standard: TV Program Classification) and SBS Codes of Practice,W,7-8,MA15+,non-consent must not be depicted as desirable; if framed romantically -> not broadcastable (exceeds MA15+),med,'Dub-con romantically framed' conflicts with MA15+ rule. ABC/SBS zone hours UNVERIFIED.
+au-broadcast-online,ABC Code of Practice (Associated Standard: TV Program Classification) and SBS Codes of Practice,W,9-10,not broadcastable (exceeds MA15+),depiction vs reference; endorsement of sexual violence may be RC,med,ABC/SBS zone hours UNVERIFIED.
+au-broadcast-online,ASTRA Subscription Broadcast Television Codes of Practice 2013,S,0,G,,high,Kissing only. No time zones; parental lock (disabling device).
+au-broadcast-online,ASTRA Subscription Broadcast Television Codes of Practice 2013,S,1,G,frequency/brevity of references,med,G if brief/infrequent; usually PG for suggestive dance/innuendo. No time zones; parental lock (disabling device).
+au-broadcast-online,ASTRA Subscription Broadcast Television Codes of Practice 2013,S,2,M,detail and frequency; MA15+ if implied activity contains detail,med,'Implied or simulated in a restrained way' = M. No time zones; parental lock (disabling device).
+au-broadcast-online,ASTRA Subscription Broadcast Television Codes of Practice 2013,S,3,R18+ (not currently broadcast); X18+ prohibited,simulated vs actual,med,'Anatomically clear' exceeds MA15+ 'implied ... may contain detail'. No time zones; parental lock (disabling device).
+au-broadcast-online,ASTRA Subscription Broadcast Television Codes of Practice 2013,S,4,R18+ (not currently broadcast); X18+ prohibited,simulated vs actual,med,High-frequency explicit. No time zones; parental lock (disabling device).
+au-broadcast-online,ASTRA Subscription Broadcast Television Codes of Practice 2013,S,5,R18+ (not currently broadcast); X18+ prohibited,simulated vs actual; fetish in real sex = RC,med,No time zones; parental lock (disabling device).
+au-broadcast-online,ASTRA Subscription Broadcast Television Codes of Practice 2013,S,6,R18+ (not currently broadcast); X18+ prohibited,simulated (R18+) vs actual (X18+),med,No time zones; parental lock (disabling device).
+au-broadcast-online,ASTRA Subscription Broadcast Television Codes of Practice 2013,H,0,G,not a classifiable element,high,Heat is not regulated; H level never raises a classification on its own (sexual content is captured via S). No time zones; parental lock (disabling device).
+au-broadcast-online,ASTRA Subscription Broadcast Television Codes of Practice 2013,H,1,G,not a classifiable element,high,Heat is not regulated; H level never raises a classification on its own (sexual content is captured via S). No time zones; parental lock (disabling device).
+au-broadcast-online,ASTRA Subscription Broadcast Television Codes of Practice 2013,H,2,G,not a classifiable element,high,Heat is not regulated; H level never raises a classification on its own (sexual content is captured via S). No time zones; parental lock (disabling device).
+au-broadcast-online,ASTRA Subscription Broadcast Television Codes of Practice 2013,H,3,G,not a classifiable element,high,Heat is not regulated; H level never raises a classification on its own (sexual content is captured via S). No time zones; parental lock (disabling device).
+au-broadcast-online,ASTRA Subscription Broadcast Television Codes of Practice 2013,H,4,G,not a classifiable element,high,Heat is not regulated; H level never raises a classification on its own (sexual content is captured via S). No time zones; parental lock (disabling device).
+au-broadcast-online,ASTRA Subscription Broadcast Television Codes of Practice 2013,H,5,G,not a classifiable element,high,Heat is not regulated; H level never raises a classification on its own (sexual content is captured via S). No time zones; parental lock (disabling device).
+au-broadcast-online,ASTRA Subscription Broadcast Television Codes of Practice 2013,O,0,G,,high,No time zones; parental lock (disabling device).
+au-broadcast-online,ASTRA Subscription Broadcast Television Codes of Practice 2013,O,1,G,threat to young children (G themes need 'very low sense of threat'),med,PG if peril is sustained/scary. No time zones; parental lock (disabling device).
+au-broadcast-online,ASTRA Subscription Broadcast Television Codes of Practice 2013,O,2,PG,explicitness; M if realistic violence,med,'Inexplicit and restrained' violence = PG. No time zones; parental lock (disabling device).
+au-broadcast-online,ASTRA Subscription Broadcast Television Codes of Practice 2013,O,3,M,detail/prolongation; real footage in news is unclassified,med,Grief-only O3 could be PG; war violence M or MA15+. No time zones; parental lock (disabling device).
+au-broadcast-online,ASTRA Subscription Broadcast Television Codes of Practice 2013,O,4,MA15+,"detail, prolongation, sexual-violence treatment; R18+ if detailed",med,Brutality/dub-con. No time zones; parental lock (disabling device).
+au-broadcast-online,ASTRA Subscription Broadcast Television Codes of Practice 2013,O,5,MA15+,whether darkness is psychological (MA15+ or lower) or high-impact violence (R18+ (not currently broadcast); X18+ prohibited),low,O5 mixes grief and extreme violence; classification treats them very differently. No time zones; parental lock (disabling device).
+au-broadcast-online,ASTRA Subscription Broadcast Television Codes of Practice 2013,W,0-2,G,,high,No time zones; parental lock (disabling device).
+au-broadcast-online,ASTRA Subscription Broadcast Television Codes of Practice 2013,W,3-4,PG,crudeness; age-gap romance treatment,low,"Crude/shock humour may be PG or M by language tag, not W. No time zones; parental lock (disabling device)."
+au-broadcast-online,ASTRA Subscription Broadcast Television Codes of Practice 2013,W,5-6,M,how adult themes are handled; MA15+ if intense,med,Step-relationships/captivity-coded/antihero = adult themes. No time zones; parental lock (disabling device).
+au-broadcast-online,ASTRA Subscription Broadcast Television Codes of Practice 2013,W,7-8,MA15+,non-consent must not be depicted as desirable; if framed romantically -> R18+ (not currently broadcast); X18+ prohibited,med,'Dub-con romantically framed' conflicts with MA15+ rule. No time zones; parental lock (disabling device).
+au-broadcast-online,ASTRA Subscription Broadcast Television Codes of Practice 2013,W,9-10,R18+ (not currently broadcast); X18+ prohibited,depiction vs reference; endorsement of sexual violence may be RC,med,No time zones; parental lock (disabling device).
+au-broadcast-online,"NCS online/streaming classification (Stage 1 pathways: approved tools, accredited classifiers, broadcast reuse)",S,0,G,,high,Kissing only. Streaming via approved tool / accredited classifier / broadcast reuse.
+au-broadcast-online,"NCS online/streaming classification (Stage 1 pathways: approved tools, accredited classifiers, broadcast reuse)",S,1,G,frequency/brevity of references,med,G if brief/infrequent; usually PG for suggestive dance/innuendo. Streaming via approved tool / accredited classifier / broadcast reuse.
+au-broadcast-online,"NCS online/streaming classification (Stage 1 pathways: approved tools, accredited classifiers, broadcast reuse)",S,2,M,detail and frequency; MA15+ if implied activity contains detail,med,'Implied or simulated in a restrained way' = M. Streaming via approved tool / accredited classifier / broadcast reuse.
+au-broadcast-online,"NCS online/streaming classification (Stage 1 pathways: approved tools, accredited classifiers, broadcast reuse)",S,3,R18+,simulated (R18+) vs actual (X18+); fetish practices in real sex -> RC,med,'Anatomically clear' exceeds MA15+ 'implied ... may contain detail'. Streaming via approved tool / accredited classifier / broadcast reuse.
+au-broadcast-online,"NCS online/streaming classification (Stage 1 pathways: approved tools, accredited classifiers, broadcast reuse)",S,4,R18+,simulated (R18+) vs actual (X18+); fetish practices in real sex -> RC,med,High-frequency explicit. Streaming via approved tool / accredited classifier / broadcast reuse.
+au-broadcast-online,"NCS online/streaming classification (Stage 1 pathways: approved tools, accredited classifiers, broadcast reuse)",S,5,R18+,simulated (R18+) vs actual (X18+); fetish practices in real sex -> RC,med,Streaming via approved tool / accredited classifier / broadcast reuse.
+au-broadcast-online,"NCS online/streaming classification (Stage 1 pathways: approved tools, accredited classifiers, broadcast reuse)",S,6,R18+,simulated (R18+) vs actual (X18+),med,Streaming via approved tool / accredited classifier / broadcast reuse.
+au-broadcast-online,"NCS online/streaming classification (Stage 1 pathways: approved tools, accredited classifiers, broadcast reuse)",H,0,G,not a classifiable element,high,Heat is not regulated; H level never raises a classification on its own (sexual content is captured via S). Streaming via approved tool / accredited classifier / broadcast reuse.
+au-broadcast-online,"NCS online/streaming classification (Stage 1 pathways: approved tools, accredited classifiers, broadcast reuse)",H,1,G,not a classifiable element,high,Heat is not regulated; H level never raises a classification on its own (sexual content is captured via S). Streaming via approved tool / accredited classifier / broadcast reuse.
+au-broadcast-online,"NCS online/streaming classification (Stage 1 pathways: approved tools, accredited classifiers, broadcast reuse)",H,2,G,not a classifiable element,high,Heat is not regulated; H level never raises a classification on its own (sexual content is captured via S). Streaming via approved tool / accredited classifier / broadcast reuse.
+au-broadcast-online,"NCS online/streaming classification (Stage 1 pathways: approved tools, accredited classifiers, broadcast reuse)",H,3,G,not a classifiable element,high,Heat is not regulated; H level never raises a classification on its own (sexual content is captured via S). Streaming via approved tool / accredited classifier / broadcast reuse.
+au-broadcast-online,"NCS online/streaming classification (Stage 1 pathways: approved tools, accredited classifiers, broadcast reuse)",H,4,G,not a classifiable element,high,Heat is not regulated; H level never raises a classification on its own (sexual content is captured via S). Streaming via approved tool / accredited classifier / broadcast reuse.
+au-broadcast-online,"NCS online/streaming classification (Stage 1 pathways: approved tools, accredited classifiers, broadcast reuse)",H,5,G,not a classifiable element,high,Heat is not regulated; H level never raises a classification on its own (sexual content is captured via S). Streaming via approved tool / accredited classifier / broadcast reuse.
+au-broadcast-online,"NCS online/streaming classification (Stage 1 pathways: approved tools, accredited classifiers, broadcast reuse)",O,0,G,,high,Streaming via approved tool / accredited classifier / broadcast reuse.
+au-broadcast-online,"NCS online/streaming classification (Stage 1 pathways: approved tools, accredited classifiers, broadcast reuse)",O,1,G,threat to young children (G themes need 'very low sense of threat'),med,PG if peril is sustained/scary. Streaming via approved tool / accredited classifier / broadcast reuse.
+au-broadcast-online,"NCS online/streaming classification (Stage 1 pathways: approved tools, accredited classifiers, broadcast reuse)",O,2,PG,explicitness; M if realistic violence,med,'Inexplicit and restrained' violence = PG. Streaming via approved tool / accredited classifier / broadcast reuse.
+au-broadcast-online,"NCS online/streaming classification (Stage 1 pathways: approved tools, accredited classifiers, broadcast reuse)",O,3,M,detail/prolongation; real footage in news is unclassified,med,Grief-only O3 could be PG; war violence M or MA15+. Streaming via approved tool / accredited classifier / broadcast reuse.
+au-broadcast-online,"NCS online/streaming classification (Stage 1 pathways: approved tools, accredited classifiers, broadcast reuse)",O,4,MA15+,"detail, prolongation, sexual-violence treatment; R18+ if detailed",med,Brutality/dub-con. Streaming via approved tool / accredited classifier / broadcast reuse.
+au-broadcast-online,"NCS online/streaming classification (Stage 1 pathways: approved tools, accredited classifiers, broadcast reuse)",O,5,MA15+,psychological (M-MA15+) vs high-impact violence (R18+) vs promotion/instruction (RC),low,O5 mixes grief and extreme violence; classification treats them very differently. Streaming via approved tool / accredited classifier / broadcast reuse.
+au-broadcast-online,"NCS online/streaming classification (Stage 1 pathways: approved tools, accredited classifiers, broadcast reuse)",W,0-2,G,,high,Streaming via approved tool / accredited classifier / broadcast reuse.
+au-broadcast-online,"NCS online/streaming classification (Stage 1 pathways: approved tools, accredited classifiers, broadcast reuse)",W,3-4,PG,crudeness; age-gap romance treatment,low,"Crude/shock humour may be PG or M by language tag, not W. Streaming via approved tool / accredited classifier / broadcast reuse."
+au-broadcast-online,"NCS online/streaming classification (Stage 1 pathways: approved tools, accredited classifiers, broadcast reuse)",W,5-6,M,how adult themes are handled; MA15+ if intense,med,Step-relationships/captivity-coded/antihero = adult themes. Streaming via approved tool / accredited classifier / broadcast reuse.
+au-broadcast-online,"NCS online/streaming classification (Stage 1 pathways: approved tools, accredited classifiers, broadcast reuse)",W,7-8,MA15+,non-consent must not be depicted as desirable; if framed romantically -> R18+ (X18+ if actual sex; RC if fetish/sexual violence endorsed),med,'Dub-con romantically framed' conflicts with MA15+ rule. Streaming via approved tool / accredited classifier / broadcast reuse.
+au-broadcast-online,"NCS online/streaming classification (Stage 1 pathways: approved tools, accredited classifiers, broadcast reuse)",W,9-10,R18+,implied vs detailed; endorsement of sexual violence -> RC,med,Streaming via approved tool / accredited classifier / broadcast reuse.
+au-broadcast-online,Online Safety Act 2021 class 1/2 material and eSafety Phase 2 age-restricted material codes,S,0,none (not class 1/2),,high,
+au-broadcast-online,Online Safety Act 2021 class 1/2 material and eSafety Phase 2 age-restricted material codes,S,1,none (not class 1/2),,high,
+au-broadcast-online,Online Safety Act 2021 class 1/2 material and eSafety Phase 2 age-restricted material codes,S,2,none (not class 1/2),,med,MA15+-level sex is outside class 2.
+au-broadcast-online,Online Safety Act 2021 class 1/2 material and eSafety Phase 2 age-restricted material codes,S,3,Class 2B,simulated (2B) vs actual (2A); depicting minors -> 1A,med,Phase 2 age-restricted material.
+au-broadcast-online,Online Safety Act 2021 class 1/2 material and eSafety Phase 2 age-restricted material codes,S,4,Class 2B,simulated vs actual (2A),med,
+au-broadcast-online,Online Safety Act 2021 class 1/2 material and eSafety Phase 2 age-restricted material codes,S,5,Class 2B,simulated (2B) vs actual fetish pornography (1C),med,
+au-broadcast-online,Online Safety Act 2021 class 1/2 material and eSafety Phase 2 age-restricted material codes,S,6,Class 2B,simulated (2B) vs actual (2A) vs fetish (1C),med,
+au-broadcast-online,Online Safety Act 2021 class 1/2 material and eSafety Phase 2 age-restricted material codes,H,0,none (not class 1/2),not a classifiable element,high,Heat is irrelevant to class 1/2.
+au-broadcast-online,Online Safety Act 2021 class 1/2 material and eSafety Phase 2 age-restricted material codes,H,1,none (not class 1/2),not a classifiable element,high,Heat is irrelevant to class 1/2.
+au-broadcast-online,Online Safety Act 2021 class 1/2 material and eSafety Phase 2 age-restricted material codes,H,2,none (not class 1/2),not a classifiable element,high,Heat is irrelevant to class 1/2.
+au-broadcast-online,Online Safety Act 2021 class 1/2 material and eSafety Phase 2 age-restricted material codes,H,3,none (not class 1/2),not a classifiable element,high,Heat is irrelevant to class 1/2.
+au-broadcast-online,Online Safety Act 2021 class 1/2 material and eSafety Phase 2 age-restricted material codes,H,4,none (not class 1/2),not a classifiable element,high,Heat is irrelevant to class 1/2.
+au-broadcast-online,Online Safety Act 2021 class 1/2 material and eSafety Phase 2 age-restricted material codes,H,5,none (not class 1/2),not a classifiable element,high,Heat is irrelevant to class 1/2.
+au-broadcast-online,Online Safety Act 2021 class 1/2 material and eSafety Phase 2 age-restricted material codes,O,0,none (not class 1/2),,high,
+au-broadcast-online,Online Safety Act 2021 class 1/2 material and eSafety Phase 2 age-restricted material codes,O,1,none (not class 1/2),promotion/instruction of crime or drugs -> 1B at any level,high,
+au-broadcast-online,Online Safety Act 2021 class 1/2 material and eSafety Phase 2 age-restricted material codes,O,2,none (not class 1/2),promotion/instruction -> 1B,high,
+au-broadcast-online,Online Safety Act 2021 class 1/2 material and eSafety Phase 2 age-restricted material codes,O,3,none (not class 1/2),real violence footage; promotion/instruction -> 1B,med,
+au-broadcast-online,Online Safety Act 2021 class 1/2 material and eSafety Phase 2 age-restricted material codes,O,4,none (not class 1/2),detail/realism -> 2B (high-impact violence),low,
+au-broadcast-online,Online Safety Act 2021 class 1/2 material and eSafety Phase 2 age-restricted material codes,O,5,Class 2B,"fictional high-impact (2B) vs extreme real/promoted violence incl. sexual violence, torture (1A)",med,Phase 2 'high-impact violence'.
+au-broadcast-online,Online Safety Act 2021 class 1/2 material and eSafety Phase 2 age-restricted material codes,W,0-2,none (not class 1/2),,high,
+au-broadcast-online,Online Safety Act 2021 class 1/2 material and eSafety Phase 2 age-restricted material codes,W,3-4,none (not class 1/2),,high,
+au-broadcast-online,Online Safety Act 2021 class 1/2 material and eSafety Phase 2 age-restricted material codes,W,5-6,none (not class 1/2),,med,
+au-broadcast-online,Online Safety Act 2021 class 1/2 material and eSafety Phase 2 age-restricted material codes,W,7-8,none (not class 1/2),depicted vs referenced; with S>=3 -> 2B,low,
+au-broadcast-online,Online Safety Act 2021 class 1/2 material and eSafety Phase 2 age-restricted material codes,W,9-10,Class 2B,endorsement/promotion of sexual violence -> 1A,low,"W measures taboo, not impact; the class boundary is treatment."
+au-broadcast-online,Online Safety Act 2021 Part 4A social media minimum age (under-16),S,0,n/a (account rule),"platform type and user age, not content",high,Under-16 restriction applies to holding an account on a covered platform regardless of content level.
+au-broadcast-online,Online Safety Act 2021 Part 4A social media minimum age (under-16),S,1,n/a (account rule),"platform type and user age, not content",high,Under-16 restriction applies to holding an account on a covered platform regardless of content level.
+au-broadcast-online,Online Safety Act 2021 Part 4A social media minimum age (under-16),S,2,n/a (account rule),"platform type and user age, not content",high,Under-16 restriction applies to holding an account on a covered platform regardless of content level.
+au-broadcast-online,Online Safety Act 2021 Part 4A social media minimum age (under-16),S,3,n/a (account rule),"platform type and user age, not content",high,Under-16 restriction applies to holding an account on a covered platform regardless of content level.
+au-broadcast-online,Online Safety Act 2021 Part 4A social media minimum age (under-16),S,4,n/a (account rule),"platform type and user age, not content",high,Under-16 restriction applies to holding an account on a covered platform regardless of content level.
+au-broadcast-online,Online Safety Act 2021 Part 4A social media minimum age (under-16),S,5,n/a (account rule),"platform type and user age, not content",high,Under-16 restriction applies to holding an account on a covered platform regardless of content level.
+au-broadcast-online,Online Safety Act 2021 Part 4A social media minimum age (under-16),S,6,n/a (account rule),"platform type and user age, not content",high,Under-16 restriction applies to holding an account on a covered platform regardless of content level.
+au-broadcast-online,Online Safety Act 2021 Part 4A social media minimum age (under-16),H,0,n/a (account rule),"platform type and user age, not content",high,Under-16 restriction applies to holding an account on a covered platform regardless of content level.
+au-broadcast-online,Online Safety Act 2021 Part 4A social media minimum age (under-16),H,1,n/a (account rule),"platform type and user age, not content",high,Under-16 restriction applies to holding an account on a covered platform regardless of content level.
+au-broadcast-online,Online Safety Act 2021 Part 4A social media minimum age (under-16),H,2,n/a (account rule),"platform type and user age, not content",high,Under-16 restriction applies to holding an account on a covered platform regardless of content level.
+au-broadcast-online,Online Safety Act 2021 Part 4A social media minimum age (under-16),H,3,n/a (account rule),"platform type and user age, not content",high,Under-16 restriction applies to holding an account on a covered platform regardless of content level.
+au-broadcast-online,Online Safety Act 2021 Part 4A social media minimum age (under-16),H,4,n/a (account rule),"platform type and user age, not content",high,Under-16 restriction applies to holding an account on a covered platform regardless of content level.
+au-broadcast-online,Online Safety Act 2021 Part 4A social media minimum age (under-16),H,5,n/a (account rule),"platform type and user age, not content",high,Under-16 restriction applies to holding an account on a covered platform regardless of content level.
+au-broadcast-online,Online Safety Act 2021 Part 4A social media minimum age (under-16),O,0,n/a (account rule),"platform type and user age, not content",high,Under-16 restriction applies to holding an account on a covered platform regardless of content level.
+au-broadcast-online,Online Safety Act 2021 Part 4A social media minimum age (under-16),O,1,n/a (account rule),"platform type and user age, not content",high,Under-16 restriction applies to holding an account on a covered platform regardless of content level.
+au-broadcast-online,Online Safety Act 2021 Part 4A social media minimum age (under-16),O,2,n/a (account rule),"platform type and user age, not content",high,Under-16 restriction applies to holding an account on a covered platform regardless of content level.
+au-broadcast-online,Online Safety Act 2021 Part 4A social media minimum age (under-16),O,3,n/a (account rule),"platform type and user age, not content",high,Under-16 restriction applies to holding an account on a covered platform regardless of content level.
+au-broadcast-online,Online Safety Act 2021 Part 4A social media minimum age (under-16),O,4,n/a (account rule),"platform type and user age, not content",high,Under-16 restriction applies to holding an account on a covered platform regardless of content level.
+au-broadcast-online,Online Safety Act 2021 Part 4A social media minimum age (under-16),O,5,n/a (account rule),"platform type and user age, not content",high,Under-16 restriction applies to holding an account on a covered platform regardless of content level.
+au-broadcast-online,Online Safety Act 2021 Part 4A social media minimum age (under-16),W,0-2,n/a (account rule),"platform type and user age, not content",high,Under-16 restriction applies to holding an account on a covered platform regardless of content level.
+au-broadcast-online,Online Safety Act 2021 Part 4A social media minimum age (under-16),W,3-4,n/a (account rule),"platform type and user age, not content",high,Under-16 restriction applies to holding an account on a covered platform regardless of content level.
+au-broadcast-online,Online Safety Act 2021 Part 4A social media minimum age (under-16),W,5-6,n/a (account rule),"platform type and user age, not content",high,Under-16 restriction applies to holding an account on a covered platform regardless of content level.
+au-broadcast-online,Online Safety Act 2021 Part 4A social media minimum age (under-16),W,7-8,n/a (account rule),"platform type and user age, not content",high,Under-16 restriction applies to holding an account on a covered platform regardless of content level.
+au-broadcast-online,Online Safety Act 2021 Part 4A social media minimum age (under-16),W,9-10,n/a (account rule),"platform type and user age, not content",high,Under-16 restriction applies to holding an account on a covered platform regardless of content level.
+games,AU-Games,S,0,G,,med,
+games,AU-Games,S,1,PG,discretion; G if very discreetly implied; M if prominent,med,Implied sex only 'very discreetly' at G
+games,AU-Games,S,2,MA15+,games text says sex 'implied' at MA15+; on-page discreet sex may need R18+,low,
+games,AU-Games,S,3,R18+,RC if explicit and realistic,med,No X18+ for games
+games,AU-Games,S,4,R18+,RC if realistic or reward-linked,med,
+games,AU-Games,S,5,R18+,RC if fetish gratuitous/exploitative/offensive,med,
+games,AU-Games,S,6,R18+,RC if explicit and realistic; often RC,med,
+games,AU-Games,H,0,G,not regulated; depends on any sexual content,high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+games,AU-Games,H,1,G,not regulated; depends on any sexual content,high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+games,AU-Games,H,2,G,not regulated; depends on any sexual content,high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+games,AU-Games,H,3,G,not regulated; depends on any sexual content,high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+games,AU-Games,H,4,G,not regulated; depends on any sexual content,high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+games,AU-Games,H,5,G,not regulated; depends on any sexual content,high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+games,AU-Games,O,0,G,,med,
+games,AU-Games,O,1,G,PG if fear/threat higher or player-perpetrated,med,interactivity can raise impact
+games,AU-Games,O,2,PG,"M if realistic, frequent, first-person or rewarded",med,interactivity
+games,AU-Games,O,3,M,MA15+ if strong realistic violence; war themes,med,justification
+games,AU-Games,O,4,MA15+,"R18+ if high impact, interactive realistic injury/death, or sexual violence",med,dub-con component
+games,AU-Games,O,5,R18+,RC if excessive/prolonged/realistic cruelty or reward-linked sexual violence,med,
+games,AU-Games,W,0-2,G,,med,
+games,AU-Games,W,3-4,PG,M for aggressive crude humour or moderate themes,med,
+games,AU-Games,W,5-6,M,MA15+ depending on treatment,med,
+games,AU-Games,W,7-8,R18+,"RC if implied sexual violence is interactive, unjustified or rewarded",med,dub-con framed
+games,AU-Games,W,9-10,R18+,RC if interactive/rewarded; RC for incest/fetish if exploitative,med,
+games,IARC-Generic,S,0,3+,,low,
+games,IARC-Generic,S,1,12+,7+ never; text silent on innuendo,low,inferred
+games,IARC-Generic,S,2,16+,,low,
+games,IARC-Generic,S,3,18+,,low,
+games,IARC-Generic,S,4,18+,,low,
+games,IARC-Generic,S,5,18+,,low,
+games,IARC-Generic,S,6,18+,may be refused by storefront/national law,low,
+games,IARC-Generic,H,0,3+,not regulated,high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+games,IARC-Generic,H,1,3+,not regulated,high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+games,IARC-Generic,H,2,3+,not regulated,high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+games,IARC-Generic,H,3,3+,not regulated,high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+games,IARC-Generic,H,4,3+,not regulated,high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+games,IARC-Generic,H,5,3+,not regulated,high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+games,IARC-Generic,O,0,3+,,low,
+games,IARC-Generic,O,1,7+,3+ if only comic peril; fear triggers 7+,low,
+games,IARC-Generic,O,2,12+,16+ if realistic violence,low,
+games,IARC-Generic,O,3,16+,18+ if graphic,low,
+games,IARC-Generic,O,4,18+,,low,
+games,IARC-Generic,O,5,18+,,low,
+games,IARC-Generic,W,0-2,3+,,low,
+games,IARC-Generic,W,3-4,12+,depends on language/crude content,low,
+games,IARC-Generic,W,5-6,16+,,low,
+games,IARC-Generic,W,7-8,18+,,low,
+games,IARC-Generic,W,9-10,18+,,low,
+games,PEGI,S,0,PEGI 3,,med,
+games,PEGI,S,1,PEGI 12,innuendo/posturing,med,
+games,PEGI,S,2,PEGI 16,erotic nudity/intercourse without visible genitals,med,
+games,PEGI,S,3,PEGI 18,,med,
+games,PEGI,S,4,PEGI 18,,med,
+games,PEGI,S,5,PEGI 18,,med,
+games,PEGI,S,6,PEGI 18,national law may restrict,med,
+games,PEGI,H,0,PEGI 3,not regulated,high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+games,PEGI,H,1,PEGI 3,not regulated,high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+games,PEGI,H,2,PEGI 3,not regulated,high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+games,PEGI,H,3,PEGI 3,not regulated,high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+games,PEGI,H,4,PEGI 3,not regulated,high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+games,PEGI,H,5,PEGI 3,not regulated,high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+games,PEGI,O,0,PEGI 3,,med,
+games,PEGI,O,1,PEGI 7,PEGI 3 excludes any frightening content,med,SHOW O1 includes mild scares
+games,PEGI,O,2,PEGI 12,PEGI 16 if violence realistic to humans; fantasy vs realism,med,
+games,PEGI,O,3,PEGI 16,PEGI 18 if gross violence or against defenceless,med,
+games,PEGI,O,4,PEGI 18,,med,
+games,PEGI,O,5,PEGI 18,,med,
+games,PEGI,W,0-2,PEGI 3,,med,
+games,PEGI,W,3-4,PEGI 12,no crude-humour descriptor; depends on language,med,
+games,PEGI,W,5-6,PEGI 16,,med,
+games,PEGI,W,7-8,PEGI 18,discrimination always 18,med,
+games,PEGI,W,9-10,PEGI 18,,med,
+games,ESRB,S,0,E,,med,
+games,ESRB,S,1,E10+,T if more than minimal suggestive themes,med,
+games,ESRB,S,2,M,T possible for Sexual Themes (references only),med,
+games,ESRB,S,3,M,AO if graphic,med,
+games,ESRB,S,4,AO,M if non-graphic,med,
+games,ESRB,S,5,AO,,med,
+games,ESRB,S,6,AO,,med,
+games,ESRB,H,0,E,not regulated,high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+games,ESRB,H,1,E,not regulated,high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+games,ESRB,H,2,E,not regulated,high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+games,ESRB,H,3,E,not regulated,high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+games,ESRB,H,4,E,not regulated,high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+games,ESRB,H,5,E,not regulated,high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+games,ESRB,O,0,E,,med,
+games,ESRB,O,1,E,E10+ for more fantasy violence,med,
+games,ESRB,O,2,T,E10+ if fantasy/cartoon only,med,
+games,ESRB,O,3,M,T if not intense/realistic,med,
+games,ESRB,O,4,M,,med,
+games,ESRB,O,5,M,AO if prolonged intense violence,med,
+games,ESRB,W,0-2,E,,med,
+games,ESRB,W,3-4,T,E10+ for mild crude humour,med,
+games,ESRB,W,5-6,T,M depending on treatment,med,
+games,ESRB,W,7-8,M,AO if sexual violence graphic,med,
+games,ESRB,W,9-10,AO,M possible if non-sexual taboo,med,
+games,USK,S,0,USK 0,,low,
+games,USK,S,1,USK 12,inferred,low,
+games,USK,S,2,USK 16,inferred,low,
+games,USK,S,3,USK 18,,low,
+games,USK,S,4,USK 18,,low,
+games,USK,S,5,USK 18,not ratable if pornographic,low,
+games,USK,S,6,not ratable,pornography outside USK rating,low,
+games,USK,H,0,USK 0,not regulated,high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+games,USK,H,1,USK 0,not regulated,high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+games,USK,H,2,USK 0,not regulated,high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+games,USK,H,3,USK 0,not regulated,high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+games,USK,H,4,USK 0,not regulated,high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+games,USK,H,5,USK 0,not regulated,high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+games,USK,O,0,USK 0,,low,
+games,USK,O,1,USK 6,scary moments,low,
+games,USK,O,2,USK 12,USK 16 if realistic,low,
+games,USK,O,3,USK 16,USK 18 if explicit,low,
+games,USK,O,4,USK 18,,low,
+games,USK,O,5,USK 18,may be refused/indexed,low,UNVERIFIED
+games,USK,W,0-2,USK 0,,low,
+games,USK,W,3-4,USK 12,,low,
+games,USK,W,5-6,USK 16,,low,
+games,USK,W,7-8,USK 18,,low,
+games,USK,W,9-10,USK 18,,low,
+games,CERO,S,0,A,,low,
+games,CERO,S,1,B,UNVERIFIED,low,
+games,CERO,S,2,C,D depending on treatment; UNVERIFIED,low,
+games,CERO,S,3,Z,explicit genital depiction reportedly not ratable; UNVERIFIED,low,
+games,CERO,S,4,Z,UNVERIFIED,low,
+games,CERO,S,5,not ratable,UNVERIFIED,low,
+games,CERO,S,6,not ratable,UNVERIFIED,low,
+games,CERO,H,0,A,not regulated (CERO has a 'love' icon - UNVERIFIED),high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+games,CERO,H,1,A,not regulated (CERO has a 'love' icon - UNVERIFIED),high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+games,CERO,H,2,A,not regulated (CERO has a 'love' icon - UNVERIFIED),high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+games,CERO,H,3,A,not regulated (CERO has a 'love' icon - UNVERIFIED),high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+games,CERO,H,4,A,not regulated (CERO has a 'love' icon - UNVERIFIED),high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+games,CERO,H,5,A,not regulated (CERO has a 'love' icon - UNVERIFIED),high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+games,CERO,O,0,A,,low,
+games,CERO,O,1,A,B if horror,low,
+games,CERO,O,2,B,C if realistic,low,
+games,CERO,O,3,C,D,low,
+games,CERO,O,4,D,Z if extreme,low,
+games,CERO,O,5,Z,,low,
+games,CERO,W,0-2,A,,low,
+games,CERO,W,3-4,B,,low,
+games,CERO,W,5-6,C,D,low,
+games,CERO,W,7-8,Z,,low,
+games,CERO,W,9-10,Z,not ratable if extreme sexual,low,
+games,GRAC,S,0,All,UNVERIFIED,low,
+games,GRAC,S,1,12,UNVERIFIED,low,
+games,GRAC,S,2,15,UNVERIFIED,low,
+games,GRAC,S,3,18 (Youth not permitted),UNVERIFIED,low,
+games,GRAC,S,4,18,UNVERIFIED,low,
+games,GRAC,S,5,18,may be refused,low,UNVERIFIED
+games,GRAC,S,6,refused,UNVERIFIED,low,
+games,GRAC,H,0,All,not regulated,high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+games,GRAC,H,1,All,not regulated,high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+games,GRAC,H,2,All,not regulated,high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+games,GRAC,H,3,All,not regulated,high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+games,GRAC,H,4,All,not regulated,high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+games,GRAC,H,5,All,not regulated,high,Romance intensity is not a classifiable element; H never raises a games rating on its own.
+games,GRAC,O,0,All,,low,
+games,GRAC,O,1,All,12 if fear,low,
+games,GRAC,O,2,12,15 if realistic,low,
+games,GRAC,O,3,15,18,low,
+games,GRAC,O,4,18,,low,
+games,GRAC,O,5,18,,low,
+games,GRAC,W,0-2,All,,low,
+games,GRAC,W,3-4,12,,low,
+games,GRAC,W,5-6,15,,low,
+games,GRAC,W,7-8,18,,low,
+games,GRAC,W,9-10,18,refusal possible,low,
+intl-film-tv,BBFC,S,0,U,,high,Kissing fine at U.
+intl-film-tv,BBFC,S,1,PG,"explicitness, brevity, frequency, justification",high,"Implied, discreet, infrequent."
+intl-film-tv,BBFC,S,2,12A/12,"explicitness, brevity, frequency, justification",med,Brief and discreet; longer/frequent -> 15 (stricter since 2024).
+intl-film-tv,BBFC,S,3,18,"explicitness, brevity, frequency, justification",med,"Anatomically clear, multiple scenes; brief graphic detail can be 15."
+intl-film-tv,BBFC,S,4,18,"explicitness, brevity, frequency, justification",med,
+intl-film-tv,BBFC,S,5,18,consent clarity; real vs simulated,med,Real sex -> R18; non-consensual or harmful -> cut.
+intl-film-tv,BBFC,S,6,18,real vs simulated,med,Real sex works -> R18.
+intl-film-tv,BBFC,H,0,U,,high,Romance without sex is not regulated.
+intl-film-tv,BBFC,H,1,U,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+intl-film-tv,BBFC,H,2,U,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+intl-film-tv,BBFC,H,3,U,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+intl-film-tv,BBFC,H,4,U,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+intl-film-tv,BBFC,H,5,U,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+intl-film-tv,BBFC,O,0,U,,high,
+intl-film-tv,BBFC,O,1,U,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",high,"Very mild threat, reassuring."
+intl-film-tv,BBFC,O,2,PG,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",med,Mild violence; more impact if justified.
+intl-film-tv,BBFC,O,3,12A/12,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",med,Moderate threat; war/trauma with restraint.
+intl-film-tv,BBFC,O,4,15,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",med,Strong violence/threat; sustained sadism -> 18.
+intl-film-tv,BBFC,O,5,15,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real; sadistic or sexual violence",low,Grief/war O5 typically 15; torture/sadism 18 or cuts.
+intl-film-tv,BBFC,W,0-2,U,,high,
+intl-film-tv,BBFC,W,3-4,U,,med,Age gap without sex unregulated.
+intl-film-tv,BBFC,W,5-6,U,themes; sexual content,low,Captivity-coded fairy-tale romance routinely U.
+intl-film-tv,BBFC,W,7-8,15,"whether sexual violence is implied, referenced, depicted or eroticised/endorsed",med,12A only implies rape; romantic framing reads as endorsement.
+intl-film-tv,BBFC,W,9-10,18,"whether sexual violence is implied, referenced, depicted or eroticised/endorsed",med,Eroticised non-con 'made to look appealing' may be cut at 18.
+intl-film-tv,MPA,S,0,G,,high,
+intl-film-tv,MPA,S,1,PG,"explicitness, brevity, frequency, justification",med,No 'sex scenes' at G.
+intl-film-tv,MPA,S,2,PG-13,"explicitness, brevity, frequency, justification",med,Nudity generally not sexually oriented.
+intl-film-tv,MPA,S,3,R,"explicitness, brevity, frequency, justification",med,
+intl-film-tv,MPA,S,4,R,"explicitness, brevity, frequency, justification",med,NC-17 if very graphic.
+intl-film-tv,MPA,S,5,R,"explicitness, brevity, frequency, justification",low,Fifty Shades = R.
+intl-film-tv,MPA,S,6,NC-17,"explicitness, brevity, frequency, justification",med,Or unrated.
+intl-film-tv,MPA,H,0,G,,high,Romance without sex is not regulated.
+intl-film-tv,MPA,H,1,G,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+intl-film-tv,MPA,H,2,G,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+intl-film-tv,MPA,H,3,G,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+intl-film-tv,MPA,H,4,G,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+intl-film-tv,MPA,H,5,G,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+intl-film-tv,MPA,O,0,G,,high,
+intl-film-tv,MPA,O,1,G,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",med,
+intl-film-tv,MPA,O,2,PG,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",med,
+intl-film-tv,MPA,O,3,PG-13,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",med,Not realistic+extreme or persistent.
+intl-film-tv,MPA,O,4,R,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",med,
+intl-film-tv,MPA,O,5,R,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",med,NC-17 for extreme cases.
+intl-film-tv,MPA,W,0-2,G,,high,
+intl-film-tv,MPA,W,3-4,G,,med,
+intl-film-tv,MPA,W,5-6,G,themes,low,
+intl-film-tv,MPA,W,7-8,PG-13,"whether sexual violence is implied, referenced, depicted or eroticised/endorsed",low,R if depicted.
+intl-film-tv,MPA,W,9-10,R,"whether sexual violence is implied, referenced, depicted or eroticised/endorsed",med,NC-17 if 'aberrational' content strong.
+intl-film-tv,US TV Parental Guidelines,S,0,TV-Y,,high,
+intl-film-tv,US TV Parental Guidelines,S,1,TV-PG,"explicitness, brevity, frequency, justification",med,'some sexual situations' (S).
+intl-film-tv,US TV Parental Guidelines,S,2,TV-14,"explicitness, brevity, frequency, justification",med,'intense sexual situations'.
+intl-film-tv,US TV Parental Guidelines,S,3,TV-MA,"explicitness, brevity, frequency, justification",med,'explicit sexual activity'.
+intl-film-tv,US TV Parental Guidelines,S,4,TV-MA,,med,
+intl-film-tv,US TV Parental Guidelines,S,5,TV-MA,,med,
+intl-film-tv,US TV Parental Guidelines,S,6,TV-MA,,low,Rarely on rated TV.
+intl-film-tv,US TV Parental Guidelines,H,0,TV-Y,,high,Romance without sex is not regulated.
+intl-film-tv,US TV Parental Guidelines,H,1,TV-Y,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+intl-film-tv,US TV Parental Guidelines,H,2,TV-Y,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+intl-film-tv,US TV Parental Guidelines,H,3,TV-Y,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+intl-film-tv,US TV Parental Guidelines,H,4,TV-Y,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+intl-film-tv,US TV Parental Guidelines,H,5,TV-Y,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+intl-film-tv,US TV Parental Guidelines,O,0,TV-Y,,high,
+intl-film-tv,US TV Parental Guidelines,O,1,TV-Y7,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",med,May frighten under-7s.
+intl-film-tv,US TV Parental Guidelines,O,2,TV-PG,fantasy vs real,med,TV-Y7-FV if fantasy.
+intl-film-tv,US TV Parental Guidelines,O,3,TV-14,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",med,
+intl-film-tv,US TV Parental Guidelines,O,4,TV-14,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",low,TV-MA if graphic.
+intl-film-tv,US TV Parental Guidelines,O,5,TV-MA,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",med,
+intl-film-tv,US TV Parental Guidelines,W,0-2,TV-Y,,high,
+intl-film-tv,US TV Parental Guidelines,W,3-4,TV-G,,low,
+intl-film-tv,US TV Parental Guidelines,W,5-6,TV-G,themes,low,
+intl-film-tv,US TV Parental Guidelines,W,7-8,TV-14,"whether sexual violence is implied, referenced, depicted or eroticised/endorsed",low,
+intl-film-tv,US TV Parental Guidelines,W,9-10,TV-MA,"whether sexual violence is implied, referenced, depicted or eroticised/endorsed",med,
+intl-film-tv,NZ Classification Office/FVLB,S,0,G,,med,
+intl-film-tv,NZ Classification Office/FVLB,S,1,PG,"explicitness, brevity, frequency, justification",low,
+intl-film-tv,NZ Classification Office/FVLB,S,2,M,"explicitness, brevity, frequency, justification",low,Advisory only.
+intl-film-tv,NZ Classification Office/FVLB,S,3,R16,"explicitness, brevity, frequency, justification",low,
+intl-film-tv,NZ Classification Office/FVLB,S,4,R18,"explicitness, brevity, frequency, justification",low,
+intl-film-tv,NZ Classification Office/FVLB,S,5,R18,"explicitness, brevity, frequency, justification; coercion",low,Objectionable if it promotes sexual coercion.
+intl-film-tv,NZ Classification Office/FVLB,S,6,R18,s3 promotion test,low,
+intl-film-tv,NZ Classification Office/FVLB,H,0,G,,high,Romance without sex is not regulated.
+intl-film-tv,NZ Classification Office/FVLB,H,1,G,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+intl-film-tv,NZ Classification Office/FVLB,H,2,G,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+intl-film-tv,NZ Classification Office/FVLB,H,3,G,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+intl-film-tv,NZ Classification Office/FVLB,H,4,G,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+intl-film-tv,NZ Classification Office/FVLB,H,5,G,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+intl-film-tv,NZ Classification Office/FVLB,O,0,G,,med,
+intl-film-tv,NZ Classification Office/FVLB,O,1,PG,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",low,'some scenes may be scary'.
+intl-film-tv,NZ Classification Office/FVLB,O,2,PG,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",low,
+intl-film-tv,NZ Classification Office/FVLB,O,3,M,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",low,R13 if restricted.
+intl-film-tv,NZ Classification Office/FVLB,O,4,R15,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",low,
+intl-film-tv,NZ Classification Office/FVLB,O,5,R16,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real; s3(2)(f) torture/extreme cruelty",low,Objectionable if it promotes torture/extreme cruelty.
+intl-film-tv,NZ Classification Office/FVLB,W,0-2,G,,med,
+intl-film-tv,NZ Classification Office/FVLB,W,3-4,G,,low,
+intl-film-tv,NZ Classification Office/FVLB,W,5-6,G,themes,low,
+intl-film-tv,NZ Classification Office/FVLB,W,7-8,M,"whether sexual violence is implied, referenced, depicted or eroticised/endorsed",low,R13/R16 likely if restricted.
+intl-film-tv,NZ Classification Office/FVLB,W,9-10,R18,"whether sexual violence is implied, referenced, depicted or eroticised/endorsed; s3(2)(b)",low,Objectionable if it promotes/supports sexual coercion.
+intl-film-tv,Kijkwijzer,S,0,AL,,med,Kissing triggers seks pictogram but not age.
+intl-film-tv,Kijkwijzer,S,1,9,"explicitness, brevity, frequency, justification",low,Sex not addressed under 12; 12 if acts shown.
+intl-film-tv,Kijkwijzer,S,2,12,"explicitness, brevity, frequency, justification",med,'sexual language or acts' at 12.
+intl-film-tv,Kijkwijzer,S,3,16,"explicitness, brevity, frequency, justification",med,Explicit acts/visible genitals at 16.
+intl-film-tv,Kijkwijzer,S,4,16,"explicitness, brevity, frequency, justification",med,
+intl-film-tv,Kijkwijzer,S,5,16,"explicitness, brevity, frequency, justification",low,18 if extreme.
+intl-film-tv,Kijkwijzer,S,6,18,,med,
+intl-film-tv,Kijkwijzer,H,0,AL,,high,Romance without sex is not regulated.
+intl-film-tv,Kijkwijzer,H,1,AL,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+intl-film-tv,Kijkwijzer,H,2,AL,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+intl-film-tv,Kijkwijzer,H,3,AL,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+intl-film-tv,Kijkwijzer,H,4,AL,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+intl-film-tv,Kijkwijzer,H,5,AL,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+intl-film-tv,Kijkwijzer,O,0,AL,,med,
+intl-film-tv,Kijkwijzer,O,1,6,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",med,"Monsters, threats."
+intl-film-tv,Kijkwijzer,O,2,9,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",med,"Mild horror, injured people."
+intl-film-tv,Kijkwijzer,O,3,12,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",med,"Hard violence, bloody injuries."
+intl-film-tv,Kijkwijzer,O,4,16,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",med,Merciless violence.
+intl-film-tv,Kijkwijzer,O,5,16,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",low,18 if extreme.
+intl-film-tv,Kijkwijzer,W,0-2,AL,,med,
+intl-film-tv,Kijkwijzer,W,3-4,AL,,low,
+intl-film-tv,Kijkwijzer,W,5-6,AL,fear/realism,low,Captivity may trigger angst -> 6/9.
+intl-film-tv,Kijkwijzer,W,7-8,16,"whether sexual violence is implied, referenced, depicted or eroticised/endorsed",low,Sexual violence first listed at 16.
+intl-film-tv,Kijkwijzer,W,9-10,16,"whether sexual violence is implied, referenced, depicted or eroticised/endorsed",low,18 if extreme.
+intl-film-tv,FSK,S,0,0,,low,
+intl-film-tv,FSK,S,1,12,"explicitness, brevity, frequency, justification",low,Per-age sex criteria not published in sources found.
+intl-film-tv,FSK,S,2,12,"explicitness, brevity, frequency, justification",low,
+intl-film-tv,FSK,S,3,16,"explicitness, brevity, frequency, justification",low,'sexuelle Szenen' at 16.
+intl-film-tv,FSK,S,4,16,"explicitness, brevity, frequency, justification",low,
+intl-film-tv,FSK,S,5,18,"explicitness, brevity, frequency, justification",low,
+intl-film-tv,FSK,S,6,18,pornography law,low,
+intl-film-tv,FSK,H,0,0,,high,Romance without sex is not regulated.
+intl-film-tv,FSK,H,1,0,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+intl-film-tv,FSK,H,2,0,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+intl-film-tv,FSK,H,3,0,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+intl-film-tv,FSK,H,4,0,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+intl-film-tv,FSK,H,5,0,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+intl-film-tv,FSK,O,0,0,,low,
+intl-film-tv,FSK,O,1,6,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",low,Brief threat that doesn't linger.
+intl-film-tv,FSK,O,2,12,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",low,Violence not shown positively.
+intl-film-tv,FSK,O,3,12,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",low,16 if drastic.
+intl-film-tv,FSK,O,4,16,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",low,
+intl-film-tv,FSK,O,5,16,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",low,18 if extreme.
+intl-film-tv,FSK,W,0-2,0,,low,
+intl-film-tv,FSK,W,3-4,0,,low,
+intl-film-tv,FSK,W,5-6,6,themes,low,
+intl-film-tv,FSK,W,7-8,16,"whether sexual violence is implied, referenced, depicted or eroticised/endorsed",low,
+intl-film-tv,FSK,W,9-10,18,"whether sexual violence is implied, referenced, depicted or eroticised/endorsed",low,descriptor 'sexualisierte Gewalt' example given at 18.
+intl-film-tv,France CNC/Arcom,S,0,TP / Tous publics,,med,
+intl-film-tv,France CNC/Arcom,S,1,TP / -10 (TV),"explicitness, brevity, frequency, justification",low,
+intl-film-tv,France CNC/Arcom,S,2,TP avec avertissement / -12 (TV),"explicitness, brevity, frequency, justification",low,French cinema practice tolerant (UNVERIFIED).
+intl-film-tv,France CNC/Arcom,S,3,-12 (film) / -16 (TV),"explicitness, brevity, frequency, justification",low,
+intl-film-tv,France CNC/Arcom,S,4,-16 / -16 (TV),"explicitness, brevity, frequency, justification",low,
+intl-film-tv,France CNC/Arcom,S,5,-16 / -18,"explicitness, brevity, frequency, justification",low,
+intl-film-tv,France CNC/Arcom,S,6,-18 / X,aesthetic approach / narrative technique,med,R211-12 II.
+intl-film-tv,France CNC/Arcom,H,0,TP,,high,Romance without sex is not regulated.
+intl-film-tv,France CNC/Arcom,H,1,TP,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+intl-film-tv,France CNC/Arcom,H,2,TP,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+intl-film-tv,France CNC/Arcom,H,3,TP,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+intl-film-tv,France CNC/Arcom,H,4,TP,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+intl-film-tv,France CNC/Arcom,H,5,TP,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+intl-film-tv,France CNC/Arcom,O,0,TP,,med,
+intl-film-tv,France CNC/Arcom,O,1,TP,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",low,
+intl-film-tv,France CNC/Arcom,O,2,TP / -10 (TV),"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",low,
+intl-film-tv,France CNC/Arcom,O,3,TP avertissement / -12 (TV),"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",low,
+intl-film-tv,France CNC/Arcom,O,4,-16,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",low,
+intl-film-tv,France CNC/Arcom,O,5,-16 / -18,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real; accumulation",low,R211-12 II very great violence.
+intl-film-tv,France CNC/Arcom,W,0-2,TP,,med,
+intl-film-tv,France CNC/Arcom,W,3-4,TP,,low,
+intl-film-tv,France CNC/Arcom,W,5-6,TP,themes,low,
+intl-film-tv,France CNC/Arcom,W,7-8,-12 / -16,"whether sexual violence is implied, referenced, depicted or eroticised/endorsed",low,
+intl-film-tv,France CNC/Arcom,W,9-10,-16 / -18,"whether sexual violence is implied, referenced, depicted or eroticised/endorsed",low,
+intl-film-tv,Canada (BC/CHVRS),S,0,G,,high,Very mild sexual suggestion allowed.
+intl-film-tv,Canada (BC/CHVRS),S,1,PG,"explicitness, brevity, frequency, justification",med,
+intl-film-tv,Canada (BC/CHVRS),S,2,14A,"explicitness, brevity, frequency, justification",med,'sexually suggestive scenes'.
+intl-film-tv,Canada (BC/CHVRS),S,3,18A,"explicitness, brevity, frequency, justification",low,R if explicit.
+intl-film-tv,Canada (BC/CHVRS),S,4,R,"explicitness, brevity, frequency, justification",med,'explicit sexual scenes'.
+intl-film-tv,Canada (BC/CHVRS),S,5,R,"explicitness, brevity, frequency, justification",low,
+intl-film-tv,Canada (BC/CHVRS),S,6,R / A (BC),,low,
+intl-film-tv,Canada (BC/CHVRS),H,0,G,,high,Romance without sex is not regulated.
+intl-film-tv,Canada (BC/CHVRS),H,1,G,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+intl-film-tv,Canada (BC/CHVRS),H,2,G,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+intl-film-tv,Canada (BC/CHVRS),H,3,G,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+intl-film-tv,Canada (BC/CHVRS),H,4,G,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+intl-film-tv,Canada (BC/CHVRS),H,5,G,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+intl-film-tv,Canada (BC/CHVRS),O,0,G,,high,
+intl-film-tv,Canada (BC/CHVRS),O,1,G,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",med,'occasional violence'.
+intl-film-tv,Canada (BC/CHVRS),O,2,PG,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",med,
+intl-film-tv,Canada (BC/CHVRS),O,3,14A,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",med,
+intl-film-tv,Canada (BC/CHVRS),O,4,18A,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",med,"Horror, explicit violence."
+intl-film-tv,Canada (BC/CHVRS),O,5,18A,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",low,R if with sexual content.
+intl-film-tv,Canada (BC/CHVRS),W,0-2,G,,med,
+intl-film-tv,Canada (BC/CHVRS),W,3-4,G,,low,
+intl-film-tv,Canada (BC/CHVRS),W,5-6,G,themes,low,
+intl-film-tv,Canada (BC/CHVRS),W,7-8,14A,"whether sexual violence is implied, referenced, depicted or eroticised/endorsed",low,
+intl-film-tv,Canada (BC/CHVRS),W,9-10,18A,"whether sexual violence is implied, referenced, depicted or eroticised/endorsed",low,R if sexual violence explicit.
+intl-film-tv,IFCO,S,0,G,,high,
+intl-film-tv,IFCO,S,1,PG,"explicitness, brevity, frequency, justification",high,'implied rather than shown'.
+intl-film-tv,IFCO,S,2,12A/12,"explicitness, brevity, frequency, justification",med,No explicit detail.
+intl-film-tv,IFCO,S,3,15A/15,"explicitness, brevity, frequency, justification",med,'sex scenes' permitted.
+intl-film-tv,IFCO,S,4,16,"explicitness, brevity, frequency, justification",med,'strong sex scenes'.
+intl-film-tv,IFCO,S,5,16,"explicitness, brevity, frequency, justification",low,
+intl-film-tv,IFCO,S,6,18,,med,
+intl-film-tv,IFCO,H,0,G,,high,Romance without sex is not regulated.
+intl-film-tv,IFCO,H,1,G,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+intl-film-tv,IFCO,H,2,G,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+intl-film-tv,IFCO,H,3,G,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+intl-film-tv,IFCO,H,4,G,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+intl-film-tv,IFCO,H,5,G,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+intl-film-tv,IFCO,O,0,G,,high,
+intl-film-tv,IFCO,O,1,G,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",med,
+intl-film-tv,IFCO,O,2,PG,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",med,
+intl-film-tv,IFCO,O,3,12A/12,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",med,"'mature exploration' of crime, bullying."
+intl-film-tv,IFCO,O,4,15A/15,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",med,
+intl-film-tv,IFCO,O,5,16,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",med,Gore/horror.
+intl-film-tv,IFCO,W,0-2,G,,med,
+intl-film-tv,IFCO,W,3-4,G,,low,
+intl-film-tv,IFCO,W,5-6,G,themes,low,
+intl-film-tv,IFCO,W,7-8,15A/15,"whether sexual violence is implied, referenced, depicted or eroticised/endorsed",med,Sexual violence only if story needs it.
+intl-film-tv,IFCO,W,9-10,16,"whether sexual violence is implied, referenced, depicted or eroticised/endorsed",low,18 if eroticised.
+intl-film-tv,Common Sense Media,S,0,2+,,low,Romance score may still register.
+intl-film-tv,Common Sense Media,S,1,10+,"explicitness, brevity, frequency, justification",low,UNVERIFIED age mapping.
+intl-film-tv,Common Sense Media,S,2,13+,"explicitness, brevity, frequency, justification",low,
+intl-film-tv,Common Sense Media,S,3,15+,"explicitness, brevity, frequency, justification",low,
+intl-film-tv,Common Sense Media,S,4,17+,"explicitness, brevity, frequency, justification",low,
+intl-film-tv,Common Sense Media,S,5,18+,"explicitness, brevity, frequency, justification",low,Fifty Shades = 18+.
+intl-film-tv,Common Sense Media,S,6,18+,,low,
+intl-film-tv,Common Sense Media,H,0,2+,,low,
+intl-film-tv,Common Sense Media,H,1,5+,,low,"Romance counts in Sex, Romance & Nudity."
+intl-film-tv,Common Sense Media,H,2,7+,,low,
+intl-film-tv,Common Sense Media,H,3,10+,,low,
+intl-film-tv,Common Sense Media,H,4,10+,,low,
+intl-film-tv,Common Sense Media,H,5,12+,,low,CSM's combined score can raise age for romance alone - the only system in this set that partly gates H.
+intl-film-tv,Common Sense Media,O,0,2+,,low,
+intl-film-tv,Common Sense Media,O,1,5+,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",low,
+intl-film-tv,Common Sense Media,O,2,8+,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",low,
+intl-film-tv,Common Sense Media,O,3,12+,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",low,
+intl-film-tv,Common Sense Media,O,4,15+,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",low,
+intl-film-tv,Common Sense Media,O,5,17+,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",low,
+intl-film-tv,Common Sense Media,W,0-2,2+,,low,
+intl-film-tv,Common Sense Media,W,3-4,8+,positive messages,low,
+intl-film-tv,Common Sense Media,W,5-6,10+,role models,low,
+intl-film-tv,Common Sense Media,W,7-8,15+,"whether sexual violence is implied, referenced, depicted or eroticised/endorsed",low,Sex+violence pairing called 'inappropriate' at 13-14.
+intl-film-tv,Common Sense Media,W,9-10,18+,"whether sexual violence is implied, referenced, depicted or eroticised/endorsed",low,
+audio,RIAA Parental Advisory Label (PAL),S,0,no PAL,coarse language; frequency/emphasis of innuendo,med,Language is NOT on SHOW axes: any level can need the label if strong language present
+audio,RIAA Parental Advisory Label (PAL),S,1,no PAL,coarse language; frequency/emphasis of innuendo,med,Innuendo common in unlabelled pop
+audio,RIAA Parental Advisory Label (PAL),S,2,Parental Advisory: Explicit Content,how explicit the lyric is; intelligibility; emphasis,low,Borderline: discreet sexual lyric may stay unlabelled
+audio,RIAA Parental Advisory Label (PAL),S,3,Parental Advisory: Explicit Content,,high,
+audio,RIAA Parental Advisory Label (PAL),S,4,Parental Advisory: Explicit Content,,high,
+audio,RIAA Parental Advisory Label (PAL),S,5,Parental Advisory: Explicit Content,,high,
+audio,RIAA Parental Advisory Label (PAL),S,6,Parental Advisory: Explicit Content,,high,
+audio,RIAA Parental Advisory Label (PAL),H,0,no PAL,only via S or language,high,Romantic intensity never triggers explicit labels
+audio,RIAA Parental Advisory Label (PAL),H,1,no PAL,only via S or language,high,Romantic intensity never triggers explicit labels
+audio,RIAA Parental Advisory Label (PAL),H,2,no PAL,only via S or language,high,Romantic intensity never triggers explicit labels
+audio,RIAA Parental Advisory Label (PAL),H,3,no PAL,only via S or language,high,Romantic intensity never triggers explicit labels
+audio,RIAA Parental Advisory Label (PAL),H,4,no PAL,only via S or language,high,Romantic intensity never triggers explicit labels
+audio,RIAA Parental Advisory Label (PAL),H,5,no PAL,only via S or language,high,Romantic intensity never triggers explicit labels
+audio,RIAA Parental Advisory Label (PAL),O,0,no PAL,,high,
+audio,RIAA Parental Advisory Label (PAL),O,1,no PAL,,high,
+audio,RIAA Parental Advisory Label (PAL),O,2,no PAL,depiction of violence/substance abuse; emphasis,low,
+audio,RIAA Parental Advisory Label (PAL),O,3,Parental Advisory: Explicit Content,graphic vs referential treatment,low,
+audio,RIAA Parental Advisory Label (PAL),O,4,Parental Advisory: Explicit Content,,med,
+audio,RIAA Parental Advisory Label (PAL),O,5,Parental Advisory: Explicit Content,,med,
+audio,RIAA Parental Advisory Label (PAL),W,0-2,no PAL,,high,
+audio,RIAA Parental Advisory Label (PAL),W,3-4,no PAL,sexual content in the transgression,med,
+audio,RIAA Parental Advisory Label (PAL),W,5-6,Parental Advisory: Explicit Content,whether taboo is sexualised or violent in lyric,low,
+audio,RIAA Parental Advisory Label (PAL),W,7-8,Parental Advisory: Explicit Content,,med,
+audio,RIAA Parental Advisory Label (PAL),W,9-10,Parental Advisory: Explicit Content,,med,
+audio,BPI Parental Advisory scheme,S,0,no label,coarse language; frequency/emphasis of innuendo,med,Language is NOT on SHOW axes: any level can need the label if strong language present
+audio,BPI Parental Advisory scheme,S,1,no label,coarse language; frequency/emphasis of innuendo,med,Innuendo common in unlabelled pop
+audio,BPI Parental Advisory scheme,S,2,Parental Advisory: Explicit Content,how explicit the lyric is; intelligibility; emphasis,low,Borderline: discreet sexual lyric may stay unlabelled
+audio,BPI Parental Advisory scheme,S,3,Parental Advisory: Explicit Content,,high,
+audio,BPI Parental Advisory scheme,S,4,Parental Advisory: Explicit Content,,high,
+audio,BPI Parental Advisory scheme,S,5,Parental Advisory: Explicit Content,,high,
+audio,BPI Parental Advisory scheme,S,6,Parental Advisory: Explicit Content,,high,
+audio,BPI Parental Advisory scheme,H,0,no label,only via S or language,high,Romantic intensity never triggers explicit labels
+audio,BPI Parental Advisory scheme,H,1,no label,only via S or language,high,Romantic intensity never triggers explicit labels
+audio,BPI Parental Advisory scheme,H,2,no label,only via S or language,high,Romantic intensity never triggers explicit labels
+audio,BPI Parental Advisory scheme,H,3,no label,only via S or language,high,Romantic intensity never triggers explicit labels
+audio,BPI Parental Advisory scheme,H,4,no label,only via S or language,high,Romantic intensity never triggers explicit labels
+audio,BPI Parental Advisory scheme,H,5,no label,only via S or language,high,Romantic intensity never triggers explicit labels
+audio,BPI Parental Advisory scheme,O,0,no label,,high,
+audio,BPI Parental Advisory scheme,O,1,no label,,high,
+audio,BPI Parental Advisory scheme,O,2,no label,depiction of violence/substance abuse; emphasis,low,
+audio,BPI Parental Advisory scheme,O,3,Parental Advisory: Explicit Content,graphic vs referential treatment,low,
+audio,BPI Parental Advisory scheme,O,4,Parental Advisory: Explicit Content,,med,
+audio,BPI Parental Advisory scheme,O,5,Parental Advisory: Explicit Content,,med,
+audio,BPI Parental Advisory scheme,W,0-2,no label,,high,
+audio,BPI Parental Advisory scheme,W,3-4,no label,sexual content in the transgression,med,
+audio,BPI Parental Advisory scheme,W,5-6,Parental Advisory: Explicit Content,whether taboo is sexualised or violent in lyric,low,
+audio,BPI Parental Advisory scheme,W,7-8,Parental Advisory: Explicit Content,,med,
+audio,BPI Parental Advisory scheme,W,9-10,Parental Advisory: Explicit Content,,med,
+audio,ARIA/AMRA Recorded Music Labelling Code (2020),S,0,no label,coarse language; frequency/emphasis of innuendo,med,Language is NOT on SHOW axes: any level can need the label if strong language present
+audio,ARIA/AMRA Recorded Music Labelling Code (2020),S,1,no label,coarse language; frequency/emphasis of innuendo,med,Innuendo common in unlabelled pop
+audio,ARIA/AMRA Recorded Music Labelling Code (2020),S,2,EXPLICIT,how explicit the lyric is; intelligibility; emphasis,low,Borderline: discreet sexual lyric may stay unlabelled
+audio,ARIA/AMRA Recorded Music Labelling Code (2020),S,3,EXPLICIT,,high,
+audio,ARIA/AMRA Recorded Music Labelling Code (2020),S,4,EXPLICIT,,high,
+audio,ARIA/AMRA Recorded Music Labelling Code (2020),S,5,EXPLICIT,,high,
+audio,ARIA/AMRA Recorded Music Labelling Code (2020),S,6,EXPLICIT,exploitative/gratuitous treatment -> Restricted (not released),med,
+audio,ARIA/AMRA Recorded Music Labelling Code (2020),H,0,no label,only via S or language,high,Romantic intensity never triggers explicit labels
+audio,ARIA/AMRA Recorded Music Labelling Code (2020),H,1,no label,only via S or language,high,Romantic intensity never triggers explicit labels
+audio,ARIA/AMRA Recorded Music Labelling Code (2020),H,2,no label,only via S or language,high,Romantic intensity never triggers explicit labels
+audio,ARIA/AMRA Recorded Music Labelling Code (2020),H,3,no label,only via S or language,high,Romantic intensity never triggers explicit labels
+audio,ARIA/AMRA Recorded Music Labelling Code (2020),H,4,no label,only via S or language,high,Romantic intensity never triggers explicit labels
+audio,ARIA/AMRA Recorded Music Labelling Code (2020),H,5,no label,only via S or language,high,Romantic intensity never triggers explicit labels
+audio,ARIA/AMRA Recorded Music Labelling Code (2020),O,0,no label,,high,
+audio,ARIA/AMRA Recorded Music Labelling Code (2020),O,1,no label,,high,
+audio,ARIA/AMRA Recorded Music Labelling Code (2020),O,2,no label,depiction of violence/substance abuse; emphasis,low,
+audio,ARIA/AMRA Recorded Music Labelling Code (2020),O,3,EXPLICIT,"Themes (crime, suicide, death, serious illness, family breakdown, racism) count even without graphic detail",med,Stricter on O than RIAA - themes alone qualify
+audio,ARIA/AMRA Recorded Music Labelling Code (2020),O,4,EXPLICIT,,med,
+audio,ARIA/AMRA Recorded Music Labelling Code (2020),O,5,EXPLICIT,"gratuitous cruelty/violence, promotion or instruction (e.g. suicide) -> Restricted (not released)",med,
+audio,ARIA/AMRA Recorded Music Labelling Code (2020),W,0-2,no label,,high,
+audio,ARIA/AMRA Recorded Music Labelling Code (2020),W,3-4,no label,sexual content in the transgression,med,
+audio,ARIA/AMRA Recorded Music Labelling Code (2020),W,5-6,EXPLICIT,whether taboo is sexualised or violent in lyric,low,
+audio,ARIA/AMRA Recorded Music Labelling Code (2020),W,7-8,EXPLICIT,incest content or exploitative framing -> Restricted (not released),low,
+audio,ARIA/AMRA Recorded Music Labelling Code (2020),W,9-10,Restricted (not released),"promotion/exploitative depiction of sexual violence, incest, child abuse, bestiality",med,Restricted products cannot be released by ARIA members
+audio,Spotify explicit tag,S,0,no tag,coarse language; frequency/emphasis of innuendo,med,Language is NOT on SHOW axes: any level can need the label if strong language present
+audio,Spotify explicit tag,S,1,no tag,coarse language; frequency/emphasis of innuendo,med,Innuendo common in unlabelled pop
+audio,Spotify explicit tag,S,2,EXPLICIT (E),how explicit the lyric is; intelligibility; emphasis,low,Borderline: discreet sexual lyric may stay unlabelled
+audio,Spotify explicit tag,S,3,EXPLICIT (E),,high,
+audio,Spotify explicit tag,S,4,EXPLICIT (E),,high,
+audio,Spotify explicit tag,S,5,EXPLICIT (E),,high,
+audio,Spotify explicit tag,S,6,EXPLICIT (E); 18+ if video,rights-holder tagging,med,
+audio,Spotify explicit tag,H,0,no tag,only via S or language,high,Romantic intensity never triggers explicit labels
+audio,Spotify explicit tag,H,1,no tag,only via S or language,high,Romantic intensity never triggers explicit labels
+audio,Spotify explicit tag,H,2,no tag,only via S or language,high,Romantic intensity never triggers explicit labels
+audio,Spotify explicit tag,H,3,no tag,only via S or language,high,Romantic intensity never triggers explicit labels
+audio,Spotify explicit tag,H,4,no tag,only via S or language,high,Romantic intensity never triggers explicit labels
+audio,Spotify explicit tag,H,5,no tag,only via S or language,high,Romantic intensity never triggers explicit labels
+audio,Spotify explicit tag,O,0,no tag,,high,
+audio,Spotify explicit tag,O,1,no tag,,high,
+audio,Spotify explicit tag,O,2,no tag,depiction of violence/substance abuse; emphasis,low,
+audio,Spotify explicit tag,O,3,EXPLICIT (E),graphic vs referential treatment,low,
+audio,Spotify explicit tag,O,4,EXPLICIT (E),,med,
+audio,Spotify explicit tag,O,5,EXPLICIT (E),,med,
+audio,Spotify explicit tag,W,0-2,no tag,,high,
+audio,Spotify explicit tag,W,3-4,no tag,sexual content in the transgression,med,
+audio,Spotify explicit tag,W,5-6,EXPLICIT (E),whether taboo is sexualised or violent in lyric,low,
+audio,Spotify explicit tag,W,7-8,EXPLICIT (E),,med,
+audio,Spotify explicit tag,W,9-10,EXPLICIT (E),,med,
+audio,Apple Music Parental Advisory metadata,S,0,no flag,coarse language; frequency/emphasis of innuendo,med,Language is NOT on SHOW axes: any level can need the label if strong language present
+audio,Apple Music Parental Advisory metadata,S,1,no flag,coarse language; frequency/emphasis of innuendo,med,Innuendo common in unlabelled pop
+audio,Apple Music Parental Advisory metadata,S,2,Explicit,how explicit the lyric is; intelligibility; emphasis,low,Borderline: discreet sexual lyric may stay unlabelled
+audio,Apple Music Parental Advisory metadata,S,3,Explicit,,high,
+audio,Apple Music Parental Advisory metadata,S,4,Explicit,,high,
+audio,Apple Music Parental Advisory metadata,S,5,Explicit,,high,
+audio,Apple Music Parental Advisory metadata,S,6,Explicit,,high,
+audio,Apple Music Parental Advisory metadata,H,0,no flag,only via S or language,high,Romantic intensity never triggers explicit labels
+audio,Apple Music Parental Advisory metadata,H,1,no flag,only via S or language,high,Romantic intensity never triggers explicit labels
+audio,Apple Music Parental Advisory metadata,H,2,no flag,only via S or language,high,Romantic intensity never triggers explicit labels
+audio,Apple Music Parental Advisory metadata,H,3,no flag,only via S or language,high,Romantic intensity never triggers explicit labels
+audio,Apple Music Parental Advisory metadata,H,4,no flag,only via S or language,high,Romantic intensity never triggers explicit labels
+audio,Apple Music Parental Advisory metadata,H,5,no flag,only via S or language,high,Romantic intensity never triggers explicit labels
+audio,Apple Music Parental Advisory metadata,O,0,no flag,,high,
+audio,Apple Music Parental Advisory metadata,O,1,no flag,,high,
+audio,Apple Music Parental Advisory metadata,O,2,no flag,depiction of violence/substance abuse; emphasis,low,
+audio,Apple Music Parental Advisory metadata,O,3,Explicit,graphic vs referential treatment,low,
+audio,Apple Music Parental Advisory metadata,O,4,Explicit,,med,
+audio,Apple Music Parental Advisory metadata,O,5,Explicit,,med,
+audio,Apple Music Parental Advisory metadata,W,0-2,no flag,,high,
+audio,Apple Music Parental Advisory metadata,W,3-4,no flag,sexual content in the transgression,med,
+audio,Apple Music Parental Advisory metadata,W,5-6,Explicit,whether taboo is sexualised or violent in lyric,low,
+audio,Apple Music Parental Advisory metadata,W,7-8,Explicit,,med,
+audio,Apple Music Parental Advisory metadata,W,9-10,Explicit,,med,
+audio,Amazon Music explicit language filter,S,0,not blocked,explicit words present (filter is language-only),med,Sexual themes without listed words are not blocked
+audio,Amazon Music explicit language filter,S,1,not blocked unless explicit words,explicit words present (filter is language-only),med,Sexual themes without listed words are not blocked
+audio,Amazon Music explicit language filter,S,2,not blocked unless explicit words,explicit words present (filter is language-only),med,Sexual themes without listed words are not blocked
+audio,Amazon Music explicit language filter,S,3,not blocked unless explicit words,explicit words present (filter is language-only),med,Sexual themes without listed words are not blocked
+audio,Amazon Music explicit language filter,S,4,not blocked unless explicit words,explicit words present (filter is language-only),med,Sexual themes without listed words are not blocked
+audio,Amazon Music explicit language filter,S,5,not blocked unless explicit words,explicit words present (filter is language-only),med,Sexual themes without listed words are not blocked
+audio,Amazon Music explicit language filter,S,6,not blocked unless explicit words,explicit words present (filter is language-only),med,Sexual themes without listed words are not blocked
+audio,Amazon Music explicit language filter,H,0,not blocked,only via S or language,high,Romantic intensity never triggers explicit labels
+audio,Amazon Music explicit language filter,H,1,not blocked,only via S or language,high,Romantic intensity never triggers explicit labels
+audio,Amazon Music explicit language filter,H,2,not blocked,only via S or language,high,Romantic intensity never triggers explicit labels
+audio,Amazon Music explicit language filter,H,3,not blocked,only via S or language,high,Romantic intensity never triggers explicit labels
+audio,Amazon Music explicit language filter,H,4,not blocked,only via S or language,high,Romantic intensity never triggers explicit labels
+audio,Amazon Music explicit language filter,H,5,not blocked,only via S or language,high,Romantic intensity never triggers explicit labels
+audio,Amazon Music explicit language filter,O,0,not blocked,explicit words,med,Darkness/violence does not trigger language filter
+audio,Amazon Music explicit language filter,O,1,not blocked,explicit words,med,Darkness/violence does not trigger language filter
+audio,Amazon Music explicit language filter,O,2,not blocked,explicit words,med,Darkness/violence does not trigger language filter
+audio,Amazon Music explicit language filter,O,3,not blocked,explicit words,med,Darkness/violence does not trigger language filter
+audio,Amazon Music explicit language filter,O,4,not blocked,explicit words,med,Darkness/violence does not trigger language filter
+audio,Amazon Music explicit language filter,O,5,not blocked,explicit words,med,Darkness/violence does not trigger language filter
+audio,Amazon Music explicit language filter,W,0-2,not blocked,explicit words,med,
+audio,Amazon Music explicit language filter,W,3-4,not blocked,explicit words,med,
+audio,Amazon Music explicit language filter,W,5-6,not blocked,explicit words,med,
+audio,Amazon Music explicit language filter,W,7-8,not blocked,explicit words,med,
+audio,Amazon Music explicit language filter,W,9-10,not blocked,explicit words,med,
+audio,Apple Podcasts explicit flag,S,0,not explicit,coarse language; frequency/emphasis of innuendo,med,Language is NOT on SHOW axes: any level can need the label if strong language present
+audio,Apple Podcasts explicit flag,S,1,Explicit,'sexually suggestive themes' are an explicit example,med,
+audio,Apple Podcasts explicit flag,S,2,Explicit,how explicit the lyric is; intelligibility; emphasis,low,Borderline: discreet sexual lyric may stay unlabelled
+audio,Apple Podcasts explicit flag,S,3,Explicit,,high,
+audio,Apple Podcasts explicit flag,S,4,Explicit,pornographic/sexually explicit -> prohibited,low,
+audio,Apple Podcasts explicit flag,S,5,Prohibited,educational/artistic exception,low,
+audio,Apple Podcasts explicit flag,S,6,Prohibited,,med,Sexually explicit content not suitable for distribution
+audio,Apple Podcasts explicit flag,H,0,not explicit,only via S or language,high,Romantic intensity never triggers explicit labels
+audio,Apple Podcasts explicit flag,H,1,not explicit,only via S or language,high,Romantic intensity never triggers explicit labels
+audio,Apple Podcasts explicit flag,H,2,not explicit,only via S or language,high,Romantic intensity never triggers explicit labels
+audio,Apple Podcasts explicit flag,H,3,not explicit,only via S or language,high,Romantic intensity never triggers explicit labels
+audio,Apple Podcasts explicit flag,H,4,not explicit,only via S or language,high,Romantic intensity never triggers explicit labels
+audio,Apple Podcasts explicit flag,H,5,not explicit,only via S or language,high,Romantic intensity never triggers explicit labels
+audio,Apple Podcasts explicit flag,O,0,not explicit,,high,
+audio,Apple Podcasts explicit flag,O,1,not explicit,,high,
+audio,Apple Podcasts explicit flag,O,2,not explicit,depiction of violence/substance abuse; emphasis,low,
+audio,Apple Podcasts explicit flag,O,3,not explicit,'content not suitable for general audiences',low,True crime/war podcasts commonly unflagged (interpretation)
+audio,Apple Podcasts explicit flag,O,4,Explicit,,low,
+audio,Apple Podcasts explicit flag,O,5,Explicit,encouragement of suicide/self-harm -> prohibited,low,
+audio,Apple Podcasts explicit flag,W,0-2,not explicit,,high,
+audio,Apple Podcasts explicit flag,W,3-4,not explicit,sexual content in the transgression,med,
+audio,Apple Podcasts explicit flag,W,5-6,Explicit,whether taboo is sexualised or violent in lyric,low,
+audio,Apple Podcasts explicit flag,W,7-8,Explicit,,med,
+audio,Apple Podcasts explicit flag,W,9-10,Explicit,content promoting sexual violence -> prohibited,med,
+audio,Audiobook explicit flags (Apple Books; Audible UNVERIFIED),S,0,not explicit,coarse language; frequency/emphasis of innuendo,med,Language is NOT on SHOW axes: any level can need the label if strong language present
+audio,Audiobook explicit flags (Apple Books; Audible UNVERIFIED),S,1,not explicit,coarse language; frequency/emphasis of innuendo,med,Innuendo common in unlabelled pop
+audio,Audiobook explicit flags (Apple Books; Audible UNVERIFIED),S,2,Explicit book,how explicit the lyric is; intelligibility; emphasis,low,Borderline: discreet sexual lyric may stay unlabelled
+audio,Audiobook explicit flags (Apple Books; Audible UNVERIFIED),S,3,Explicit book,,high,
+audio,Audiobook explicit flags (Apple Books; Audible UNVERIFIED),S,4,Explicit book,,high,
+audio,Audiobook explicit flags (Apple Books; Audible UNVERIFIED),S,5,Explicit book,,high,
+audio,Audiobook explicit flags (Apple Books; Audible UNVERIFIED),S,6,Explicit book,,high,
+audio,Audiobook explicit flags (Apple Books; Audible UNVERIFIED),H,0,not explicit,only via S or language,high,Romantic intensity never triggers explicit labels
+audio,Audiobook explicit flags (Apple Books; Audible UNVERIFIED),H,1,not explicit,only via S or language,high,Romantic intensity never triggers explicit labels
+audio,Audiobook explicit flags (Apple Books; Audible UNVERIFIED),H,2,not explicit,only via S or language,high,Romantic intensity never triggers explicit labels
+audio,Audiobook explicit flags (Apple Books; Audible UNVERIFIED),H,3,not explicit,only via S or language,high,Romantic intensity never triggers explicit labels
+audio,Audiobook explicit flags (Apple Books; Audible UNVERIFIED),H,4,not explicit,only via S or language,high,Romantic intensity never triggers explicit labels
+audio,Audiobook explicit flags (Apple Books; Audible UNVERIFIED),H,5,not explicit,only via S or language,high,Romantic intensity never triggers explicit labels
+audio,Audiobook explicit flags (Apple Books; Audible UNVERIFIED),O,0,not explicit,,high,
+audio,Audiobook explicit flags (Apple Books; Audible UNVERIFIED),O,1,not explicit,,high,
+audio,Audiobook explicit flags (Apple Books; Audible UNVERIFIED),O,2,not explicit,depiction of violence/substance abuse; emphasis,low,
+audio,Audiobook explicit flags (Apple Books; Audible UNVERIFIED),O,3,Explicit book,graphic vs referential treatment,low,
+audio,Audiobook explicit flags (Apple Books; Audible UNVERIFIED),O,4,Explicit book,,med,
+audio,Audiobook explicit flags (Apple Books; Audible UNVERIFIED),O,5,Explicit book,,med,
+audio,Audiobook explicit flags (Apple Books; Audible UNVERIFIED),W,0-2,not explicit,,high,
+audio,Audiobook explicit flags (Apple Books; Audible UNVERIFIED),W,3-4,not explicit,sexual content in the transgression,med,
+audio,Audiobook explicit flags (Apple Books; Audible UNVERIFIED),W,5-6,Explicit book,whether taboo is sexualised or violent in lyric,low,
+audio,Audiobook explicit flags (Apple Books; Audible UNVERIFIED),W,7-8,Explicit book,,med,
+audio,Audiobook explicit flags (Apple Books; Audible UNVERIFIED),W,9-10,Explicit book,,med,
+audio,YouTube / YouTube Music supervised content settings,S,0,Older kids,,high,
+audio,YouTube / YouTube Music supervised content settings,S,1,Older kids,non-gratuitous sexualised dancing ok; sexual references -> Teens,med,
+audio,YouTube / YouTube Music supervised content settings,S,2,Teens,non-explicit accounts of sexual experience,med,
+audio,YouTube / YouTube Music supervised content settings,S,3,Older teens,graphic sexual lyric/visuals -> 18+ or removed,low,
+audio,YouTube / YouTube Music supervised content settings,S,4,Age-restricted 18+,YouTube sexual content policy (UNVERIFIED),low,
+audio,YouTube / YouTube Music supervised content settings,S,5,Age-restricted 18+,may be removed (UNVERIFIED),low,
+audio,YouTube / YouTube Music supervised content settings,S,6,Age-restricted 18+,may be removed (UNVERIFIED),low,
+audio,YouTube / YouTube Music supervised content settings,H,0,Older kids,'mild romantic themes and affection' at Older kids; higher H only restricted via sexual content,med,
+audio,YouTube / YouTube Music supervised content settings,H,1,Older kids,'mild romantic themes and affection' at Older kids; higher H only restricted via sexual content,med,
+audio,YouTube / YouTube Music supervised content settings,H,2,Older kids,'mild romantic themes and affection' at Older kids; higher H only restricted via sexual content,med,
+audio,YouTube / YouTube Music supervised content settings,H,3,Older kids,'mild romantic themes and affection' at Older kids; higher H only restricted via sexual content,low,
+audio,YouTube / YouTube Music supervised content settings,H,4,Older kids,'mild romantic themes and affection' at Older kids; higher H only restricted via sexual content,low,
+audio,YouTube / YouTube Music supervised content settings,H,5,Older kids,'mild romantic themes and affection' at Older kids; higher H only restricted via sexual content,low,
+audio,YouTube / YouTube Music supervised content settings,O,0,Older kids,,high,
+audio,YouTube / YouTube Music supervised content settings,O,1,Older kids,,high,
+audio,YouTube / YouTube Music supervised content settings,O,2,Older kids,non-graphic/educational -> Older kids; scripted violence -> Teens,med,
+audio,YouTube / YouTube Music supervised content settings,O,3,Teens,fleeting graphic violence; non-graphic self-harm focused on coping,med,
+audio,YouTube / YouTube Music supervised content settings,O,4,Older teens,,low,
+audio,YouTube / YouTube Music supervised content settings,O,5,Age-restricted 18+,,low,
+audio,YouTube / YouTube Music supervised content settings,W,0-2,Older kids,,high,
+audio,YouTube / YouTube Music supervised content settings,W,3-4,Teens,crude humour/slurs in music -> Teens,low,
+audio,YouTube / YouTube Music supervised content settings,W,5-6,Teens,,low,
+audio,YouTube / YouTube Music supervised content settings,W,7-8,Older teens,,low,
+audio,YouTube / YouTube Music supervised content settings,W,9-10,Age-restricted 18+,,low,
+audio,Commercial Radio Code of Practice 2026,S,0,any time,special care 8-9am/3-4pm school days,med,
+audio,Commercial Radio Code of Practice 2026,S,1,any time,special care 8-9am/3-4pm school days,med,
+audio,Commercial Radio Code of Practice 2026,S,2,any time (decency test),audience of the program; explicit sexual theme as core -> 7pm-6am feature,low,
+audio,Commercial Radio Code of Practice 2026,S,3,any time (decency test),audience of the program; explicit sexual theme as core -> 7pm-6am feature,low,
+audio,Commercial Radio Code of Practice 2026,S,4,7pm-6am feature with warnings,actual sexual-act audio prohibited at all times,low,
+audio,Commercial Radio Code of Practice 2026,S,5,7pm-6am feature with warnings,actual sexual-act audio prohibited at all times,low,
+audio,Commercial Radio Code of Practice 2026,S,6,7pm-6am feature with warnings,actual sexual-act audio prohibited at all times,low,
+audio,Commercial Radio Code of Practice 2026,H,0,any time,,high,Romance not regulated
+audio,Commercial Radio Code of Practice 2026,H,1,any time,,high,Romance not regulated
+audio,Commercial Radio Code of Practice 2026,H,2,any time,,high,Romance not regulated
+audio,Commercial Radio Code of Practice 2026,H,3,any time,,high,Romance not regulated
+audio,Commercial Radio Code of Practice 2026,H,4,any time,,high,Romance not regulated
+audio,Commercial Radio Code of Practice 2026,H,5,any time,,high,Romance not regulated
+audio,Commercial Radio Code of Practice 2026,O,0,any time,,high,
+audio,Commercial Radio Code of Practice 2026,O,1,any time,,high,
+audio,Commercial Radio Code of Practice 2026,O,2,any time,,med,
+audio,Commercial Radio Code of Practice 2026,O,3,any time (decency/context),gratuitous treatment; children's listening times; warnings,low,
+audio,Commercial Radio Code of Practice 2026,O,4,any time (decency/context),gratuitous treatment; children's listening times; warnings,low,
+audio,Commercial Radio Code of Practice 2026,O,5,likely breach,incitement/gratuitous violence; suicide depicted favourably,low,
+audio,Commercial Radio Code of Practice 2026,W,0-2,any time,,high,
+audio,Commercial Radio Code of Practice 2026,W,3-4,any time,,med,
+audio,Commercial Radio Code of Practice 2026,W,5-6,any time (decency/context),audience,low,
+audio,Commercial Radio Code of Practice 2026,W,7-8,any time (decency/context),audience; time of day,low,
+audio,Commercial Radio Code of Practice 2026,W,9-10,likely breach,decency / incitement,low,
+audio,ABC Code of Practice 2024 (radio/audio),S,0,any program (context-justified),audience/context,med,
+audio,ABC Code of Practice 2024 (radio/audio),S,1,any program (context-justified),audience/context,med,
+audio,ABC Code of Practice 2024 (radio/audio),S,2,any program (context-justified) (decency test),editorial context; warnings,low,
+audio,ABC Code of Practice 2024 (radio/audio),S,3,any program (context-justified) (decency test),editorial context; warnings,low,
+audio,ABC Code of Practice 2024 (radio/audio),S,4,late-night/specialist with warnings,context justification,low,
+audio,ABC Code of Practice 2024 (radio/audio),S,5,late-night/specialist with warnings,context justification,low,
+audio,ABC Code of Practice 2024 (radio/audio),S,6,late-night/specialist with warnings,context justification,low,
+audio,ABC Code of Practice 2024 (radio/audio),H,0,any program (context-justified),,high,Romance not regulated
+audio,ABC Code of Practice 2024 (radio/audio),H,1,any program (context-justified),,high,Romance not regulated
+audio,ABC Code of Practice 2024 (radio/audio),H,2,any program (context-justified),,high,Romance not regulated
+audio,ABC Code of Practice 2024 (radio/audio),H,3,any program (context-justified),,high,Romance not regulated
+audio,ABC Code of Practice 2024 (radio/audio),H,4,any program (context-justified),,high,Romance not regulated
+audio,ABC Code of Practice 2024 (radio/audio),H,5,any program (context-justified),,high,Romance not regulated
+audio,ABC Code of Practice 2024 (radio/audio),O,0,any program (context-justified),,high,
+audio,ABC Code of Practice 2024 (radio/audio),O,1,any program (context-justified),,high,
+audio,ABC Code of Practice 2024 (radio/audio),O,2,any program (context-justified),,med,
+audio,ABC Code of Practice 2024 (radio/audio),O,3,any program (context-justified) (decency/context),gratuitous treatment; children's listening times; warnings,low,
+audio,ABC Code of Practice 2024 (radio/audio),O,4,any program (context-justified) (decency/context),gratuitous treatment; children's listening times; warnings,low,
+audio,ABC Code of Practice 2024 (radio/audio),O,5,likely breach,incitement/gratuitous violence; suicide depicted favourably,low,
+audio,ABC Code of Practice 2024 (radio/audio),W,0-2,any program (context-justified),,high,
+audio,ABC Code of Practice 2024 (radio/audio),W,3-4,any program (context-justified),,med,
+audio,ABC Code of Practice 2024 (radio/audio),W,5-6,any program (context-justified) (decency/context),audience,low,
+audio,ABC Code of Practice 2024 (radio/audio),W,7-8,any program (context-justified) (decency/context),audience; time of day,low,
+audio,ABC Code of Practice 2024 (radio/audio),W,9-10,likely breach,decency / incitement,low,
+audio,SBS Code of Practice 2026 (radio/audio),S,0,any program (context-justified),audience/context,med,
+audio,SBS Code of Practice 2026 (radio/audio),S,1,any program (context-justified),audience/context,med,
+audio,SBS Code of Practice 2026 (radio/audio),S,2,any program (context-justified) (decency test),editorial context; warnings,low,
+audio,SBS Code of Practice 2026 (radio/audio),S,3,any program (context-justified) (decency test),editorial context; warnings,low,
+audio,SBS Code of Practice 2026 (radio/audio),S,4,late-night/specialist with warnings,context justification,low,
+audio,SBS Code of Practice 2026 (radio/audio),S,5,late-night/specialist with warnings,context justification,low,
+audio,SBS Code of Practice 2026 (radio/audio),S,6,late-night/specialist with warnings,context justification,low,
+audio,SBS Code of Practice 2026 (radio/audio),H,0,any program (context-justified),,high,Romance not regulated
+audio,SBS Code of Practice 2026 (radio/audio),H,1,any program (context-justified),,high,Romance not regulated
+audio,SBS Code of Practice 2026 (radio/audio),H,2,any program (context-justified),,high,Romance not regulated
+audio,SBS Code of Practice 2026 (radio/audio),H,3,any program (context-justified),,high,Romance not regulated
+audio,SBS Code of Practice 2026 (radio/audio),H,4,any program (context-justified),,high,Romance not regulated
+audio,SBS Code of Practice 2026 (radio/audio),H,5,any program (context-justified),,high,Romance not regulated
+audio,SBS Code of Practice 2026 (radio/audio),O,0,any program (context-justified),,high,
+audio,SBS Code of Practice 2026 (radio/audio),O,1,any program (context-justified),,high,
+audio,SBS Code of Practice 2026 (radio/audio),O,2,any program (context-justified),,med,
+audio,SBS Code of Practice 2026 (radio/audio),O,3,any program (context-justified) (decency/context),gratuitous treatment; children's listening times; warnings,low,
+audio,SBS Code of Practice 2026 (radio/audio),O,4,any program (context-justified) (decency/context),gratuitous treatment; children's listening times; warnings,low,
+audio,SBS Code of Practice 2026 (radio/audio),O,5,likely breach,incitement/gratuitous violence; suicide depicted favourably,low,
+audio,SBS Code of Practice 2026 (radio/audio),W,0-2,any program (context-justified),,high,
+audio,SBS Code of Practice 2026 (radio/audio),W,3-4,any program (context-justified),,med,
+audio,SBS Code of Practice 2026 (radio/audio),W,5-6,any program (context-justified) (decency/context),audience,low,
+audio,SBS Code of Practice 2026 (radio/audio),W,7-8,any program (context-justified) (decency/context),audience; time of day,low,
+audio,SBS Code of Practice 2026 (radio/audio),W,9-10,likely breach,decency / incitement,low,
+audio,Australian NCS - films (music videos/DVDs),S,0,G,,high,
+audio,Australian NCS - films (music videos/DVDs),S,1,PG,very discreet implication may be G,med,
+audio,Australian NCS - films (music videos/DVDs),S,2,M,discreetly implied (M) vs implied (MA15+),low,
+audio,Australian NCS - films (music videos/DVDs),S,3,R18+,MA15+ allows only implied sex; anatomically clear -> R18+,med,
+audio,Australian NCS - films (music videos/DVDs),S,4,R18+,,med,
+audio,Australian NCS - films (music videos/DVDs),S,5,R18+,some fetishes may be X18+/RC,low,
+audio,Australian NCS - films (music videos/DVDs),S,6,R18+,real sex -> X18+,med,
+audio,Australian NCS - films (music videos/DVDs),H,0,G,H not a classifiable element; only via sex/themes,med,
+audio,Australian NCS - films (music videos/DVDs),H,1,G,H not a classifiable element; only via sex/themes,med,
+audio,Australian NCS - films (music videos/DVDs),H,2,G,H not a classifiable element; only via sex/themes,med,
+audio,Australian NCS - films (music videos/DVDs),H,3,G,H not a classifiable element; only via sex/themes,med,
+audio,Australian NCS - films (music videos/DVDs),H,4,G,H not a classifiable element; only via sex/themes,med,
+audio,Australian NCS - films (music videos/DVDs),H,5,G,H not a classifiable element; only via sex/themes,med,
+audio,Australian NCS - films (music videos/DVDs),O,0,G,,high,
+audio,Australian NCS - films (music videos/DVDs),O,1,G,low sense of threat,med,
+audio,Australian NCS - films (music videos/DVDs),O,2,M,mild and infrequent may be PG,med,
+audio,Australian NCS - films (music videos/DVDs),O,3,MA15+,,med,
+audio,Australian NCS - films (music videos/DVDs),O,4,MA15+,high-impact or sexual violence -> R18+,low,
+audio,Australian NCS - films (music videos/DVDs),O,5,R18+,gratuitous/exploitative -> RC,low,
+audio,Australian NCS - films (music videos/DVDs),W,0-2,G,,high,
+audio,Australian NCS - films (music videos/DVDs),W,3-4,PG,age-gap romance treatment; may be M,low,
+audio,Australian NCS - films (music videos/DVDs),W,5-6,M,,low,
+audio,Australian NCS - films (music videos/DVDs),W,7-8,MA15+,sexualised coercion -> R18+,low,
+audio,Australian NCS - films (music videos/DVDs),W,9-10,R18+,sexual violence/incest treatment -> RC,low,
+audio,Commercial TV Code of Practice 2015 (music video clips),S,0,G/PG any time,,low,Via Appendix 1 guidelines equivalent to NCS
+audio,Commercial TV Code of Practice 2015 (music video clips),S,1,G/PG any time,very discreet implication may be G,low,Via Appendix 1 guidelines equivalent to NCS
+audio,Commercial TV Code of Practice 2015 (music video clips),S,2,M (time windows),discreetly implied (M) vs implied (MA15+),low,Via Appendix 1 guidelines equivalent to NCS
+audio,Commercial TV Code of Practice 2015 (music video clips),S,3,not broadcast (R18+ not permitted on FTA - UNVERIFIED),MA15+ allows only implied sex; anatomically clear -> R18+,low,Via Appendix 1 guidelines equivalent to NCS
+audio,Commercial TV Code of Practice 2015 (music video clips),S,4,not broadcast (R18+ not permitted on FTA - UNVERIFIED),,low,Via Appendix 1 guidelines equivalent to NCS
+audio,Commercial TV Code of Practice 2015 (music video clips),S,5,not broadcast (R18+ not permitted on FTA - UNVERIFIED),some fetishes may be X18+/RC,low,Via Appendix 1 guidelines equivalent to NCS
+audio,Commercial TV Code of Practice 2015 (music video clips),S,6,not broadcast (R18+ not permitted on FTA - UNVERIFIED),real sex -> X18+,low,Via Appendix 1 guidelines equivalent to NCS
+audio,Commercial TV Code of Practice 2015 (music video clips),H,0,G/PG any time,H not a classifiable element; only via sex/themes,low,Via Appendix 1 guidelines equivalent to NCS
+audio,Commercial TV Code of Practice 2015 (music video clips),H,1,G/PG any time,H not a classifiable element; only via sex/themes,low,Via Appendix 1 guidelines equivalent to NCS
+audio,Commercial TV Code of Practice 2015 (music video clips),H,2,G/PG any time,H not a classifiable element; only via sex/themes,low,Via Appendix 1 guidelines equivalent to NCS
+audio,Commercial TV Code of Practice 2015 (music video clips),H,3,G/PG any time,H not a classifiable element; only via sex/themes,low,Via Appendix 1 guidelines equivalent to NCS
+audio,Commercial TV Code of Practice 2015 (music video clips),H,4,G/PG any time,H not a classifiable element; only via sex/themes,low,Via Appendix 1 guidelines equivalent to NCS
+audio,Commercial TV Code of Practice 2015 (music video clips),H,5,G/PG any time,H not a classifiable element; only via sex/themes,low,Via Appendix 1 guidelines equivalent to NCS
+audio,Commercial TV Code of Practice 2015 (music video clips),O,0,G/PG any time,,low,Via Appendix 1 guidelines equivalent to NCS
+audio,Commercial TV Code of Practice 2015 (music video clips),O,1,G/PG any time,low sense of threat,low,Via Appendix 1 guidelines equivalent to NCS
+audio,Commercial TV Code of Practice 2015 (music video clips),O,2,M (time windows),mild and infrequent may be PG,low,Via Appendix 1 guidelines equivalent to NCS
+audio,Commercial TV Code of Practice 2015 (music video clips),O,3,MA15+ 8.30pm-5am,,low,Via Appendix 1 guidelines equivalent to NCS
+audio,Commercial TV Code of Practice 2015 (music video clips),O,4,MA15+ 8.30pm-5am,high-impact or sexual violence -> R18+,low,Via Appendix 1 guidelines equivalent to NCS
+audio,Commercial TV Code of Practice 2015 (music video clips),O,5,not broadcast (R18+ not permitted on FTA - UNVERIFIED),gratuitous/exploitative -> RC,low,Via Appendix 1 guidelines equivalent to NCS
+audio,Commercial TV Code of Practice 2015 (music video clips),W,0-2,G/PG any time,,low,Via Appendix 1 guidelines equivalent to NCS
+audio,Commercial TV Code of Practice 2015 (music video clips),W,3-4,G/PG any time,age-gap romance treatment; may be M,low,Via Appendix 1 guidelines equivalent to NCS
+audio,Commercial TV Code of Practice 2015 (music video clips),W,5-6,M (time windows),,low,Via Appendix 1 guidelines equivalent to NCS
+audio,Commercial TV Code of Practice 2015 (music video clips),W,7-8,MA15+ 8.30pm-5am,sexualised coercion -> R18+,low,Via Appendix 1 guidelines equivalent to NCS
+audio,Commercial TV Code of Practice 2015 (music video clips),W,9-10,not broadcast (R18+ not permitted on FTA - UNVERIFIED),sexual violence/incest treatment -> RC,low,Via Appendix 1 guidelines equivalent to NCS
+audio,BBFC online music video age ratings,S,0,U,,high,
+audio,BBFC online music video age ratings,S,1,PG,,high,
+audio,BBFC online music video age ratings,S,2,12,brief and discreet,med,
+audio,BBFC online music video age ratings,S,3,15,graphic detail -> 18,med,
+audio,BBFC online music video age ratings,S,4,18,,med,
+audio,BBFC online music video age ratings,S,5,18,,med,
+audio,BBFC online music video age ratings,S,6,18,real sex -> R18,med,
+audio,BBFC online music video age ratings,H,0,U,H not an issue BBFC assesses; only via sex,med,
+audio,BBFC online music video age ratings,H,1,U,H not an issue BBFC assesses; only via sex,med,
+audio,BBFC online music video age ratings,H,2,U,H not an issue BBFC assesses; only via sex,med,
+audio,BBFC online music video age ratings,H,3,U,H not an issue BBFC assesses; only via sex,med,
+audio,BBFC online music video age ratings,H,4,U,H not an issue BBFC assesses; only via sex,med,
+audio,BBFC online music video age ratings,H,5,U,H not an issue BBFC assesses; only via sex,med,
+audio,BBFC online music video age ratings,O,0,U,,high,
+audio,BBFC online music video age ratings,O,1,U,very mild with reassuring outcome,med,
+audio,BBFC online music video age ratings,O,2,12,impactful moment justified -> PG,med,
+audio,BBFC online music video age ratings,O,3,15,,med,
+audio,BBFC online music video age ratings,O,4,15,detailed sexual violence or sadistic threat -> 18,low,
+audio,BBFC online music video age ratings,O,5,18,may be cut,med,
+audio,BBFC online music video age ratings,W,0-2,U,,high,
+audio,BBFC online music video age ratings,W,3-4,PG,,low,
+audio,BBFC online music video age ratings,W,5-6,12,,low,
+audio,BBFC online music video age ratings,W,7-8,15,endorsement of coercion -> 18,low,
+audio,BBFC online music video age ratings,W,9-10,18,non-consensual sexual violence may be cut,low,
+platforms-ugc,YouTube,S,0,YouTube Kids Preschool,,high,
+platforms-ugc,YouTube,S,1,Supervised Teens (13+),depends: innuendo/suggestive dance in title or thumbnail with sexual intent -> Age-restricted,med,'non-explicit sexual themes' first permitted at Teens 13+
+platforms-ugc,YouTube,S,2,Age-restricted (18+),depends: educational/documentary/artistic context may stay unrestricted,med,
+platforms-ugc,YouTube,S,3,Removed (Nudity & Sexual Content policy),depends: EDSA context -> Age-restricted,med,policy page not fetched; UNVERIFIED detail
+platforms-ugc,YouTube,S,4,Removed,,high,
+platforms-ugc,YouTube,S,5,Removed,,high,
+platforms-ugc,YouTube,S,6,Removed,,high,
+platforms-ugc,YouTube,H,0,YouTube Kids Preschool,,high,
+platforms-ugc,YouTube,H,1,YouTube Kids Younger,brief displays of affection,med,
+platforms-ugc,YouTube,H,2,Supervised Older kids (9+),'mild romantic themes',med,
+platforms-ugc,YouTube,H,3,Supervised Teens (13+),depends on accompanying S,low,YouTube does not grade emotional intensity
+platforms-ugc,YouTube,H,4,Supervised Teens (13+),depends on accompanying S,low,
+platforms-ugc,YouTube,H,5,Supervised Teens (13+),depends on accompanying S,low,
+platforms-ugc,YouTube,O,0,YouTube Kids Preschool,,high,
+platforms-ugc,YouTube,O,1,YouTube Kids Younger,cartoon peril; scary content excluded from Preschool,med,
+platforms-ugc,YouTube,O,2,Supervised Older kids (9+),non-graphic violence in cartoons/games; sensitive topics without graphic imagery,med,
+platforms-ugc,YouTube,O,3,Supervised Older teens (16+) / general,depends: graphic injury or focus on most violent scene -> Age-restricted; real vs fictional,med,
+platforms-ugc,YouTube,O,4,Age-restricted (18+),,med,
+platforms-ugc,YouTube,O,5,Removed (violent/graphic policy),depends: news/documentary context may be Age-restricted,low,
+platforms-ugc,YouTube,W,0-2,YouTube Kids Preschool,,high,
+platforms-ugc,YouTube,W,3-4,Supervised Older kids (9+),depends: crude humour vs offensive language,low,YouTube has no transgression scale
+platforms-ugc,YouTube,W,5-6,Supervised Teens (13+),depends: whether S/O elements present,low,
+platforms-ugc,YouTube,W,7-8,Supervised Older teens (16+) / general,depends: depicted sexual coercion -> Age-restricted or removed,low,
+platforms-ugc,YouTube,W,9-10,Age-restricted (18+),depends: depiction of non-consensual sexual acts -> removed,low,
+platforms-ugc,TikTok,S,0,FYF-eligible (13+),,high,
+platforms-ugc,TikTok,S,1,Age-restricted (18+) / FYF-ineligible,depends: mild innuendo may stay FYF-eligible; 'sexually suggestive behaviour involving adults' is age-restricted,med,
+platforms-ugc,TikTok,S,2,Not allowed,depends: non-nude discreet intimacy may be age-restricted,low,
+platforms-ugc,TikTok,S,3,Not allowed,,high,
+platforms-ugc,TikTok,S,4,Not allowed,,high,
+platforms-ugc,TikTok,S,5,Not allowed,,high,
+platforms-ugc,TikTok,S,6,Not allowed,,high,
+platforms-ugc,TikTok,H,0,FYF-eligible (13+),,high,
+platforms-ugc,TikTok,H,1,FYF-eligible (13+),,high,
+platforms-ugc,TikTok,H,2,FYF-eligible (13+),,med,
+platforms-ugc,TikTok,H,3,FYF-eligible (13+),depends on accompanying S,med,TikTok does not rate emotional intensity
+platforms-ugc,TikTok,H,4,FYF-eligible (13+),depends on accompanying S,med,
+platforms-ugc,TikTok,H,5,FYF-eligible (13+),depends on accompanying S,med,
+platforms-ugc,TikTok,O,0,FYF-eligible (13+),,high,
+platforms-ugc,TikTok,O,1,FYF-eligible (13+),,high,
+platforms-ugc,TikTok,O,2,FYF-eligible (13+),depends: 'too frightening or intense' fiction may get a Content Level,med,
+platforms-ugc,TikTok,O,3,Age-restricted (18+) / Content Level,depends: graphic vs non-graphic; public-interest footage,med,
+platforms-ugc,TikTok,O,4,Age-restricted (18+),,med,
+platforms-ugc,TikTok,O,5,Not allowed,"'extremely gory, disturbing or violent'",med,
+platforms-ugc,TikTok,W,0-2,FYF-eligible (13+),,high,
+platforms-ugc,TikTok,W,3-4,FYF-eligible (13+),depends: hateful indirect demeaning -> FYF-ineligible,med,
+platforms-ugc,TikTok,W,5-6,FYF-eligible (13+),depends on S/O elements,low,
+platforms-ugc,TikTok,W,7-8,Age-restricted (18+),depends: sexual coercion depicted -> Not allowed,low,
+platforms-ugc,TikTok,W,9-10,Not allowed,depends: fiction discussion vs depiction,low,
+platforms-ugc,Instagram/Meta,S,0,Teen Limited Content,,high,
+platforms-ugc,Instagram/Meta,S,1,Adult (Standard SCC),sexually suggestive hidden from teens' 13+ setting,med,
+platforms-ugc,Instagram/Meta,S,2,Adult (not recommended),depends: nudity -> removed,low,Community Standards not fetched (UNVERIFIED)
+platforms-ugc,Instagram/Meta,S,3,Removed,,med,
+platforms-ugc,Instagram/Meta,S,4,Removed,,high,
+platforms-ugc,Instagram/Meta,S,5,Removed,,high,
+platforms-ugc,Instagram/Meta,S,6,Removed,,high,
+platforms-ugc,Instagram/Meta,H,0,Teen Limited Content,,high,
+platforms-ugc,Instagram/Meta,H,1,Teen Limited Content,,med,
+platforms-ugc,Instagram/Meta,H,2,Teen 13+ default,,med,
+platforms-ugc,Instagram/Meta,H,3,Teen 13+ default,depends on S,low,Meta does not grade romance
+platforms-ugc,Instagram/Meta,H,4,Teen 13+ default,depends on S,low,
+platforms-ugc,Instagram/Meta,H,5,Teen 13+ default,depends on S,low,
+platforms-ugc,Instagram/Meta,O,0,Teen Limited Content,,high,
+platforms-ugc,Instagram/Meta,O,1,Teen Limited Content,,med,
+platforms-ugc,Instagram/Meta,O,2,Teen 13+ default,'graphic or disturbing images' hidden,med,
+platforms-ugc,Instagram/Meta,O,3,Adult (Standard SCC),depends: graphic vs restrained; news,low,
+platforms-ugc,Instagram/Meta,O,4,Adult (More SCC / warning screen),,low,warning-screen practice UNVERIFIED
+platforms-ugc,Instagram/Meta,O,5,Removed,,low,
+platforms-ugc,Instagram/Meta,W,0-2,Teen Limited Content,,high,
+platforms-ugc,Instagram/Meta,W,3-4,Teen 13+ default,depends: strong language hidden from teens,low,
+platforms-ugc,Instagram/Meta,W,5-6,Teen 13+ default,depends on S/O,low,
+platforms-ugc,Instagram/Meta,W,7-8,Adult (Standard SCC),depends on S/O,low,
+platforms-ugc,Instagram/Meta,W,9-10,Adult / Removed,depends: sexual violence depiction -> removed,low,
+platforms-ugc,Snapchat,S,0,Eligible for recommendation,,high,
+platforms-ugc,Snapchat,S,1,Sensitive (may not be recommended to minors),depends: 'overtly suggestive imagery',low,
+platforms-ugc,Snapchat,S,2,Not eligible for recommendation,depends: nudity -> removed,low,
+platforms-ugc,Snapchat,S,3,Removed,,med,Community Guidelines prohibit sexually explicit content (UNVERIFIED)
+platforms-ugc,Snapchat,S,4,Removed,,med,
+platforms-ugc,Snapchat,S,5,Removed,,med,
+platforms-ugc,Snapchat,S,6,Removed,,med,
+platforms-ugc,Snapchat,H,0,Eligible for recommendation,,high,
+platforms-ugc,Snapchat,H,1,Eligible for recommendation,,high,
+platforms-ugc,Snapchat,H,2,Eligible for recommendation,,med,
+platforms-ugc,Snapchat,H,3,Eligible for recommendation,depends on S,low,
+platforms-ugc,Snapchat,H,4,Eligible for recommendation,depends on S,low,
+platforms-ugc,Snapchat,H,5,Eligible for recommendation,depends on S,low,
+platforms-ugc,Snapchat,O,0,Eligible for recommendation,,high,
+platforms-ugc,Snapchat,O,1,Eligible for recommendation,depends: phobia triggers -> Sensitive,med,
+platforms-ugc,Snapchat,O,2,Sensitive,news/education violence without graphic imagery; fictional realistic violence/horror,med,
+platforms-ugc,Snapchat,O,3,Sensitive,depends: graphic imagery -> Not eligible,med,
+platforms-ugc,Snapchat,O,4,Not eligible for recommendation,,med,
+platforms-ugc,Snapchat,O,5,Not eligible / Removed,"depends: severity, glorification",low,
+platforms-ugc,Snapchat,W,0-2,Eligible for recommendation,,high,
+platforms-ugc,Snapchat,W,3-4,Eligible for recommendation,depends: harassment/hateful,low,
+platforms-ugc,Snapchat,W,5-6,Sensitive,depends on S/O,low,
+platforms-ugc,Snapchat,W,7-8,Not eligible for recommendation,depends on S/O,low,
+platforms-ugc,Snapchat,W,9-10,Removed,,low,
+platforms-ugc,Roblox,S,0,Minimal,,high,
+platforms-ugc,Roblox,S,1,Restricted (18+),depends: whether 'romantic themes' covers implied intimacy,low,
+platforms-ugc,Roblox,S,2,Not allowed,,med,sexual content prohibited (UNVERIFIED)
+platforms-ugc,Roblox,S,3,Not allowed,,med,
+platforms-ugc,Roblox,S,4,Not allowed,,med,
+platforms-ugc,Roblox,S,5,Not allowed,,med,
+platforms-ugc,Roblox,S,6,Not allowed,,med,
+platforms-ugc,Roblox,H,0,Minimal,,high,
+platforms-ugc,Roblox,H,1,Minimal,depends: friendship affection vs romance,low,
+platforms-ugc,Roblox,H,2,Restricted (18+),romantic themes are 18+ only,med,Major divergence: SHOW 10-12 default allows H2
+platforms-ugc,Roblox,H,3,Restricted (18+),,med,
+platforms-ugc,Roblox,H,4,Restricted (18+),,med,
+platforms-ugc,Roblox,H,5,Restricted (18+),,med,
+platforms-ugc,Roblox,O,0,Minimal,,high,
+platforms-ugc,Roblox,O,1,Minimal,occasional vs repeated mild violence/fear -> Mild,med,
+platforms-ugc,Roblox,O,2,Moderate,"realistic non-graphic violence, light realistic blood",med,
+platforms-ugc,Roblox,O,3,Restricted (18+),depends: graphic vs non-graphic; realistic vs unrealistic,med,
+platforms-ugc,Roblox,O,4,Restricted (18+),,med,
+platforms-ugc,Roblox,O,5,Not allowed,,low,
+platforms-ugc,Roblox,W,0-2,Minimal,,high,
+platforms-ugc,Roblox,W,3-4,Moderate,crude humour (mild = Mild),low,
+platforms-ugc,Roblox,W,5-6,Restricted (18+),depends on elements,low,
+platforms-ugc,Roblox,W,7-8,Not allowed,,low,
+platforms-ugc,Roblox,W,9-10,Not allowed,,low,
+platforms-ugc,Twitch,S,0,No label,depends: prolonged/repeated kissing -> Sexual Themes,med,
+platforms-ugc,Twitch,S,1,Sexual Themes,,med,
+platforms-ugc,Twitch,S,2,Sexual Themes,depends: any nudity -> prohibited,low,
+platforms-ugc,Twitch,S,3,Prohibited,,med,
+platforms-ugc,Twitch,S,4,Prohibited,,med,
+platforms-ugc,Twitch,S,5,Prohibited,,med,
+platforms-ugc,Twitch,S,6,Prohibited,,med,
+platforms-ugc,Twitch,H,0,No label,,high,
+platforms-ugc,Twitch,H,1,No label,,high,
+platforms-ugc,Twitch,H,2,No label,depends: prolonged kissing -> Sexual Themes,med,
+platforms-ugc,Twitch,H,3,No label,,med,
+platforms-ugc,Twitch,H,4,No label,,med,
+platforms-ugc,Twitch,H,5,No label,,med,
+platforms-ugc,Twitch,O,0,No label,,high,
+platforms-ugc,Twitch,O,1,No label,,high,
+platforms-ugc,Twitch,O,2,No label,depends: M-rated game -> Mature-rated Games (automatic),med,
+platforms-ugc,Twitch,O,3,Violent and Graphic Depictions,depends: graphic vs restrained,low,definition not retrieved
+platforms-ugc,Twitch,O,4,Violent and Graphic Depictions,,low,
+platforms-ugc,Twitch,O,5,Prohibited,depends: extreme gore,low,
+platforms-ugc,Twitch,W,0-2,No label,,high,
+platforms-ugc,Twitch,W,3-4,No label,depends: persistent profanity -> Significant Profanity,med,
+platforms-ugc,Twitch,W,5-6,No label,depends on S/O,low,
+platforms-ugc,Twitch,W,7-8,Sexual Themes / Violent and Graphic,depends on elements,low,
+platforms-ugc,Twitch,W,9-10,Prohibited,,low,
+platforms-ugc,Discord,S,0,Any space,,high,
+platforms-ugc,Discord,S,1,Any space,depends: suggestive images blurred for teens by Mature Sexual Media filter,low,
+platforms-ugc,Discord,S,2,Age-restricted channel/server,,low,UNVERIFIED community guideline detail
+platforms-ugc,Discord,S,3,Age-restricted channel/server,,low,
+platforms-ugc,Discord,S,4,Age-restricted channel/server,,low,
+platforms-ugc,Discord,S,5,Age-restricted channel/server,,low,
+platforms-ugc,Discord,S,6,Age-restricted channel/server,,low,
+platforms-ugc,Discord,H,0,Any space,,high,
+platforms-ugc,Discord,H,1,Any space,,high,
+platforms-ugc,Discord,H,2,Any space,,high,
+platforms-ugc,Discord,H,3,Any space,,med,
+platforms-ugc,Discord,H,4,Any space,,med,
+platforms-ugc,Discord,H,5,Any space,,med,
+platforms-ugc,Discord,O,0,Any space,,high,
+platforms-ugc,Discord,O,1,Any space,,high,
+platforms-ugc,Discord,O,2,Any space,,med,
+platforms-ugc,Discord,O,3,Any space (Graphic Media filter blurs for teens),depends: media vs text,low,
+platforms-ugc,Discord,O,4,Age-restricted channel/server,,low,
+platforms-ugc,Discord,O,5,Prohibited / Age-restricted,depends: gratuitous gore,low,
+platforms-ugc,Discord,W,0-2,Any space,,high,
+platforms-ugc,Discord,W,3-4,Any space,,med,
+platforms-ugc,Discord,W,5-6,Any space,depends on S,low,
+platforms-ugc,Discord,W,7-8,Age-restricted channel/server,,low,
+platforms-ugc,Discord,W,9-10,Age-restricted / Prohibited,depends: non-consensual sexual content prohibited (UNVERIFIED),low,
+platforms-ugc,Netflix,S,0,G,,med,Netflix AU uses ACB categories - reconcile with ACB agent mapping.
+platforms-ugc,Netflix,S,1,PG,depends: frequency/impact,med,Netflix AU uses ACB categories - reconcile with ACB agent mapping.
+platforms-ugc,Netflix,S,2,M,depends: impact; may be MA 15+,low,Netflix AU uses ACB categories - reconcile with ACB agent mapping.
+platforms-ugc,Netflix,S,3,R 18+,depends: implied vs simulated,low,Netflix AU uses ACB categories - reconcile with ACB agent mapping.
+platforms-ugc,Netflix,S,4,R 18+,,low,Netflix AU uses ACB categories - reconcile with ACB agent mapping.
+platforms-ugc,Netflix,S,5,R 18+,depends: fetish depiction,low,Netflix AU uses ACB categories - reconcile with ACB agent mapping.
+platforms-ugc,Netflix,S,6,Not carried (X18+),depends: actual vs simulated sex,low,Netflix AU uses ACB categories - reconcile with ACB agent mapping.
+platforms-ugc,Netflix,H,0,G,,med,Netflix AU uses ACB categories - reconcile with ACB agent mapping.
+platforms-ugc,Netflix,H,1,G,,med,Netflix AU uses ACB categories - reconcile with ACB agent mapping.
+platforms-ugc,Netflix,H,2,G,,low,Netflix AU uses ACB categories - reconcile with ACB agent mapping.
+platforms-ugc,Netflix,H,3,PG,depends on S,low,Netflix AU uses ACB categories - reconcile with ACB agent mapping.
+platforms-ugc,Netflix,H,4,PG,depends on S,low,Netflix AU uses ACB categories - reconcile with ACB agent mapping.
+platforms-ugc,Netflix,H,5,PG,depends on S,low,Netflix AU uses ACB categories - reconcile with ACB agent mapping.
+platforms-ugc,Netflix,O,0,G,,med,Netflix AU uses ACB categories - reconcile with ACB agent mapping.
+platforms-ugc,Netflix,O,1,G,depends: impact,med,Netflix AU uses ACB categories - reconcile with ACB agent mapping.
+platforms-ugc,Netflix,O,2,PG,depends: M if realistic,low,Netflix AU uses ACB categories - reconcile with ACB agent mapping.
+platforms-ugc,Netflix,O,3,M,depends: MA 15+ if strong,low,Netflix AU uses ACB categories - reconcile with ACB agent mapping.
+platforms-ugc,Netflix,O,4,MA 15+,depends: R 18+ if high impact,low,Netflix AU uses ACB categories - reconcile with ACB agent mapping.
+platforms-ugc,Netflix,O,5,R 18+,,low,Netflix AU uses ACB categories - reconcile with ACB agent mapping.
+platforms-ugc,Netflix,W,0-2,G,,med,Netflix AU uses ACB categories - reconcile with ACB agent mapping.
+platforms-ugc,Netflix,W,3-4,PG,depends,low,Netflix AU uses ACB categories - reconcile with ACB agent mapping.
+platforms-ugc,Netflix,W,5-6,M,depends,low,Netflix AU uses ACB categories - reconcile with ACB agent mapping.
+platforms-ugc,Netflix,W,7-8,MA 15+,depends: sexual violence -> R 18+,low,Netflix AU uses ACB categories - reconcile with ACB agent mapping.
+platforms-ugc,Netflix,W,9-10,R 18+,depends: justification,low,Netflix AU uses ACB categories - reconcile with ACB agent mapping.
+platforms-ugc,Apple App Store,S,0,4+,,high,
+platforms-ugc,Apple App Store,S,1,9+,infrequent mature/suggestive themes; frequent -> 16+,med,
+platforms-ugc,Apple App Store,S,2,13+,infrequent non-explicit sexual content/nudity; frequent -> 18+,med,
+platforms-ugc,Apple App Store,S,3,Unrated (not allowed),'graphic sexual content and nudity',med,
+platforms-ugc,Apple App Store,S,4,Unrated (not allowed),,high,
+platforms-ugc,Apple App Store,S,5,Unrated (not allowed),,high,
+platforms-ugc,Apple App Store,S,6,Unrated (not allowed),,high,
+platforms-ugc,Apple App Store,H,0,4+,,high,
+platforms-ugc,Apple App Store,H,1,4+,,high,
+platforms-ugc,Apple App Store,H,2,4+,depends: may be read as suggestive -> 9+,low,
+platforms-ugc,Apple App Store,H,3,9+,depends on S,low,
+platforms-ugc,Apple App Store,H,4,9+,depends on S,low,
+platforms-ugc,Apple App Store,H,5,9+,depends on S,low,"'Dating and Relationships' 18+ is app function, not Heat"
+platforms-ugc,Apple App Store,O,0,4+,,high,
+platforms-ugc,Apple App Store,O,1,9+,infrequent cartoon/fantasy violence or horror,med,
+platforms-ugc,Apple App Store,O,2,13+,infrequent realistic violence,med,
+platforms-ugc,Apple App Store,O,3,18+,frequent realistic violence; infrequent -> 13+,med,
+platforms-ugc,Apple App Store,O,4,18+ / Unrated,prolonged graphic/sadistic -> not allowed,med,
+platforms-ugc,Apple App Store,O,5,Unrated (not allowed),,med,
+platforms-ugc,Apple App Store,W,0-2,4+,,high,
+platforms-ugc,Apple App Store,W,3-4,9+,crude humour infrequent; frequent -> 13+,med,
+platforms-ugc,Apple App Store,W,5-6,13+,depends on elements,low,
+platforms-ugc,Apple App Store,W,7-8,16+,depends on elements,low,
+platforms-ugc,Apple App Store,W,9-10,18+,depends: graphic sexual violence not allowed,low,
+platforms-ugc,Google Play,S,0,See IARC mapping (games agent),IARC questionnaire; AU games show ACB categories,low,Reference only
+platforms-ugc,Google Play,S,1,See IARC mapping (games agent),IARC questionnaire; AU games show ACB categories,low,Reference only
+platforms-ugc,Google Play,S,2,See IARC mapping (games agent),IARC questionnaire; AU games show ACB categories,low,Reference only
+platforms-ugc,Google Play,S,3,See IARC mapping (games agent),IARC questionnaire; AU games show ACB categories,low,Reference only
+platforms-ugc,Google Play,S,4,See IARC mapping (games agent),IARC questionnaire; AU games show ACB categories,low,Reference only
+platforms-ugc,Google Play,S,5,See IARC mapping (games agent),IARC questionnaire; AU games show ACB categories,low,Reference only
+platforms-ugc,Google Play,S,6,See IARC mapping (games agent),IARC questionnaire; AU games show ACB categories,low,Reference only
+platforms-ugc,Google Play,H,0,See IARC mapping (games agent),IARC questionnaire; AU games show ACB categories,low,Reference only
+platforms-ugc,Google Play,H,1,See IARC mapping (games agent),IARC questionnaire; AU games show ACB categories,low,Reference only
+platforms-ugc,Google Play,H,2,See IARC mapping (games agent),IARC questionnaire; AU games show ACB categories,low,Reference only
+platforms-ugc,Google Play,H,3,See IARC mapping (games agent),IARC questionnaire; AU games show ACB categories,low,Reference only
+platforms-ugc,Google Play,H,4,See IARC mapping (games agent),IARC questionnaire; AU games show ACB categories,low,Reference only
+platforms-ugc,Google Play,H,5,See IARC mapping (games agent),IARC questionnaire; AU games show ACB categories,low,Reference only
+platforms-ugc,Google Play,O,0,See IARC mapping (games agent),IARC questionnaire; AU games show ACB categories,low,Reference only
+platforms-ugc,Google Play,O,1,See IARC mapping (games agent),IARC questionnaire; AU games show ACB categories,low,Reference only
+platforms-ugc,Google Play,O,2,See IARC mapping (games agent),IARC questionnaire; AU games show ACB categories,low,Reference only
+platforms-ugc,Google Play,O,3,See IARC mapping (games agent),IARC questionnaire; AU games show ACB categories,low,Reference only
+platforms-ugc,Google Play,O,4,See IARC mapping (games agent),IARC questionnaire; AU games show ACB categories,low,Reference only
+platforms-ugc,Google Play,O,5,See IARC mapping (games agent),IARC questionnaire; AU games show ACB categories,low,Reference only
+platforms-ugc,Google Play,W,0-2,See IARC mapping (games agent),IARC questionnaire; AU games show ACB categories,low,Reference only
+platforms-ugc,Google Play,W,3-4,See IARC mapping (games agent),IARC questionnaire; AU games show ACB categories,low,Reference only
+platforms-ugc,Google Play,W,5-6,See IARC mapping (games agent),IARC questionnaire; AU games show ACB categories,low,Reference only
+platforms-ugc,Google Play,W,7-8,See IARC mapping (games agent),IARC questionnaire; AU games show ACB categories,low,Reference only
+platforms-ugc,Google Play,W,9-10,See IARC mapping (games agent),IARC questionnaire; AU games show ACB categories,low,Reference only

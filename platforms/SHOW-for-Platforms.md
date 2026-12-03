@@ -4,6 +4,7 @@
 **Extends:** SHOW Standard v2.1 (Spice · Heat · OMG · WTF)
 **Licence:** CC BY-SA 4.0 · held in trust by r8rly.org
 **Scope:** social media, video-sharing, livestreaming, messaging-with-feeds and any platform that serves user-generated content to minors
+**Status:** work in progress, open for comment. Youth defaults, flags and classification crosswalks are under review — see the [classification alignment assessment](../analysis/classification-alignment/README.md). SHOW v2.1 levels are unchanged.
 
 ---
 

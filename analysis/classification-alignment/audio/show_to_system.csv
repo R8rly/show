@@ -1,0 +1,361 @@
+system,axis,level,lowest_rating,depends_on,confidence,notes
+RIAA Parental Advisory Label (PAL),S,0,no PAL,coarse language; frequency/emphasis of innuendo,med,Language is NOT on SHOW axes: any level can need the label if strong language present
+RIAA Parental Advisory Label (PAL),S,1,no PAL,coarse language; frequency/emphasis of innuendo,med,Innuendo common in unlabelled pop
+RIAA Parental Advisory Label (PAL),S,2,Parental Advisory: Explicit Content,how explicit the lyric is; intelligibility; emphasis,low,Borderline: discreet sexual lyric may stay unlabelled
+RIAA Parental Advisory Label (PAL),S,3,Parental Advisory: Explicit Content,,high,
+RIAA Parental Advisory Label (PAL),S,4,Parental Advisory: Explicit Content,,high,
+RIAA Parental Advisory Label (PAL),S,5,Parental Advisory: Explicit Content,,high,
+RIAA Parental Advisory Label (PAL),S,6,Parental Advisory: Explicit Content,,high,
+RIAA Parental Advisory Label (PAL),H,0,no PAL,only via S or language,high,Romantic intensity never triggers explicit labels
+RIAA Parental Advisory Label (PAL),H,1,no PAL,only via S or language,high,Romantic intensity never triggers explicit labels
+RIAA Parental Advisory Label (PAL),H,2,no PAL,only via S or language,high,Romantic intensity never triggers explicit labels
+RIAA Parental Advisory Label (PAL),H,3,no PAL,only via S or language,high,Romantic intensity never triggers explicit labels
+RIAA Parental Advisory Label (PAL),H,4,no PAL,only via S or language,high,Romantic intensity never triggers explicit labels
+RIAA Parental Advisory Label (PAL),H,5,no PAL,only via S or language,high,Romantic intensity never triggers explicit labels
+RIAA Parental Advisory Label (PAL),O,0,no PAL,,high,
+RIAA Parental Advisory Label (PAL),O,1,no PAL,,high,
+RIAA Parental Advisory Label (PAL),O,2,no PAL,depiction of violence/substance abuse; emphasis,low,
+RIAA Parental Advisory Label (PAL),O,3,Parental Advisory: Explicit Content,graphic vs referential treatment,low,
+RIAA Parental Advisory Label (PAL),O,4,Parental Advisory: Explicit Content,,med,
+RIAA Parental Advisory Label (PAL),O,5,Parental Advisory: Explicit Content,,med,
+RIAA Parental Advisory Label (PAL),W,0-2,no PAL,,high,
+RIAA Parental Advisory Label (PAL),W,3-4,no PAL,sexual content in the transgression,med,
+RIAA Parental Advisory Label (PAL),W,5-6,Parental Advisory: Explicit Content,whether taboo is sexualised or violent in lyric,low,
+RIAA Parental Advisory Label (PAL),W,7-8,Parental Advisory: Explicit Content,,med,
+RIAA Parental Advisory Label (PAL),W,9-10,Parental Advisory: Explicit Content,,med,
+BPI Parental Advisory scheme,S,0,no label,coarse language; frequency/emphasis of innuendo,med,Language is NOT on SHOW axes: any level can need the label if strong language present
+BPI Parental Advisory scheme,S,1,no label,coarse language; frequency/emphasis of innuendo,med,Innuendo common in unlabelled pop
+BPI Parental Advisory scheme,S,2,Parental Advisory: Explicit Content,how explicit the lyric is; intelligibility; emphasis,low,Borderline: discreet sexual lyric may stay unlabelled
+BPI Parental Advisory scheme,S,3,Parental Advisory: Explicit Content,,high,
+BPI Parental Advisory scheme,S,4,Parental Advisory: Explicit Content,,high,
+BPI Parental Advisory scheme,S,5,Parental Advisory: Explicit Content,,high,
+BPI Parental Advisory scheme,S,6,Parental Advisory: Explicit Content,,high,
+BPI Parental Advisory scheme,H,0,no label,only via S or language,high,Romantic intensity never triggers explicit labels
+BPI Parental Advisory scheme,H,1,no label,only via S or language,high,Romantic intensity never triggers explicit labels
+BPI Parental Advisory scheme,H,2,no label,only via S or language,high,Romantic intensity never triggers explicit labels
+BPI Parental Advisory scheme,H,3,no label,only via S or language,high,Romantic intensity never triggers explicit labels
+BPI Parental Advisory scheme,H,4,no label,only via S or language,high,Romantic intensity never triggers explicit labels
+BPI Parental Advisory scheme,H,5,no label,only via S or language,high,Romantic intensity never triggers explicit labels
+BPI Parental Advisory scheme,O,0,no label,,high,
+BPI Parental Advisory scheme,O,1,no label,,high,
+BPI Parental Advisory scheme,O,2,no label,depiction of violence/substance abuse; emphasis,low,
+BPI Parental Advisory scheme,O,3,Parental Advisory: Explicit Content,graphic vs referential treatment,low,
+BPI Parental Advisory scheme,O,4,Parental Advisory: Explicit Content,,med,
+BPI Parental Advisory scheme,O,5,Parental Advisory: Explicit Content,,med,
+BPI Parental Advisory scheme,W,0-2,no label,,high,
+BPI Parental Advisory scheme,W,3-4,no label,sexual content in the transgression,med,
+BPI Parental Advisory scheme,W,5-6,Parental Advisory: Explicit Content,whether taboo is sexualised or violent in lyric,low,
+BPI Parental Advisory scheme,W,7-8,Parental Advisory: Explicit Content,,med,
+BPI Parental Advisory scheme,W,9-10,Parental Advisory: Explicit Content,,med,
+ARIA/AMRA Recorded Music Labelling Code (2020),S,0,no label,coarse language; frequency/emphasis of innuendo,med,Language is NOT on SHOW axes: any level can need the label if strong language present
+ARIA/AMRA Recorded Music Labelling Code (2020),S,1,no label,coarse language; frequency/emphasis of innuendo,med,Innuendo common in unlabelled pop
+ARIA/AMRA Recorded Music Labelling Code (2020),S,2,EXPLICIT,how explicit the lyric is; intelligibility; emphasis,low,Borderline: discreet sexual lyric may stay unlabelled
+ARIA/AMRA Recorded Music Labelling Code (2020),S,3,EXPLICIT,,high,
+ARIA/AMRA Recorded Music Labelling Code (2020),S,4,EXPLICIT,,high,
+ARIA/AMRA Recorded Music Labelling Code (2020),S,5,EXPLICIT,,high,
+ARIA/AMRA Recorded Music Labelling Code (2020),S,6,EXPLICIT,exploitative/gratuitous treatment -> Restricted (not released),med,
+ARIA/AMRA Recorded Music Labelling Code (2020),H,0,no label,only via S or language,high,Romantic intensity never triggers explicit labels
+ARIA/AMRA Recorded Music Labelling Code (2020),H,1,no label,only via S or language,high,Romantic intensity never triggers explicit labels
+ARIA/AMRA Recorded Music Labelling Code (2020),H,2,no label,only via S or language,high,Romantic intensity never triggers explicit labels
+ARIA/AMRA Recorded Music Labelling Code (2020),H,3,no label,only via S or language,high,Romantic intensity never triggers explicit labels
+ARIA/AMRA Recorded Music Labelling Code (2020),H,4,no label,only via S or language,high,Romantic intensity never triggers explicit labels
+ARIA/AMRA Recorded Music Labelling Code (2020),H,5,no label,only via S or language,high,Romantic intensity never triggers explicit labels
+ARIA/AMRA Recorded Music Labelling Code (2020),O,0,no label,,high,
+ARIA/AMRA Recorded Music Labelling Code (2020),O,1,no label,,high,
+ARIA/AMRA Recorded Music Labelling Code (2020),O,2,no label,depiction of violence/substance abuse; emphasis,low,
+ARIA/AMRA Recorded Music Labelling Code (2020),O,3,EXPLICIT,"Themes (crime, suicide, death, serious illness, family breakdown, racism) count even without graphic detail",med,Stricter on O than RIAA - themes alone qualify
+ARIA/AMRA Recorded Music Labelling Code (2020),O,4,EXPLICIT,,med,
+ARIA/AMRA Recorded Music Labelling Code (2020),O,5,EXPLICIT,"gratuitous cruelty/violence, promotion or instruction (e.g. suicide) -> Restricted (not released)",med,
+ARIA/AMRA Recorded Music Labelling Code (2020),W,0-2,no label,,high,
+ARIA/AMRA Recorded Music Labelling Code (2020),W,3-4,no label,sexual content in the transgression,med,
+ARIA/AMRA Recorded Music Labelling Code (2020),W,5-6,EXPLICIT,whether taboo is sexualised or violent in lyric,low,
+ARIA/AMRA Recorded Music Labelling Code (2020),W,7-8,EXPLICIT,incest content or exploitative framing -> Restricted (not released),low,
+ARIA/AMRA Recorded Music Labelling Code (2020),W,9-10,Restricted (not released),"promotion/exploitative depiction of sexual violence, incest, child abuse, bestiality",med,Restricted products cannot be released by ARIA members
+Spotify explicit tag,S,0,no tag,coarse language; frequency/emphasis of innuendo,med,Language is NOT on SHOW axes: any level can need the label if strong language present
+Spotify explicit tag,S,1,no tag,coarse language; frequency/emphasis of innuendo,med,Innuendo common in unlabelled pop
+Spotify explicit tag,S,2,EXPLICIT (E),how explicit the lyric is; intelligibility; emphasis,low,Borderline: discreet sexual lyric may stay unlabelled
+Spotify explicit tag,S,3,EXPLICIT (E),,high,
+Spotify explicit tag,S,4,EXPLICIT (E),,high,
+Spotify explicit tag,S,5,EXPLICIT (E),,high,
+Spotify explicit tag,S,6,EXPLICIT (E); 18+ if video,rights-holder tagging,med,
+Spotify explicit tag,H,0,no tag,only via S or language,high,Romantic intensity never triggers explicit labels
+Spotify explicit tag,H,1,no tag,only via S or language,high,Romantic intensity never triggers explicit labels
+Spotify explicit tag,H,2,no tag,only via S or language,high,Romantic intensity never triggers explicit labels
+Spotify explicit tag,H,3,no tag,only via S or language,high,Romantic intensity never triggers explicit labels
+Spotify explicit tag,H,4,no tag,only via S or language,high,Romantic intensity never triggers explicit labels
+Spotify explicit tag,H,5,no tag,only via S or language,high,Romantic intensity never triggers explicit labels
+Spotify explicit tag,O,0,no tag,,high,
+Spotify explicit tag,O,1,no tag,,high,
+Spotify explicit tag,O,2,no tag,depiction of violence/substance abuse; emphasis,low,
+Spotify explicit tag,O,3,EXPLICIT (E),graphic vs referential treatment,low,
+Spotify explicit tag,O,4,EXPLICIT (E),,med,
+Spotify explicit tag,O,5,EXPLICIT (E),,med,
+Spotify explicit tag,W,0-2,no tag,,high,
+Spotify explicit tag,W,3-4,no tag,sexual content in the transgression,med,
+Spotify explicit tag,W,5-6,EXPLICIT (E),whether taboo is sexualised or violent in lyric,low,
+Spotify explicit tag,W,7-8,EXPLICIT (E),,med,
+Spotify explicit tag,W,9-10,EXPLICIT (E),,med,
+Apple Music Parental Advisory metadata,S,0,no flag,coarse language; frequency/emphasis of innuendo,med,Language is NOT on SHOW axes: any level can need the label if strong language present
+Apple Music Parental Advisory metadata,S,1,no flag,coarse language; frequency/emphasis of innuendo,med,Innuendo common in unlabelled pop
+Apple Music Parental Advisory metadata,S,2,Explicit,how explicit the lyric is; intelligibility; emphasis,low,Borderline: discreet sexual lyric may stay unlabelled
+Apple Music Parental Advisory metadata,S,3,Explicit,,high,
+Apple Music Parental Advisory metadata,S,4,Explicit,,high,
+Apple Music Parental Advisory metadata,S,5,Explicit,,high,
+Apple Music Parental Advisory metadata,S,6,Explicit,,high,
+Apple Music Parental Advisory metadata,H,0,no flag,only via S or language,high,Romantic intensity never triggers explicit labels
+Apple Music Parental Advisory metadata,H,1,no flag,only via S or language,high,Romantic intensity never triggers explicit labels
+Apple Music Parental Advisory metadata,H,2,no flag,only via S or language,high,Romantic intensity never triggers explicit labels
+Apple Music Parental Advisory metadata,H,3,no flag,only via S or language,high,Romantic intensity never triggers explicit labels
+Apple Music Parental Advisory metadata,H,4,no flag,only via S or language,high,Romantic intensity never triggers explicit labels
+Apple Music Parental Advisory metadata,H,5,no flag,only via S or language,high,Romantic intensity never triggers explicit labels
+Apple Music Parental Advisory metadata,O,0,no flag,,high,
+Apple Music Parental Advisory metadata,O,1,no flag,,high,
+Apple Music Parental Advisory metadata,O,2,no flag,depiction of violence/substance abuse; emphasis,low,
+Apple Music Parental Advisory metadata,O,3,Explicit,graphic vs referential treatment,low,
+Apple Music Parental Advisory metadata,O,4,Explicit,,med,
+Apple Music Parental Advisory metadata,O,5,Explicit,,med,
+Apple Music Parental Advisory metadata,W,0-2,no flag,,high,
+Apple Music Parental Advisory metadata,W,3-4,no flag,sexual content in the transgression,med,
+Apple Music Parental Advisory metadata,W,5-6,Explicit,whether taboo is sexualised or violent in lyric,low,
+Apple Music Parental Advisory metadata,W,7-8,Explicit,,med,
+Apple Music Parental Advisory metadata,W,9-10,Explicit,,med,
+Amazon Music explicit language filter,S,0,not blocked,explicit words present (filter is language-only),med,Sexual themes without listed words are not blocked
+Amazon Music explicit language filter,S,1,not blocked unless explicit words,explicit words present (filter is language-only),med,Sexual themes without listed words are not blocked
+Amazon Music explicit language filter,S,2,not blocked unless explicit words,explicit words present (filter is language-only),med,Sexual themes without listed words are not blocked
+Amazon Music explicit language filter,S,3,not blocked unless explicit words,explicit words present (filter is language-only),med,Sexual themes without listed words are not blocked
+Amazon Music explicit language filter,S,4,not blocked unless explicit words,explicit words present (filter is language-only),med,Sexual themes without listed words are not blocked
+Amazon Music explicit language filter,S,5,not blocked unless explicit words,explicit words present (filter is language-only),med,Sexual themes without listed words are not blocked
+Amazon Music explicit language filter,S,6,not blocked unless explicit words,explicit words present (filter is language-only),med,Sexual themes without listed words are not blocked
+Amazon Music explicit language filter,H,0,not blocked,only via S or language,high,Romantic intensity never triggers explicit labels
+Amazon Music explicit language filter,H,1,not blocked,only via S or language,high,Romantic intensity never triggers explicit labels
+Amazon Music explicit language filter,H,2,not blocked,only via S or language,high,Romantic intensity never triggers explicit labels
+Amazon Music explicit language filter,H,3,not blocked,only via S or language,high,Romantic intensity never triggers explicit labels
+Amazon Music explicit language filter,H,4,not blocked,only via S or language,high,Romantic intensity never triggers explicit labels
+Amazon Music explicit language filter,H,5,not blocked,only via S or language,high,Romantic intensity never triggers explicit labels
+Amazon Music explicit language filter,O,0,not blocked,explicit words,med,Darkness/violence does not trigger language filter
+Amazon Music explicit language filter,O,1,not blocked,explicit words,med,Darkness/violence does not trigger language filter
+Amazon Music explicit language filter,O,2,not blocked,explicit words,med,Darkness/violence does not trigger language filter
+Amazon Music explicit language filter,O,3,not blocked,explicit words,med,Darkness/violence does not trigger language filter
+Amazon Music explicit language filter,O,4,not blocked,explicit words,med,Darkness/violence does not trigger language filter
+Amazon Music explicit language filter,O,5,not blocked,explicit words,med,Darkness/violence does not trigger language filter
+Amazon Music explicit language filter,W,0-2,not blocked,explicit words,med,
+Amazon Music explicit language filter,W,3-4,not blocked,explicit words,med,
+Amazon Music explicit language filter,W,5-6,not blocked,explicit words,med,
+Amazon Music explicit language filter,W,7-8,not blocked,explicit words,med,
+Amazon Music explicit language filter,W,9-10,not blocked,explicit words,med,
+Apple Podcasts explicit flag,S,0,not explicit,coarse language; frequency/emphasis of innuendo,med,Language is NOT on SHOW axes: any level can need the label if strong language present
+Apple Podcasts explicit flag,S,1,Explicit,'sexually suggestive themes' are an explicit example,med,
+Apple Podcasts explicit flag,S,2,Explicit,how explicit the lyric is; intelligibility; emphasis,low,Borderline: discreet sexual lyric may stay unlabelled
+Apple Podcasts explicit flag,S,3,Explicit,,high,
+Apple Podcasts explicit flag,S,4,Explicit,pornographic/sexually explicit -> prohibited,low,
+Apple Podcasts explicit flag,S,5,Prohibited,educational/artistic exception,low,
+Apple Podcasts explicit flag,S,6,Prohibited,,med,Sexually explicit content not suitable for distribution
+Apple Podcasts explicit flag,H,0,not explicit,only via S or language,high,Romantic intensity never triggers explicit labels
+Apple Podcasts explicit flag,H,1,not explicit,only via S or language,high,Romantic intensity never triggers explicit labels
+Apple Podcasts explicit flag,H,2,not explicit,only via S or language,high,Romantic intensity never triggers explicit labels
+Apple Podcasts explicit flag,H,3,not explicit,only via S or language,high,Romantic intensity never triggers explicit labels
+Apple Podcasts explicit flag,H,4,not explicit,only via S or language,high,Romantic intensity never triggers explicit labels
+Apple Podcasts explicit flag,H,5,not explicit,only via S or language,high,Romantic intensity never triggers explicit labels
+Apple Podcasts explicit flag,O,0,not explicit,,high,
+Apple Podcasts explicit flag,O,1,not explicit,,high,
+Apple Podcasts explicit flag,O,2,not explicit,depiction of violence/substance abuse; emphasis,low,
+Apple Podcasts explicit flag,O,3,not explicit,'content not suitable for general audiences',low,True crime/war podcasts commonly unflagged (interpretation)
+Apple Podcasts explicit flag,O,4,Explicit,,low,
+Apple Podcasts explicit flag,O,5,Explicit,encouragement of suicide/self-harm -> prohibited,low,
+Apple Podcasts explicit flag,W,0-2,not explicit,,high,
+Apple Podcasts explicit flag,W,3-4,not explicit,sexual content in the transgression,med,
+Apple Podcasts explicit flag,W,5-6,Explicit,whether taboo is sexualised or violent in lyric,low,
+Apple Podcasts explicit flag,W,7-8,Explicit,,med,
+Apple Podcasts explicit flag,W,9-10,Explicit,content promoting sexual violence -> prohibited,med,
+Audiobook explicit flags (Apple Books; Audible UNVERIFIED),S,0,not explicit,coarse language; frequency/emphasis of innuendo,med,Language is NOT on SHOW axes: any level can need the label if strong language present
+Audiobook explicit flags (Apple Books; Audible UNVERIFIED),S,1,not explicit,coarse language; frequency/emphasis of innuendo,med,Innuendo common in unlabelled pop
+Audiobook explicit flags (Apple Books; Audible UNVERIFIED),S,2,Explicit book,how explicit the lyric is; intelligibility; emphasis,low,Borderline: discreet sexual lyric may stay unlabelled
+Audiobook explicit flags (Apple Books; Audible UNVERIFIED),S,3,Explicit book,,high,
+Audiobook explicit flags (Apple Books; Audible UNVERIFIED),S,4,Explicit book,,high,
+Audiobook explicit flags (Apple Books; Audible UNVERIFIED),S,5,Explicit book,,high,
+Audiobook explicit flags (Apple Books; Audible UNVERIFIED),S,6,Explicit book,,high,
+Audiobook explicit flags (Apple Books; Audible UNVERIFIED),H,0,not explicit,only via S or language,high,Romantic intensity never triggers explicit labels
+Audiobook explicit flags (Apple Books; Audible UNVERIFIED),H,1,not explicit,only via S or language,high,Romantic intensity never triggers explicit labels
+Audiobook explicit flags (Apple Books; Audible UNVERIFIED),H,2,not explicit,only via S or language,high,Romantic intensity never triggers explicit labels
+Audiobook explicit flags (Apple Books; Audible UNVERIFIED),H,3,not explicit,only via S or language,high,Romantic intensity never triggers explicit labels
+Audiobook explicit flags (Apple Books; Audible UNVERIFIED),H,4,not explicit,only via S or language,high,Romantic intensity never triggers explicit labels
+Audiobook explicit flags (Apple Books; Audible UNVERIFIED),H,5,not explicit,only via S or language,high,Romantic intensity never triggers explicit labels
+Audiobook explicit flags (Apple Books; Audible UNVERIFIED),O,0,not explicit,,high,
+Audiobook explicit flags (Apple Books; Audible UNVERIFIED),O,1,not explicit,,high,
+Audiobook explicit flags (Apple Books; Audible UNVERIFIED),O,2,not explicit,depiction of violence/substance abuse; emphasis,low,
+Audiobook explicit flags (Apple Books; Audible UNVERIFIED),O,3,Explicit book,graphic vs referential treatment,low,
+Audiobook explicit flags (Apple Books; Audible UNVERIFIED),O,4,Explicit book,,med,
+Audiobook explicit flags (Apple Books; Audible UNVERIFIED),O,5,Explicit book,,med,
+Audiobook explicit flags (Apple Books; Audible UNVERIFIED),W,0-2,not explicit,,high,
+Audiobook explicit flags (Apple Books; Audible UNVERIFIED),W,3-4,not explicit,sexual content in the transgression,med,
+Audiobook explicit flags (Apple Books; Audible UNVERIFIED),W,5-6,Explicit book,whether taboo is sexualised or violent in lyric,low,
+Audiobook explicit flags (Apple Books; Audible UNVERIFIED),W,7-8,Explicit book,,med,
+Audiobook explicit flags (Apple Books; Audible UNVERIFIED),W,9-10,Explicit book,,med,
+YouTube / YouTube Music supervised content settings,S,0,Older kids,,high,
+YouTube / YouTube Music supervised content settings,S,1,Older kids,non-gratuitous sexualised dancing ok; sexual references -> Teens,med,
+YouTube / YouTube Music supervised content settings,S,2,Teens,non-explicit accounts of sexual experience,med,
+YouTube / YouTube Music supervised content settings,S,3,Older teens,graphic sexual lyric/visuals -> 18+ or removed,low,
+YouTube / YouTube Music supervised content settings,S,4,Age-restricted 18+,YouTube sexual content policy (UNVERIFIED),low,
+YouTube / YouTube Music supervised content settings,S,5,Age-restricted 18+,may be removed (UNVERIFIED),low,
+YouTube / YouTube Music supervised content settings,S,6,Age-restricted 18+,may be removed (UNVERIFIED),low,
+YouTube / YouTube Music supervised content settings,H,0,Older kids,'mild romantic themes and affection' at Older kids; higher H only restricted via sexual content,med,
+YouTube / YouTube Music supervised content settings,H,1,Older kids,'mild romantic themes and affection' at Older kids; higher H only restricted via sexual content,med,
+YouTube / YouTube Music supervised content settings,H,2,Older kids,'mild romantic themes and affection' at Older kids; higher H only restricted via sexual content,med,
+YouTube / YouTube Music supervised content settings,H,3,Older kids,'mild romantic themes and affection' at Older kids; higher H only restricted via sexual content,low,
+YouTube / YouTube Music supervised content settings,H,4,Older kids,'mild romantic themes and affection' at Older kids; higher H only restricted via sexual content,low,
+YouTube / YouTube Music supervised content settings,H,5,Older kids,'mild romantic themes and affection' at Older kids; higher H only restricted via sexual content,low,
+YouTube / YouTube Music supervised content settings,O,0,Older kids,,high,
+YouTube / YouTube Music supervised content settings,O,1,Older kids,,high,
+YouTube / YouTube Music supervised content settings,O,2,Older kids,non-graphic/educational -> Older kids; scripted violence -> Teens,med,
+YouTube / YouTube Music supervised content settings,O,3,Teens,fleeting graphic violence; non-graphic self-harm focused on coping,med,
+YouTube / YouTube Music supervised content settings,O,4,Older teens,,low,
+YouTube / YouTube Music supervised content settings,O,5,Age-restricted 18+,,low,
+YouTube / YouTube Music supervised content settings,W,0-2,Older kids,,high,
+YouTube / YouTube Music supervised content settings,W,3-4,Teens,crude humour/slurs in music -> Teens,low,
+YouTube / YouTube Music supervised content settings,W,5-6,Teens,,low,
+YouTube / YouTube Music supervised content settings,W,7-8,Older teens,,low,
+YouTube / YouTube Music supervised content settings,W,9-10,Age-restricted 18+,,low,
+Commercial Radio Code of Practice 2026,S,0,any time,special care 8-9am/3-4pm school days,med,
+Commercial Radio Code of Practice 2026,S,1,any time,special care 8-9am/3-4pm school days,med,
+Commercial Radio Code of Practice 2026,S,2,any time (decency test),audience of the program; explicit sexual theme as core -> 7pm-6am feature,low,
+Commercial Radio Code of Practice 2026,S,3,any time (decency test),audience of the program; explicit sexual theme as core -> 7pm-6am feature,low,
+Commercial Radio Code of Practice 2026,S,4,7pm-6am feature with warnings,actual sexual-act audio prohibited at all times,low,
+Commercial Radio Code of Practice 2026,S,5,7pm-6am feature with warnings,actual sexual-act audio prohibited at all times,low,
+Commercial Radio Code of Practice 2026,S,6,7pm-6am feature with warnings,actual sexual-act audio prohibited at all times,low,
+Commercial Radio Code of Practice 2026,H,0,any time,,high,Romance not regulated
+Commercial Radio Code of Practice 2026,H,1,any time,,high,Romance not regulated
+Commercial Radio Code of Practice 2026,H,2,any time,,high,Romance not regulated
+Commercial Radio Code of Practice 2026,H,3,any time,,high,Romance not regulated
+Commercial Radio Code of Practice 2026,H,4,any time,,high,Romance not regulated
+Commercial Radio Code of Practice 2026,H,5,any time,,high,Romance not regulated
+Commercial Radio Code of Practice 2026,O,0,any time,,high,
+Commercial Radio Code of Practice 2026,O,1,any time,,high,
+Commercial Radio Code of Practice 2026,O,2,any time,,med,
+Commercial Radio Code of Practice 2026,O,3,any time (decency/context),gratuitous treatment; children's listening times; warnings,low,
+Commercial Radio Code of Practice 2026,O,4,any time (decency/context),gratuitous treatment; children's listening times; warnings,low,
+Commercial Radio Code of Practice 2026,O,5,likely breach,incitement/gratuitous violence; suicide depicted favourably,low,
+Commercial Radio Code of Practice 2026,W,0-2,any time,,high,
+Commercial Radio Code of Practice 2026,W,3-4,any time,,med,
+Commercial Radio Code of Practice 2026,W,5-6,any time (decency/context),audience,low,
+Commercial Radio Code of Practice 2026,W,7-8,any time (decency/context),audience; time of day,low,
+Commercial Radio Code of Practice 2026,W,9-10,likely breach,decency / incitement,low,
+ABC Code of Practice 2024 (radio/audio),S,0,any program (context-justified),audience/context,med,
+ABC Code of Practice 2024 (radio/audio),S,1,any program (context-justified),audience/context,med,
+ABC Code of Practice 2024 (radio/audio),S,2,any program (context-justified) (decency test),editorial context; warnings,low,
+ABC Code of Practice 2024 (radio/audio),S,3,any program (context-justified) (decency test),editorial context; warnings,low,
+ABC Code of Practice 2024 (radio/audio),S,4,late-night/specialist with warnings,context justification,low,
+ABC Code of Practice 2024 (radio/audio),S,5,late-night/specialist with warnings,context justification,low,
+ABC Code of Practice 2024 (radio/audio),S,6,late-night/specialist with warnings,context justification,low,
+ABC Code of Practice 2024 (radio/audio),H,0,any program (context-justified),,high,Romance not regulated
+ABC Code of Practice 2024 (radio/audio),H,1,any program (context-justified),,high,Romance not regulated
+ABC Code of Practice 2024 (radio/audio),H,2,any program (context-justified),,high,Romance not regulated
+ABC Code of Practice 2024 (radio/audio),H,3,any program (context-justified),,high,Romance not regulated
+ABC Code of Practice 2024 (radio/audio),H,4,any program (context-justified),,high,Romance not regulated
+ABC Code of Practice 2024 (radio/audio),H,5,any program (context-justified),,high,Romance not regulated
+ABC Code of Practice 2024 (radio/audio),O,0,any program (context-justified),,high,
+ABC Code of Practice 2024 (radio/audio),O,1,any program (context-justified),,high,
+ABC Code of Practice 2024 (radio/audio),O,2,any program (context-justified),,med,
+ABC Code of Practice 2024 (radio/audio),O,3,any program (context-justified) (decency/context),gratuitous treatment; children's listening times; warnings,low,
+ABC Code of Practice 2024 (radio/audio),O,4,any program (context-justified) (decency/context),gratuitous treatment; children's listening times; warnings,low,
+ABC Code of Practice 2024 (radio/audio),O,5,likely breach,incitement/gratuitous violence; suicide depicted favourably,low,
+ABC Code of Practice 2024 (radio/audio),W,0-2,any program (context-justified),,high,
+ABC Code of Practice 2024 (radio/audio),W,3-4,any program (context-justified),,med,
+ABC Code of Practice 2024 (radio/audio),W,5-6,any program (context-justified) (decency/context),audience,low,
+ABC Code of Practice 2024 (radio/audio),W,7-8,any program (context-justified) (decency/context),audience; time of day,low,
+ABC Code of Practice 2024 (radio/audio),W,9-10,likely breach,decency / incitement,low,
+SBS Code of Practice 2026 (radio/audio),S,0,any program (context-justified),audience/context,med,
+SBS Code of Practice 2026 (radio/audio),S,1,any program (context-justified),audience/context,med,
+SBS Code of Practice 2026 (radio/audio),S,2,any program (context-justified) (decency test),editorial context; warnings,low,
+SBS Code of Practice 2026 (radio/audio),S,3,any program (context-justified) (decency test),editorial context; warnings,low,
+SBS Code of Practice 2026 (radio/audio),S,4,late-night/specialist with warnings,context justification,low,
+SBS Code of Practice 2026 (radio/audio),S,5,late-night/specialist with warnings,context justification,low,
+SBS Code of Practice 2026 (radio/audio),S,6,late-night/specialist with warnings,context justification,low,
+SBS Code of Practice 2026 (radio/audio),H,0,any program (context-justified),,high,Romance not regulated
+SBS Code of Practice 2026 (radio/audio),H,1,any program (context-justified),,high,Romance not regulated
+SBS Code of Practice 2026 (radio/audio),H,2,any program (context-justified),,high,Romance not regulated
+SBS Code of Practice 2026 (radio/audio),H,3,any program (context-justified),,high,Romance not regulated
+SBS Code of Practice 2026 (radio/audio),H,4,any program (context-justified),,high,Romance not regulated
+SBS Code of Practice 2026 (radio/audio),H,5,any program (context-justified),,high,Romance not regulated
+SBS Code of Practice 2026 (radio/audio),O,0,any program (context-justified),,high,
+SBS Code of Practice 2026 (radio/audio),O,1,any program (context-justified),,high,
+SBS Code of Practice 2026 (radio/audio),O,2,any program (context-justified),,med,
+SBS Code of Practice 2026 (radio/audio),O,3,any program (context-justified) (decency/context),gratuitous treatment; children's listening times; warnings,low,
+SBS Code of Practice 2026 (radio/audio),O,4,any program (context-justified) (decency/context),gratuitous treatment; children's listening times; warnings,low,
+SBS Code of Practice 2026 (radio/audio),O,5,likely breach,incitement/gratuitous violence; suicide depicted favourably,low,
+SBS Code of Practice 2026 (radio/audio),W,0-2,any program (context-justified),,high,
+SBS Code of Practice 2026 (radio/audio),W,3-4,any program (context-justified),,med,
+SBS Code of Practice 2026 (radio/audio),W,5-6,any program (context-justified) (decency/context),audience,low,
+SBS Code of Practice 2026 (radio/audio),W,7-8,any program (context-justified) (decency/context),audience; time of day,low,
+SBS Code of Practice 2026 (radio/audio),W,9-10,likely breach,decency / incitement,low,
+Australian NCS - films (music videos/DVDs),S,0,G,,high,
+Australian NCS - films (music videos/DVDs),S,1,PG,very discreet implication may be G,med,
+Australian NCS - films (music videos/DVDs),S,2,M,discreetly implied (M) vs implied (MA15+),low,
+Australian NCS - films (music videos/DVDs),S,3,R18+,MA15+ allows only implied sex; anatomically clear -> R18+,med,
+Australian NCS - films (music videos/DVDs),S,4,R18+,,med,
+Australian NCS - films (music videos/DVDs),S,5,R18+,some fetishes may be X18+/RC,low,
+Australian NCS - films (music videos/DVDs),S,6,R18+,real sex -> X18+,med,
+Australian NCS - films (music videos/DVDs),H,0,G,H not a classifiable element; only via sex/themes,med,
+Australian NCS - films (music videos/DVDs),H,1,G,H not a classifiable element; only via sex/themes,med,
+Australian NCS - films (music videos/DVDs),H,2,G,H not a classifiable element; only via sex/themes,med,
+Australian NCS - films (music videos/DVDs),H,3,G,H not a classifiable element; only via sex/themes,med,
+Australian NCS - films (music videos/DVDs),H,4,G,H not a classifiable element; only via sex/themes,med,
+Australian NCS - films (music videos/DVDs),H,5,G,H not a classifiable element; only via sex/themes,med,
+Australian NCS - films (music videos/DVDs),O,0,G,,high,
+Australian NCS - films (music videos/DVDs),O,1,G,low sense of threat,med,
+Australian NCS - films (music videos/DVDs),O,2,M,mild and infrequent may be PG,med,
+Australian NCS - films (music videos/DVDs),O,3,MA15+,,med,
+Australian NCS - films (music videos/DVDs),O,4,MA15+,high-impact or sexual violence -> R18+,low,
+Australian NCS - films (music videos/DVDs),O,5,R18+,gratuitous/exploitative -> RC,low,
+Australian NCS - films (music videos/DVDs),W,0-2,G,,high,
+Australian NCS - films (music videos/DVDs),W,3-4,PG,age-gap romance treatment; may be M,low,
+Australian NCS - films (music videos/DVDs),W,5-6,M,,low,
+Australian NCS - films (music videos/DVDs),W,7-8,MA15+,sexualised coercion -> R18+,low,
+Australian NCS - films (music videos/DVDs),W,9-10,R18+,sexual violence/incest treatment -> RC,low,
+Commercial TV Code of Practice 2015 (music video clips),S,0,G/PG any time,,low,Via Appendix 1 guidelines equivalent to NCS
+Commercial TV Code of Practice 2015 (music video clips),S,1,G/PG any time,very discreet implication may be G,low,Via Appendix 1 guidelines equivalent to NCS
+Commercial TV Code of Practice 2015 (music video clips),S,2,M (time windows),discreetly implied (M) vs implied (MA15+),low,Via Appendix 1 guidelines equivalent to NCS
+Commercial TV Code of Practice 2015 (music video clips),S,3,not broadcast (R18+ not permitted on FTA - UNVERIFIED),MA15+ allows only implied sex; anatomically clear -> R18+,low,Via Appendix 1 guidelines equivalent to NCS
+Commercial TV Code of Practice 2015 (music video clips),S,4,not broadcast (R18+ not permitted on FTA - UNVERIFIED),,low,Via Appendix 1 guidelines equivalent to NCS
+Commercial TV Code of Practice 2015 (music video clips),S,5,not broadcast (R18+ not permitted on FTA - UNVERIFIED),some fetishes may be X18+/RC,low,Via Appendix 1 guidelines equivalent to NCS
+Commercial TV Code of Practice 2015 (music video clips),S,6,not broadcast (R18+ not permitted on FTA - UNVERIFIED),real sex -> X18+,low,Via Appendix 1 guidelines equivalent to NCS
+Commercial TV Code of Practice 2015 (music video clips),H,0,G/PG any time,H not a classifiable element; only via sex/themes,low,Via Appendix 1 guidelines equivalent to NCS
+Commercial TV Code of Practice 2015 (music video clips),H,1,G/PG any time,H not a classifiable element; only via sex/themes,low,Via Appendix 1 guidelines equivalent to NCS
+Commercial TV Code of Practice 2015 (music video clips),H,2,G/PG any time,H not a classifiable element; only via sex/themes,low,Via Appendix 1 guidelines equivalent to NCS
+Commercial TV Code of Practice 2015 (music video clips),H,3,G/PG any time,H not a classifiable element; only via sex/themes,low,Via Appendix 1 guidelines equivalent to NCS
+Commercial TV Code of Practice 2015 (music video clips),H,4,G/PG any time,H not a classifiable element; only via sex/themes,low,Via Appendix 1 guidelines equivalent to NCS
+Commercial TV Code of Practice 2015 (music video clips),H,5,G/PG any time,H not a classifiable element; only via sex/themes,low,Via Appendix 1 guidelines equivalent to NCS
+Commercial TV Code of Practice 2015 (music video clips),O,0,G/PG any time,,low,Via Appendix 1 guidelines equivalent to NCS
+Commercial TV Code of Practice 2015 (music video clips),O,1,G/PG any time,low sense of threat,low,Via Appendix 1 guidelines equivalent to NCS
+Commercial TV Code of Practice 2015 (music video clips),O,2,M (time windows),mild and infrequent may be PG,low,Via Appendix 1 guidelines equivalent to NCS
+Commercial TV Code of Practice 2015 (music video clips),O,3,MA15+ 8.30pm-5am,,low,Via Appendix 1 guidelines equivalent to NCS
+Commercial TV Code of Practice 2015 (music video clips),O,4,MA15+ 8.30pm-5am,high-impact or sexual violence -> R18+,low,Via Appendix 1 guidelines equivalent to NCS
+Commercial TV Code of Practice 2015 (music video clips),O,5,not broadcast (R18+ not permitted on FTA - UNVERIFIED),gratuitous/exploitative -> RC,low,Via Appendix 1 guidelines equivalent to NCS
+Commercial TV Code of Practice 2015 (music video clips),W,0-2,G/PG any time,,low,Via Appendix 1 guidelines equivalent to NCS
+Commercial TV Code of Practice 2015 (music video clips),W,3-4,G/PG any time,age-gap romance treatment; may be M,low,Via Appendix 1 guidelines equivalent to NCS
+Commercial TV Code of Practice 2015 (music video clips),W,5-6,M (time windows),,low,Via Appendix 1 guidelines equivalent to NCS
+Commercial TV Code of Practice 2015 (music video clips),W,7-8,MA15+ 8.30pm-5am,sexualised coercion -> R18+,low,Via Appendix 1 guidelines equivalent to NCS
+Commercial TV Code of Practice 2015 (music video clips),W,9-10,not broadcast (R18+ not permitted on FTA - UNVERIFIED),sexual violence/incest treatment -> RC,low,Via Appendix 1 guidelines equivalent to NCS
+BBFC online music video age ratings,S,0,U,,high,
+BBFC online music video age ratings,S,1,PG,,high,
+BBFC online music video age ratings,S,2,12,brief and discreet,med,
+BBFC online music video age ratings,S,3,15,graphic detail -> 18,med,
+BBFC online music video age ratings,S,4,18,,med,
+BBFC online music video age ratings,S,5,18,,med,
+BBFC online music video age ratings,S,6,18,real sex -> R18,med,
+BBFC online music video age ratings,H,0,U,H not an issue BBFC assesses; only via sex,med,
+BBFC online music video age ratings,H,1,U,H not an issue BBFC assesses; only via sex,med,
+BBFC online music video age ratings,H,2,U,H not an issue BBFC assesses; only via sex,med,
+BBFC online music video age ratings,H,3,U,H not an issue BBFC assesses; only via sex,med,
+BBFC online music video age ratings,H,4,U,H not an issue BBFC assesses; only via sex,med,
+BBFC online music video age ratings,H,5,U,H not an issue BBFC assesses; only via sex,med,
+BBFC online music video age ratings,O,0,U,,high,
+BBFC online music video age ratings,O,1,U,very mild with reassuring outcome,med,
+BBFC online music video age ratings,O,2,12,impactful moment justified -> PG,med,
+BBFC online music video age ratings,O,3,15,,med,
+BBFC online music video age ratings,O,4,15,detailed sexual violence or sadistic threat -> 18,low,
+BBFC online music video age ratings,O,5,18,may be cut,med,
+BBFC online music video age ratings,W,0-2,U,,high,
+BBFC online music video age ratings,W,3-4,PG,,low,
+BBFC online music video age ratings,W,5-6,12,,low,
+BBFC online music video age ratings,W,7-8,15,endorsement of coercion -> 18,low,
+BBFC online music video age ratings,W,9-10,18,non-consensual sexual violence may be cut,low,

@@ -1,0 +1,241 @@
+system,axis,level,lowest_rating,depends_on,confidence,notes
+BBFC,S,0,U,,high,Kissing fine at U.
+BBFC,S,1,PG,"explicitness, brevity, frequency, justification",high,"Implied, discreet, infrequent."
+BBFC,S,2,12A/12,"explicitness, brevity, frequency, justification",med,Brief and discreet; longer/frequent -> 15 (stricter since 2024).
+BBFC,S,3,18,"explicitness, brevity, frequency, justification",med,"Anatomically clear, multiple scenes; brief graphic detail can be 15."
+BBFC,S,4,18,"explicitness, brevity, frequency, justification",med,
+BBFC,S,5,18,consent clarity; real vs simulated,med,Real sex -> R18; non-consensual or harmful -> cut.
+BBFC,S,6,18,real vs simulated,med,Real sex works -> R18.
+BBFC,H,0,U,,high,Romance without sex is not regulated.
+BBFC,H,1,U,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+BBFC,H,2,U,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+BBFC,H,3,U,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+BBFC,H,4,U,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+BBFC,H,5,U,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+BBFC,O,0,U,,high,
+BBFC,O,1,U,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",high,"Very mild threat, reassuring."
+BBFC,O,2,PG,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",med,Mild violence; more impact if justified.
+BBFC,O,3,12A/12,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",med,Moderate threat; war/trauma with restraint.
+BBFC,O,4,15,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",med,Strong violence/threat; sustained sadism -> 18.
+BBFC,O,5,15,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real; sadistic or sexual violence",low,Grief/war O5 typically 15; torture/sadism 18 or cuts.
+BBFC,W,0-2,U,,high,
+BBFC,W,3-4,U,,med,Age gap without sex unregulated.
+BBFC,W,5-6,U,themes; sexual content,low,Captivity-coded fairy-tale romance routinely U.
+BBFC,W,7-8,15,"whether sexual violence is implied, referenced, depicted or eroticised/endorsed",med,12A only implies rape; romantic framing reads as endorsement.
+BBFC,W,9-10,18,"whether sexual violence is implied, referenced, depicted or eroticised/endorsed",med,Eroticised non-con 'made to look appealing' may be cut at 18.
+MPA,S,0,G,,high,
+MPA,S,1,PG,"explicitness, brevity, frequency, justification",med,No 'sex scenes' at G.
+MPA,S,2,PG-13,"explicitness, brevity, frequency, justification",med,Nudity generally not sexually oriented.
+MPA,S,3,R,"explicitness, brevity, frequency, justification",med,
+MPA,S,4,R,"explicitness, brevity, frequency, justification",med,NC-17 if very graphic.
+MPA,S,5,R,"explicitness, brevity, frequency, justification",low,Fifty Shades = R.
+MPA,S,6,NC-17,"explicitness, brevity, frequency, justification",med,Or unrated.
+MPA,H,0,G,,high,Romance without sex is not regulated.
+MPA,H,1,G,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+MPA,H,2,G,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+MPA,H,3,G,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+MPA,H,4,G,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+MPA,H,5,G,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+MPA,O,0,G,,high,
+MPA,O,1,G,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",med,
+MPA,O,2,PG,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",med,
+MPA,O,3,PG-13,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",med,Not realistic+extreme or persistent.
+MPA,O,4,R,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",med,
+MPA,O,5,R,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",med,NC-17 for extreme cases.
+MPA,W,0-2,G,,high,
+MPA,W,3-4,G,,med,
+MPA,W,5-6,G,themes,low,
+MPA,W,7-8,PG-13,"whether sexual violence is implied, referenced, depicted or eroticised/endorsed",low,R if depicted.
+MPA,W,9-10,R,"whether sexual violence is implied, referenced, depicted or eroticised/endorsed",med,NC-17 if 'aberrational' content strong.
+US TV Parental Guidelines,S,0,TV-Y,,high,
+US TV Parental Guidelines,S,1,TV-PG,"explicitness, brevity, frequency, justification",med,'some sexual situations' (S).
+US TV Parental Guidelines,S,2,TV-14,"explicitness, brevity, frequency, justification",med,'intense sexual situations'.
+US TV Parental Guidelines,S,3,TV-MA,"explicitness, brevity, frequency, justification",med,'explicit sexual activity'.
+US TV Parental Guidelines,S,4,TV-MA,,med,
+US TV Parental Guidelines,S,5,TV-MA,,med,
+US TV Parental Guidelines,S,6,TV-MA,,low,Rarely on rated TV.
+US TV Parental Guidelines,H,0,TV-Y,,high,Romance without sex is not regulated.
+US TV Parental Guidelines,H,1,TV-Y,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+US TV Parental Guidelines,H,2,TV-Y,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+US TV Parental Guidelines,H,3,TV-Y,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+US TV Parental Guidelines,H,4,TV-Y,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+US TV Parental Guidelines,H,5,TV-Y,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+US TV Parental Guidelines,O,0,TV-Y,,high,
+US TV Parental Guidelines,O,1,TV-Y7,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",med,May frighten under-7s.
+US TV Parental Guidelines,O,2,TV-PG,fantasy vs real,med,TV-Y7-FV if fantasy.
+US TV Parental Guidelines,O,3,TV-14,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",med,
+US TV Parental Guidelines,O,4,TV-14,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",low,TV-MA if graphic.
+US TV Parental Guidelines,O,5,TV-MA,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",med,
+US TV Parental Guidelines,W,0-2,TV-Y,,high,
+US TV Parental Guidelines,W,3-4,TV-G,,low,
+US TV Parental Guidelines,W,5-6,TV-G,themes,low,
+US TV Parental Guidelines,W,7-8,TV-14,"whether sexual violence is implied, referenced, depicted or eroticised/endorsed",low,
+US TV Parental Guidelines,W,9-10,TV-MA,"whether sexual violence is implied, referenced, depicted or eroticised/endorsed",med,
+NZ Classification Office/FVLB,S,0,G,,med,
+NZ Classification Office/FVLB,S,1,PG,"explicitness, brevity, frequency, justification",low,
+NZ Classification Office/FVLB,S,2,M,"explicitness, brevity, frequency, justification",low,Advisory only.
+NZ Classification Office/FVLB,S,3,R16,"explicitness, brevity, frequency, justification",low,
+NZ Classification Office/FVLB,S,4,R18,"explicitness, brevity, frequency, justification",low,
+NZ Classification Office/FVLB,S,5,R18,"explicitness, brevity, frequency, justification; coercion",low,Objectionable if it promotes sexual coercion.
+NZ Classification Office/FVLB,S,6,R18,s3 promotion test,low,
+NZ Classification Office/FVLB,H,0,G,,high,Romance without sex is not regulated.
+NZ Classification Office/FVLB,H,1,G,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+NZ Classification Office/FVLB,H,2,G,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+NZ Classification Office/FVLB,H,3,G,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+NZ Classification Office/FVLB,H,4,G,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+NZ Classification Office/FVLB,H,5,G,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+NZ Classification Office/FVLB,O,0,G,,med,
+NZ Classification Office/FVLB,O,1,PG,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",low,'some scenes may be scary'.
+NZ Classification Office/FVLB,O,2,PG,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",low,
+NZ Classification Office/FVLB,O,3,M,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",low,R13 if restricted.
+NZ Classification Office/FVLB,O,4,R15,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",low,
+NZ Classification Office/FVLB,O,5,R16,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real; s3(2)(f) torture/extreme cruelty",low,Objectionable if it promotes torture/extreme cruelty.
+NZ Classification Office/FVLB,W,0-2,G,,med,
+NZ Classification Office/FVLB,W,3-4,G,,low,
+NZ Classification Office/FVLB,W,5-6,G,themes,low,
+NZ Classification Office/FVLB,W,7-8,M,"whether sexual violence is implied, referenced, depicted or eroticised/endorsed",low,R13/R16 likely if restricted.
+NZ Classification Office/FVLB,W,9-10,R18,"whether sexual violence is implied, referenced, depicted or eroticised/endorsed; s3(2)(b)",low,Objectionable if it promotes/supports sexual coercion.
+Kijkwijzer,S,0,AL,,med,Kissing triggers seks pictogram but not age.
+Kijkwijzer,S,1,9,"explicitness, brevity, frequency, justification",low,Sex not addressed under 12; 12 if acts shown.
+Kijkwijzer,S,2,12,"explicitness, brevity, frequency, justification",med,'sexual language or acts' at 12.
+Kijkwijzer,S,3,16,"explicitness, brevity, frequency, justification",med,Explicit acts/visible genitals at 16.
+Kijkwijzer,S,4,16,"explicitness, brevity, frequency, justification",med,
+Kijkwijzer,S,5,16,"explicitness, brevity, frequency, justification",low,18 if extreme.
+Kijkwijzer,S,6,18,,med,
+Kijkwijzer,H,0,AL,,high,Romance without sex is not regulated.
+Kijkwijzer,H,1,AL,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+Kijkwijzer,H,2,AL,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+Kijkwijzer,H,3,AL,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+Kijkwijzer,H,4,AL,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+Kijkwijzer,H,5,AL,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+Kijkwijzer,O,0,AL,,med,
+Kijkwijzer,O,1,6,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",med,"Monsters, threats."
+Kijkwijzer,O,2,9,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",med,"Mild horror, injured people."
+Kijkwijzer,O,3,12,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",med,"Hard violence, bloody injuries."
+Kijkwijzer,O,4,16,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",med,Merciless violence.
+Kijkwijzer,O,5,16,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",low,18 if extreme.
+Kijkwijzer,W,0-2,AL,,med,
+Kijkwijzer,W,3-4,AL,,low,
+Kijkwijzer,W,5-6,AL,fear/realism,low,Captivity may trigger angst -> 6/9.
+Kijkwijzer,W,7-8,16,"whether sexual violence is implied, referenced, depicted or eroticised/endorsed",low,Sexual violence first listed at 16.
+Kijkwijzer,W,9-10,16,"whether sexual violence is implied, referenced, depicted or eroticised/endorsed",low,18 if extreme.
+FSK,S,0,0,,low,
+FSK,S,1,12,"explicitness, brevity, frequency, justification",low,Per-age sex criteria not published in sources found.
+FSK,S,2,12,"explicitness, brevity, frequency, justification",low,
+FSK,S,3,16,"explicitness, brevity, frequency, justification",low,'sexuelle Szenen' at 16.
+FSK,S,4,16,"explicitness, brevity, frequency, justification",low,
+FSK,S,5,18,"explicitness, brevity, frequency, justification",low,
+FSK,S,6,18,pornography law,low,
+FSK,H,0,0,,high,Romance without sex is not regulated.
+FSK,H,1,0,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+FSK,H,2,0,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+FSK,H,3,0,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+FSK,H,4,0,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+FSK,H,5,0,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+FSK,O,0,0,,low,
+FSK,O,1,6,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",low,Brief threat that doesn't linger.
+FSK,O,2,12,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",low,Violence not shown positively.
+FSK,O,3,12,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",low,16 if drastic.
+FSK,O,4,16,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",low,
+FSK,O,5,16,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",low,18 if extreme.
+FSK,W,0-2,0,,low,
+FSK,W,3-4,0,,low,
+FSK,W,5-6,6,themes,low,
+FSK,W,7-8,16,"whether sexual violence is implied, referenced, depicted or eroticised/endorsed",low,
+FSK,W,9-10,18,"whether sexual violence is implied, referenced, depicted or eroticised/endorsed",low,descriptor 'sexualisierte Gewalt' example given at 18.
+France CNC/Arcom,S,0,TP / Tous publics,,med,
+France CNC/Arcom,S,1,TP / -10 (TV),"explicitness, brevity, frequency, justification",low,
+France CNC/Arcom,S,2,TP avec avertissement / -12 (TV),"explicitness, brevity, frequency, justification",low,French cinema practice tolerant (UNVERIFIED).
+France CNC/Arcom,S,3,-12 (film) / -16 (TV),"explicitness, brevity, frequency, justification",low,
+France CNC/Arcom,S,4,-16 / -16 (TV),"explicitness, brevity, frequency, justification",low,
+France CNC/Arcom,S,5,-16 / -18,"explicitness, brevity, frequency, justification",low,
+France CNC/Arcom,S,6,-18 / X,aesthetic approach / narrative technique,med,R211-12 II.
+France CNC/Arcom,H,0,TP,,high,Romance without sex is not regulated.
+France CNC/Arcom,H,1,TP,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+France CNC/Arcom,H,2,TP,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+France CNC/Arcom,H,3,TP,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+France CNC/Arcom,H,4,TP,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+France CNC/Arcom,H,5,TP,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+France CNC/Arcom,O,0,TP,,med,
+France CNC/Arcom,O,1,TP,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",low,
+France CNC/Arcom,O,2,TP / -10 (TV),"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",low,
+France CNC/Arcom,O,3,TP avertissement / -12 (TV),"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",low,
+France CNC/Arcom,O,4,-16,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",low,
+France CNC/Arcom,O,5,-16 / -18,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real; accumulation",low,R211-12 II very great violence.
+France CNC/Arcom,W,0-2,TP,,med,
+France CNC/Arcom,W,3-4,TP,,low,
+France CNC/Arcom,W,5-6,TP,themes,low,
+France CNC/Arcom,W,7-8,-12 / -16,"whether sexual violence is implied, referenced, depicted or eroticised/endorsed",low,
+France CNC/Arcom,W,9-10,-16 / -18,"whether sexual violence is implied, referenced, depicted or eroticised/endorsed",low,
+Canada (BC/CHVRS),S,0,G,,high,Very mild sexual suggestion allowed.
+Canada (BC/CHVRS),S,1,PG,"explicitness, brevity, frequency, justification",med,
+Canada (BC/CHVRS),S,2,14A,"explicitness, brevity, frequency, justification",med,'sexually suggestive scenes'.
+Canada (BC/CHVRS),S,3,18A,"explicitness, brevity, frequency, justification",low,R if explicit.
+Canada (BC/CHVRS),S,4,R,"explicitness, brevity, frequency, justification",med,'explicit sexual scenes'.
+Canada (BC/CHVRS),S,5,R,"explicitness, brevity, frequency, justification",low,
+Canada (BC/CHVRS),S,6,R / A (BC),,low,
+Canada (BC/CHVRS),H,0,G,,high,Romance without sex is not regulated.
+Canada (BC/CHVRS),H,1,G,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+Canada (BC/CHVRS),H,2,G,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+Canada (BC/CHVRS),H,3,G,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+Canada (BC/CHVRS),H,4,G,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+Canada (BC/CHVRS),H,5,G,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+Canada (BC/CHVRS),O,0,G,,high,
+Canada (BC/CHVRS),O,1,G,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",med,'occasional violence'.
+Canada (BC/CHVRS),O,2,PG,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",med,
+Canada (BC/CHVRS),O,3,14A,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",med,
+Canada (BC/CHVRS),O,4,18A,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",med,"Horror, explicit violence."
+Canada (BC/CHVRS),O,5,18A,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",low,R if with sexual content.
+Canada (BC/CHVRS),W,0-2,G,,med,
+Canada (BC/CHVRS),W,3-4,G,,low,
+Canada (BC/CHVRS),W,5-6,G,themes,low,
+Canada (BC/CHVRS),W,7-8,14A,"whether sexual violence is implied, referenced, depicted or eroticised/endorsed",low,
+Canada (BC/CHVRS),W,9-10,18A,"whether sexual violence is implied, referenced, depicted or eroticised/endorsed",low,R if sexual violence explicit.
+IFCO,S,0,G,,high,
+IFCO,S,1,PG,"explicitness, brevity, frequency, justification",high,'implied rather than shown'.
+IFCO,S,2,12A/12,"explicitness, brevity, frequency, justification",med,No explicit detail.
+IFCO,S,3,15A/15,"explicitness, brevity, frequency, justification",med,'sex scenes' permitted.
+IFCO,S,4,16,"explicitness, brevity, frequency, justification",med,'strong sex scenes'.
+IFCO,S,5,16,"explicitness, brevity, frequency, justification",low,
+IFCO,S,6,18,,med,
+IFCO,H,0,G,,high,Romance without sex is not regulated.
+IFCO,H,1,G,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+IFCO,H,2,G,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+IFCO,H,3,G,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+IFCO,H,4,G,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+IFCO,H,5,G,,high,Heat not regulated; lowest tier. Sexual content is rated separately on S.
+IFCO,O,0,G,,high,
+IFCO,O,1,G,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",med,
+IFCO,O,2,PG,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",med,
+IFCO,O,3,12A/12,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",med,"'mature exploration' of crime, bullying."
+IFCO,O,4,15A/15,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",med,
+IFCO,O,5,16,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",med,Gore/horror.
+IFCO,W,0-2,G,,med,
+IFCO,W,3-4,G,,low,
+IFCO,W,5-6,G,themes,low,
+IFCO,W,7-8,15A/15,"whether sexual violence is implied, referenced, depicted or eroticised/endorsed",med,Sexual violence only if story needs it.
+IFCO,W,9-10,16,"whether sexual violence is implied, referenced, depicted or eroticised/endorsed",low,18 if eroticised.
+Common Sense Media,S,0,2+,,low,Romance score may still register.
+Common Sense Media,S,1,10+,"explicitness, brevity, frequency, justification",low,UNVERIFIED age mapping.
+Common Sense Media,S,2,13+,"explicitness, brevity, frequency, justification",low,
+Common Sense Media,S,3,15+,"explicitness, brevity, frequency, justification",low,
+Common Sense Media,S,4,17+,"explicitness, brevity, frequency, justification",low,
+Common Sense Media,S,5,18+,"explicitness, brevity, frequency, justification",low,Fifty Shades = 18+.
+Common Sense Media,S,6,18+,,low,
+Common Sense Media,H,0,2+,,low,
+Common Sense Media,H,1,5+,,low,"Romance counts in Sex, Romance & Nudity."
+Common Sense Media,H,2,7+,,low,
+Common Sense Media,H,3,10+,,low,
+Common Sense Media,H,4,10+,,low,
+Common Sense Media,H,5,12+,,low,CSM's combined score can raise age for romance alone - the only system in this set that partly gates H.
+Common Sense Media,O,0,2+,,low,
+Common Sense Media,O,1,5+,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",low,
+Common Sense Media,O,2,8+,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",low,
+Common Sense Media,O,3,12+,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",low,
+Common Sense Media,O,4,15+,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",low,
+Common Sense Media,O,5,17+,"realism, detail, sadism, sustained focus, reassurance, fantasy vs real",low,
+Common Sense Media,W,0-2,2+,,low,
+Common Sense Media,W,3-4,8+,positive messages,low,
+Common Sense Media,W,5-6,10+,role models,low,
+Common Sense Media,W,7-8,15+,"whether sexual violence is implied, referenced, depicted or eroticised/endorsed",low,Sex+violence pairing called 'inappropriate' at 13-14.
+Common Sense Media,W,9-10,18+,"whether sexual violence is implied, referenced, depicted or eroticised/endorsed",low,

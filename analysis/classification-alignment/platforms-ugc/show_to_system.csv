@@ -1,0 +1,241 @@
+system,axis,level,lowest_rating,depends_on,confidence,notes
+YouTube,S,0,YouTube Kids Preschool,,high,
+YouTube,S,1,Supervised Teens (13+),depends: innuendo/suggestive dance in title or thumbnail with sexual intent -> Age-restricted,med,'non-explicit sexual themes' first permitted at Teens 13+
+YouTube,S,2,Age-restricted (18+),depends: educational/documentary/artistic context may stay unrestricted,med,
+YouTube,S,3,Removed (Nudity & Sexual Content policy),depends: EDSA context -> Age-restricted,med,policy page not fetched; UNVERIFIED detail
+YouTube,S,4,Removed,,high,
+YouTube,S,5,Removed,,high,
+YouTube,S,6,Removed,,high,
+YouTube,H,0,YouTube Kids Preschool,,high,
+YouTube,H,1,YouTube Kids Younger,brief displays of affection,med,
+YouTube,H,2,Supervised Older kids (9+),'mild romantic themes',med,
+YouTube,H,3,Supervised Teens (13+),depends on accompanying S,low,YouTube does not grade emotional intensity
+YouTube,H,4,Supervised Teens (13+),depends on accompanying S,low,
+YouTube,H,5,Supervised Teens (13+),depends on accompanying S,low,
+YouTube,O,0,YouTube Kids Preschool,,high,
+YouTube,O,1,YouTube Kids Younger,cartoon peril; scary content excluded from Preschool,med,
+YouTube,O,2,Supervised Older kids (9+),non-graphic violence in cartoons/games; sensitive topics without graphic imagery,med,
+YouTube,O,3,Supervised Older teens (16+) / general,depends: graphic injury or focus on most violent scene -> Age-restricted; real vs fictional,med,
+YouTube,O,4,Age-restricted (18+),,med,
+YouTube,O,5,Removed (violent/graphic policy),depends: news/documentary context may be Age-restricted,low,
+YouTube,W,0-2,YouTube Kids Preschool,,high,
+YouTube,W,3-4,Supervised Older kids (9+),depends: crude humour vs offensive language,low,YouTube has no transgression scale
+YouTube,W,5-6,Supervised Teens (13+),depends: whether S/O elements present,low,
+YouTube,W,7-8,Supervised Older teens (16+) / general,depends: depicted sexual coercion -> Age-restricted or removed,low,
+YouTube,W,9-10,Age-restricted (18+),depends: depiction of non-consensual sexual acts -> removed,low,
+TikTok,S,0,FYF-eligible (13+),,high,
+TikTok,S,1,Age-restricted (18+) / FYF-ineligible,depends: mild innuendo may stay FYF-eligible; 'sexually suggestive behaviour involving adults' is age-restricted,med,
+TikTok,S,2,Not allowed,depends: non-nude discreet intimacy may be age-restricted,low,
+TikTok,S,3,Not allowed,,high,
+TikTok,S,4,Not allowed,,high,
+TikTok,S,5,Not allowed,,high,
+TikTok,S,6,Not allowed,,high,
+TikTok,H,0,FYF-eligible (13+),,high,
+TikTok,H,1,FYF-eligible (13+),,high,
+TikTok,H,2,FYF-eligible (13+),,med,
+TikTok,H,3,FYF-eligible (13+),depends on accompanying S,med,TikTok does not rate emotional intensity
+TikTok,H,4,FYF-eligible (13+),depends on accompanying S,med,
+TikTok,H,5,FYF-eligible (13+),depends on accompanying S,med,
+TikTok,O,0,FYF-eligible (13+),,high,
+TikTok,O,1,FYF-eligible (13+),,high,
+TikTok,O,2,FYF-eligible (13+),depends: 'too frightening or intense' fiction may get a Content Level,med,
+TikTok,O,3,Age-restricted (18+) / Content Level,depends: graphic vs non-graphic; public-interest footage,med,
+TikTok,O,4,Age-restricted (18+),,med,
+TikTok,O,5,Not allowed,"'extremely gory, disturbing or violent'",med,
+TikTok,W,0-2,FYF-eligible (13+),,high,
+TikTok,W,3-4,FYF-eligible (13+),depends: hateful indirect demeaning -> FYF-ineligible,med,
+TikTok,W,5-6,FYF-eligible (13+),depends on S/O elements,low,
+TikTok,W,7-8,Age-restricted (18+),depends: sexual coercion depicted -> Not allowed,low,
+TikTok,W,9-10,Not allowed,depends: fiction discussion vs depiction,low,
+Instagram/Meta,S,0,Teen Limited Content,,high,
+Instagram/Meta,S,1,Adult (Standard SCC),sexually suggestive hidden from teens' 13+ setting,med,
+Instagram/Meta,S,2,Adult (not recommended),depends: nudity -> removed,low,Community Standards not fetched (UNVERIFIED)
+Instagram/Meta,S,3,Removed,,med,
+Instagram/Meta,S,4,Removed,,high,
+Instagram/Meta,S,5,Removed,,high,
+Instagram/Meta,S,6,Removed,,high,
+Instagram/Meta,H,0,Teen Limited Content,,high,
+Instagram/Meta,H,1,Teen Limited Content,,med,
+Instagram/Meta,H,2,Teen 13+ default,,med,
+Instagram/Meta,H,3,Teen 13+ default,depends on S,low,Meta does not grade romance
+Instagram/Meta,H,4,Teen 13+ default,depends on S,low,
+Instagram/Meta,H,5,Teen 13+ default,depends on S,low,
+Instagram/Meta,O,0,Teen Limited Content,,high,
+Instagram/Meta,O,1,Teen Limited Content,,med,
+Instagram/Meta,O,2,Teen 13+ default,'graphic or disturbing images' hidden,med,
+Instagram/Meta,O,3,Adult (Standard SCC),depends: graphic vs restrained; news,low,
+Instagram/Meta,O,4,Adult (More SCC / warning screen),,low,warning-screen practice UNVERIFIED
+Instagram/Meta,O,5,Removed,,low,
+Instagram/Meta,W,0-2,Teen Limited Content,,high,
+Instagram/Meta,W,3-4,Teen 13+ default,depends: strong language hidden from teens,low,
+Instagram/Meta,W,5-6,Teen 13+ default,depends on S/O,low,
+Instagram/Meta,W,7-8,Adult (Standard SCC),depends on S/O,low,
+Instagram/Meta,W,9-10,Adult / Removed,depends: sexual violence depiction -> removed,low,
+Snapchat,S,0,Eligible for recommendation,,high,
+Snapchat,S,1,Sensitive (may not be recommended to minors),depends: 'overtly suggestive imagery',low,
+Snapchat,S,2,Not eligible for recommendation,depends: nudity -> removed,low,
+Snapchat,S,3,Removed,,med,Community Guidelines prohibit sexually explicit content (UNVERIFIED)
+Snapchat,S,4,Removed,,med,
+Snapchat,S,5,Removed,,med,
+Snapchat,S,6,Removed,,med,
+Snapchat,H,0,Eligible for recommendation,,high,
+Snapchat,H,1,Eligible for recommendation,,high,
+Snapchat,H,2,Eligible for recommendation,,med,
+Snapchat,H,3,Eligible for recommendation,depends on S,low,
+Snapchat,H,4,Eligible for recommendation,depends on S,low,
+Snapchat,H,5,Eligible for recommendation,depends on S,low,
+Snapchat,O,0,Eligible for recommendation,,high,
+Snapchat,O,1,Eligible for recommendation,depends: phobia triggers -> Sensitive,med,
+Snapchat,O,2,Sensitive,news/education violence without graphic imagery; fictional realistic violence/horror,med,
+Snapchat,O,3,Sensitive,depends: graphic imagery -> Not eligible,med,
+Snapchat,O,4,Not eligible for recommendation,,med,
+Snapchat,O,5,Not eligible / Removed,"depends: severity, glorification",low,
+Snapchat,W,0-2,Eligible for recommendation,,high,
+Snapchat,W,3-4,Eligible for recommendation,depends: harassment/hateful,low,
+Snapchat,W,5-6,Sensitive,depends on S/O,low,
+Snapchat,W,7-8,Not eligible for recommendation,depends on S/O,low,
+Snapchat,W,9-10,Removed,,low,
+Roblox,S,0,Minimal,,high,
+Roblox,S,1,Restricted (18+),depends: whether 'romantic themes' covers implied intimacy,low,
+Roblox,S,2,Not allowed,,med,sexual content prohibited (UNVERIFIED)
+Roblox,S,3,Not allowed,,med,
+Roblox,S,4,Not allowed,,med,
+Roblox,S,5,Not allowed,,med,
+Roblox,S,6,Not allowed,,med,
+Roblox,H,0,Minimal,,high,
+Roblox,H,1,Minimal,depends: friendship affection vs romance,low,
+Roblox,H,2,Restricted (18+),romantic themes are 18+ only,med,Major divergence: SHOW 10-12 default allows H2
+Roblox,H,3,Restricted (18+),,med,
+Roblox,H,4,Restricted (18+),,med,
+Roblox,H,5,Restricted (18+),,med,
+Roblox,O,0,Minimal,,high,
+Roblox,O,1,Minimal,occasional vs repeated mild violence/fear -> Mild,med,
+Roblox,O,2,Moderate,"realistic non-graphic violence, light realistic blood",med,
+Roblox,O,3,Restricted (18+),depends: graphic vs non-graphic; realistic vs unrealistic,med,
+Roblox,O,4,Restricted (18+),,med,
+Roblox,O,5,Not allowed,,low,
+Roblox,W,0-2,Minimal,,high,
+Roblox,W,3-4,Moderate,crude humour (mild = Mild),low,
+Roblox,W,5-6,Restricted (18+),depends on elements,low,
+Roblox,W,7-8,Not allowed,,low,
+Roblox,W,9-10,Not allowed,,low,
+Twitch,S,0,No label,depends: prolonged/repeated kissing -> Sexual Themes,med,
+Twitch,S,1,Sexual Themes,,med,
+Twitch,S,2,Sexual Themes,depends: any nudity -> prohibited,low,
+Twitch,S,3,Prohibited,,med,
+Twitch,S,4,Prohibited,,med,
+Twitch,S,5,Prohibited,,med,
+Twitch,S,6,Prohibited,,med,
+Twitch,H,0,No label,,high,
+Twitch,H,1,No label,,high,
+Twitch,H,2,No label,depends: prolonged kissing -> Sexual Themes,med,
+Twitch,H,3,No label,,med,
+Twitch,H,4,No label,,med,
+Twitch,H,5,No label,,med,
+Twitch,O,0,No label,,high,
+Twitch,O,1,No label,,high,
+Twitch,O,2,No label,depends: M-rated game -> Mature-rated Games (automatic),med,
+Twitch,O,3,Violent and Graphic Depictions,depends: graphic vs restrained,low,definition not retrieved
+Twitch,O,4,Violent and Graphic Depictions,,low,
+Twitch,O,5,Prohibited,depends: extreme gore,low,
+Twitch,W,0-2,No label,,high,
+Twitch,W,3-4,No label,depends: persistent profanity -> Significant Profanity,med,
+Twitch,W,5-6,No label,depends on S/O,low,
+Twitch,W,7-8,Sexual Themes / Violent and Graphic,depends on elements,low,
+Twitch,W,9-10,Prohibited,,low,
+Discord,S,0,Any space,,high,
+Discord,S,1,Any space,depends: suggestive images blurred for teens by Mature Sexual Media filter,low,
+Discord,S,2,Age-restricted channel/server,,low,UNVERIFIED community guideline detail
+Discord,S,3,Age-restricted channel/server,,low,
+Discord,S,4,Age-restricted channel/server,,low,
+Discord,S,5,Age-restricted channel/server,,low,
+Discord,S,6,Age-restricted channel/server,,low,
+Discord,H,0,Any space,,high,
+Discord,H,1,Any space,,high,
+Discord,H,2,Any space,,high,
+Discord,H,3,Any space,,med,
+Discord,H,4,Any space,,med,
+Discord,H,5,Any space,,med,
+Discord,O,0,Any space,,high,
+Discord,O,1,Any space,,high,
+Discord,O,2,Any space,,med,
+Discord,O,3,Any space (Graphic Media filter blurs for teens),depends: media vs text,low,
+Discord,O,4,Age-restricted channel/server,,low,
+Discord,O,5,Prohibited / Age-restricted,depends: gratuitous gore,low,
+Discord,W,0-2,Any space,,high,
+Discord,W,3-4,Any space,,med,
+Discord,W,5-6,Any space,depends on S,low,
+Discord,W,7-8,Age-restricted channel/server,,low,
+Discord,W,9-10,Age-restricted / Prohibited,depends: non-consensual sexual content prohibited (UNVERIFIED),low,
+Netflix,S,0,G,,med,Netflix AU uses ACB categories - reconcile with ACB agent mapping.
+Netflix,S,1,PG,depends: frequency/impact,med,Netflix AU uses ACB categories - reconcile with ACB agent mapping.
+Netflix,S,2,M,depends: impact; may be MA 15+,low,Netflix AU uses ACB categories - reconcile with ACB agent mapping.
+Netflix,S,3,R 18+,depends: implied vs simulated,low,Netflix AU uses ACB categories - reconcile with ACB agent mapping.
+Netflix,S,4,R 18+,,low,Netflix AU uses ACB categories - reconcile with ACB agent mapping.
+Netflix,S,5,R 18+,depends: fetish depiction,low,Netflix AU uses ACB categories - reconcile with ACB agent mapping.
+Netflix,S,6,Not carried (X18+),depends: actual vs simulated sex,low,Netflix AU uses ACB categories - reconcile with ACB agent mapping.
+Netflix,H,0,G,,med,Netflix AU uses ACB categories - reconcile with ACB agent mapping.
+Netflix,H,1,G,,med,Netflix AU uses ACB categories - reconcile with ACB agent mapping.
+Netflix,H,2,G,,low,Netflix AU uses ACB categories - reconcile with ACB agent mapping.
+Netflix,H,3,PG,depends on S,low,Netflix AU uses ACB categories - reconcile with ACB agent mapping.
+Netflix,H,4,PG,depends on S,low,Netflix AU uses ACB categories - reconcile with ACB agent mapping.
+Netflix,H,5,PG,depends on S,low,Netflix AU uses ACB categories - reconcile with ACB agent mapping.
+Netflix,O,0,G,,med,Netflix AU uses ACB categories - reconcile with ACB agent mapping.
+Netflix,O,1,G,depends: impact,med,Netflix AU uses ACB categories - reconcile with ACB agent mapping.
+Netflix,O,2,PG,depends: M if realistic,low,Netflix AU uses ACB categories - reconcile with ACB agent mapping.
+Netflix,O,3,M,depends: MA 15+ if strong,low,Netflix AU uses ACB categories - reconcile with ACB agent mapping.
+Netflix,O,4,MA 15+,depends: R 18+ if high impact,low,Netflix AU uses ACB categories - reconcile with ACB agent mapping.
+Netflix,O,5,R 18+,,low,Netflix AU uses ACB categories - reconcile with ACB agent mapping.
+Netflix,W,0-2,G,,med,Netflix AU uses ACB categories - reconcile with ACB agent mapping.
+Netflix,W,3-4,PG,depends,low,Netflix AU uses ACB categories - reconcile with ACB agent mapping.
+Netflix,W,5-6,M,depends,low,Netflix AU uses ACB categories - reconcile with ACB agent mapping.
+Netflix,W,7-8,MA 15+,depends: sexual violence -> R 18+,low,Netflix AU uses ACB categories - reconcile with ACB agent mapping.
+Netflix,W,9-10,R 18+,depends: justification,low,Netflix AU uses ACB categories - reconcile with ACB agent mapping.
+Apple App Store,S,0,4+,,high,
+Apple App Store,S,1,9+,infrequent mature/suggestive themes; frequent -> 16+,med,
+Apple App Store,S,2,13+,infrequent non-explicit sexual content/nudity; frequent -> 18+,med,
+Apple App Store,S,3,Unrated (not allowed),'graphic sexual content and nudity',med,
+Apple App Store,S,4,Unrated (not allowed),,high,
+Apple App Store,S,5,Unrated (not allowed),,high,
+Apple App Store,S,6,Unrated (not allowed),,high,
+Apple App Store,H,0,4+,,high,
+Apple App Store,H,1,4+,,high,
+Apple App Store,H,2,4+,depends: may be read as suggestive -> 9+,low,
+Apple App Store,H,3,9+,depends on S,low,
+Apple App Store,H,4,9+,depends on S,low,
+Apple App Store,H,5,9+,depends on S,low,"'Dating and Relationships' 18+ is app function, not Heat"
+Apple App Store,O,0,4+,,high,
+Apple App Store,O,1,9+,infrequent cartoon/fantasy violence or horror,med,
+Apple App Store,O,2,13+,infrequent realistic violence,med,
+Apple App Store,O,3,18+,frequent realistic violence; infrequent -> 13+,med,
+Apple App Store,O,4,18+ / Unrated,prolonged graphic/sadistic -> not allowed,med,
+Apple App Store,O,5,Unrated (not allowed),,med,
+Apple App Store,W,0-2,4+,,high,
+Apple App Store,W,3-4,9+,crude humour infrequent; frequent -> 13+,med,
+Apple App Store,W,5-6,13+,depends on elements,low,
+Apple App Store,W,7-8,16+,depends on elements,low,
+Apple App Store,W,9-10,18+,depends: graphic sexual violence not allowed,low,
+Google Play,S,0,See IARC mapping (games agent),IARC questionnaire; AU games show ACB categories,low,Reference only
+Google Play,S,1,See IARC mapping (games agent),IARC questionnaire; AU games show ACB categories,low,Reference only
+Google Play,S,2,See IARC mapping (games agent),IARC questionnaire; AU games show ACB categories,low,Reference only
+Google Play,S,3,See IARC mapping (games agent),IARC questionnaire; AU games show ACB categories,low,Reference only
+Google Play,S,4,See IARC mapping (games agent),IARC questionnaire; AU games show ACB categories,low,Reference only
+Google Play,S,5,See IARC mapping (games agent),IARC questionnaire; AU games show ACB categories,low,Reference only
+Google Play,S,6,See IARC mapping (games agent),IARC questionnaire; AU games show ACB categories,low,Reference only
+Google Play,H,0,See IARC mapping (games agent),IARC questionnaire; AU games show ACB categories,low,Reference only
+Google Play,H,1,See IARC mapping (games agent),IARC questionnaire; AU games show ACB categories,low,Reference only
+Google Play,H,2,See IARC mapping (games agent),IARC questionnaire; AU games show ACB categories,low,Reference only
+Google Play,H,3,See IARC mapping (games agent),IARC questionnaire; AU games show ACB categories,low,Reference only
+Google Play,H,4,See IARC mapping (games agent),IARC questionnaire; AU games show ACB categories,low,Reference only
+Google Play,H,5,See IARC mapping (games agent),IARC questionnaire; AU games show ACB categories,low,Reference only
+Google Play,O,0,See IARC mapping (games agent),IARC questionnaire; AU games show ACB categories,low,Reference only
+Google Play,O,1,See IARC mapping (games agent),IARC questionnaire; AU games show ACB categories,low,Reference only
+Google Play,O,2,See IARC mapping (games agent),IARC questionnaire; AU games show ACB categories,low,Reference only
+Google Play,O,3,See IARC mapping (games agent),IARC questionnaire; AU games show ACB categories,low,Reference only
+Google Play,O,4,See IARC mapping (games agent),IARC questionnaire; AU games show ACB categories,low,Reference only
+Google Play,O,5,See IARC mapping (games agent),IARC questionnaire; AU games show ACB categories,low,Reference only
+Google Play,W,0-2,See IARC mapping (games agent),IARC questionnaire; AU games show ACB categories,low,Reference only
+Google Play,W,3-4,See IARC mapping (games agent),IARC questionnaire; AU games show ACB categories,low,Reference only
+Google Play,W,5-6,See IARC mapping (games agent),IARC questionnaire; AU games show ACB categories,low,Reference only
+Google Play,W,7-8,See IARC mapping (games agent),IARC questionnaire; AU games show ACB categories,low,Reference only
+Google Play,W,9-10,See IARC mapping (games agent),IARC questionnaire; AU games show ACB categories,low,Reference only
