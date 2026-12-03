@@ -12,7 +12,7 @@ r8rly.org publishes this assessment so that anyone weighing SHOW can see where i
 
 1. **Spice fits well; OMG fits partly; Heat and WTF have no regulatory counterpart.** Every system grades sexual content on a ladder SHOW's S axis matches. Systems rate violence and themes by *treatment* (detail, realism, length), while SHOW's O levels are written by *topic*. No statutory system rates romance (H) or consensual taboo (W0–6).
 2. **Every system regulates things SHOW's axes don't hold.** Coarse language, drug use, fear for young children and treatment/context came up in all six review areas. A refused or illegal tier, loot boxes and simulated gambling, a sexual-violence marker and interactivity came up in most.
-3. **SHOW for Platforms' youth defaults do not yet match real decisions.** In a 60-title test, the current defaults put 25 titles (41.7%) in the same age band as their Australian rating. The ends agree (21 of 22 G and R18+ titles); the middle does not (4 of 38 PG, M and MA15+ titles). SHOW was stricter in 30 of the 35 disagreements.
+3. **SHOW for Platforms' youth defaults err on the side of caution, and need calibrating.** In a 60-title test, where SHOW's starting defaults and the Australian rating disagreed, SHOW was the stricter of the two in 30 of 35 cases. The end categories match almost exactly (21 of 22 G and R18+ titles); the middle categories do not (4 of 38 PG, M and MA15+ titles), giving 25 of 60 titles (41.7%) in the same age band overall. Recalibrating the defaults alone, with no change to SHOW levels, raised that to 44 of 60 in a first, untested pass.
 4. **All of it can be addressed without changing a SHOW level**, by adding descriptors, flags, defaults, scoring guides and published crosswalks around the four axes.
 
 ## What SHOW adds — and what it doesn't
@@ -58,17 +58,17 @@ SHOW is not a rival to official classification and has no legal standing. Offici
 - **Loot boxes are invisible:** two titles rated G and M solely for chance-based purchases both score S0·H0·O0·W0.
 - Changing only the starting defaults raised agreement to 73.3% (44 of 60). That figure is fitted to the same titles and must be retested.
 
-## Problems with the current age table (SHOW for Platforms 1.5)
+## Problems found in the age table (SHOW for Platforms 1.5) — now corrected in wording
 
 - The "closest film classification" column overstates the match; the defaults are stricter than the listed classification in most cases.
 - 13–15 → M straddles a legal line: MA15+ is legally open to 15-year-olds.
 - The 16–17 default (S1·H4·O2·W4) behaves like M, not MA15+.
 - Heat limits have no basis in any classification system; they are r8rly.org policy and should be labelled as such.
-- SHOW for Platforms 5.5 proposes "SHOW-certified youth services" as an exempt class under Australia's social media minimum age. That rule applies to accounts and exempts services by purpose, so the proposal needs rewording.
+- SHOW for Platforms 5.5 proposes "SHOW-certified youth services" as an exempt class under Australia's social media minimum age. That rule applies to accounts and exempts services by purpose, so the proposal has been withdrawn as a current ask and reframed as a question for discussion.
 
 ## Planned work
 
-**Fix now:** age-table wording (and an Australian reference split 13–14 → M, 15–17 → MA15+); reword 5.5; publish this known-gaps list.
+**Done (December 2026):** age-table wording corrected (13–14 vs M, 15 and over vs MA15+; defaults labelled as deliberately cautious); 5.5 and the government and platform explainers reworded on the social media minimum age; addendum relabelled "draft for consultation"; this known-gaps list published.
 **Test first:** revised starting defaults and per-medium scoring guides, via a blind multi-rater re-rate of a fresh title set.
 **Settle through consultation:** graded descriptors (language, drugs, nudity, fear, discrimination, sexual violence, self-harm depiction, dangerous acts), treatment modifiers, refused and legal-line flags, money-mechanics and interaction modules, and published crosswalks to Australian and international categories. Open question: should Heat and WTF limit what young people see, or only inform parents?
 

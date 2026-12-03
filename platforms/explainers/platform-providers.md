@@ -46,7 +46,7 @@ Private one-to-one and ephemeral messaging is out of scope. While a phase is rol
 
 - **Meets duties you already have.** It supports eSafety's Phase 2 industry codes in Australia, the EU Digital Services Act's protection-of-minors and independent-audit requirements, and the UK Online Safety Act's children's safety duties.
 - **Gives you proof.** Independent audit turns "we take safety seriously" into a certification listed on a public register.
-- **Opens a policy path.** In Australia, youth services certified against SHOW are put to government as a proposed class of service for exemption under the social media minimum age rules.
+- **Works where the age rule doesn't reach.** In Australia, SHOW applies to 16–17-year-old accounts, logged-out viewing, and gaming, education and messaging services outside the social media minimum age.
 - **Turns engagement into education — if you choose.** The Learning Dividend is a separate, optional module, not a condition of certification. Through it, verified curriculum content gets priority in youth feeds, creators of it are paid from a platform-funded education pool, and a share reaches local school regions. No advertising to children funds it.
 
 ---
