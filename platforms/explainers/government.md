@@ -8,6 +8,8 @@ The law requires platforms to take reasonable steps to prevent under-16s holding
 
 The rule is being enforced. The goal — keeping young people safe online — is not yet being met.
 
+**Where SHOW comes from.** SHOW began with books. A reader picking up a novel gets almost no warning of what it contains: a cover, a blurb, perhaps a short list of triggers. Most books are never classified at all. SHOW gives readers, and the parents guiding them, four honest scores instead. For families, its purpose is to let a parent guide a child with due care, step by step, towards an adulthood in which they decide for themselves what they will and won't choose to take in. SHOW for Platforms applies the same scores to online content.
+
 ---
 
 ## The problem with one rule for every family

@@ -27,6 +27,10 @@ SHOW is a free, open **content rating standard** for narrative and creative work
 
 It works the same for any finished work, whatever the creation method: hand-written, co-authored, AI-assisted or fully generated. SHOW rates the content, not the process.
 
+## Where SHOW comes from
+
+SHOW began with books. A reader picking up a novel gets almost no warning of what it contains: a cover, a blurb, perhaps a short list of triggers. Most books are never classified at all. SHOW gives readers, and the parents guiding them, four honest scores instead. For families, its purpose is to let a parent guide a child with due care, step by step, towards an adulthood in which they decide for themselves what they will and won't choose to take in. [SHOW for Platforms](./platforms/SHOW-for-Platforms.md) carries the same four scores to online content, where young people now spend most of their time.
+
 ## Read a rating in ten seconds
 
 > **Fourth Wing** — `SHOW S3·H5·O2·W4`

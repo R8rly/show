@@ -10,6 +10,8 @@
 
 ## Why this addendum exists
 
+SHOW began with books. A reader picking up a novel gets almost no warning of what it contains: a cover, a blurb, perhaps a short list of triggers. Most books are never classified at all. SHOW gives readers, and the parents guiding them, four honest scores instead. For families, its purpose is to let a parent guide a child with due care, step by step, towards an adulthood in which they decide for themselves what they will and won't choose to take in. This addendum carries the same four scores to online content.
+
 Governments are responding to youth harm online by banning young people from platforms outright. A ban treats every child, and every parent, the same. It removes the guidance diligent parents have given their children, and children who understand technology find ways around it.
 
 SHOW for Platforms offers a different route: **every piece of content carries an open rating, parents set a ceiling for their own child, and an independent body checks that the ratings are honest.** Young people can take part safely. Parents decide. Platforms are measured on accuracy instead of fined because a child slipped through.

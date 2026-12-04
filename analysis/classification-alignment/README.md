@@ -6,6 +6,8 @@
 
 r8rly.org publishes this assessment so that anyone weighing SHOW can see where it fits existing classification, where it does not, and what we plan to do about it. It records our own findings, including the unflattering ones. Nothing here changes a SHOW v2.1 level. The platform layer — youth defaults, descriptors, flags and crosswalks — is still being developed, and our current outreach to regulators, classification bodies and platforms is how we intend to settle it.
 
+**Where SHOW comes from.** SHOW began with books. A reader picking up a novel gets almost no warning of what it contains: a cover, a blurb, perhaps a short list of triggers. Most books are never classified at all. SHOW gives readers, and the parents guiding them, four honest scores instead. For families, its purpose is to let a parent guide a child with due care, step by step, towards an adulthood in which they decide for themselves what they will and won't choose to take in. That origin explains the fit found below: Spice, Heat, OMG and WTF were designed for what readers want to know, so they line up with classification on sex, only partly on violence, and not at all on romance or taboo, while some things classifiers rate, such as language and drugs, were left to content tags.
+
 ---
 
 ## Summary
